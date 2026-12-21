@@ -14,105 +14,104 @@ aside{border-left:1px solid var(--line);overflow:auto;padding:clamp(18px,2vw,32p
 #stepName{display:none}
 button,select{touch-action:manipulation}
 @media(max-width:860px),(max-height:520px) and (max-width:1024px){
- body{-webkit-text-size-adjust:100%;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
- header{height:100px;padding:6px 12px 0;gap:6px;background:#fff}
- header strong{font-size:clamp(13px,4.05vw,18px)}
- header>svg{width:29px;height:38px}
- #full{width:38px;height:38px}
- nav{gap:0;justify-content:space-between;height:44px}
- nav button{flex:1;padding:4px 1px 0;font-size:clamp(11px,3.2vw,14px);white-space:nowrap}
- section{height:clamp(444px,61svh,660px);min-height:0}
- .top{top:10px;left:14px;padding:0;background:none;max-width:94%}
- .top h1{margin:3px 0;font-size:19px}
- .top small{display:none}
- .top .code{font-size:10px}
- #stage{inset:52px 0 127px}
- #tools,.bar{left:50%;right:auto;transform:translateX(-50%);flex-direction:row;top:auto;justify-content:space-around;width:min(94%,440px);padding:3px;gap:1px;border-radius:11px;box-shadow:0 3px 12px #1737570c}
- #tools{bottom:77px;background:#ffffffcf}
- #tools button{height:38px;flex:1;padding:6px}
- .bar{bottom:26px;overflow:visible}
- .bar button,.bar select{flex:auto;min-width:0;min-height:38px;padding:4px 5px;font-size:13px}
- .bar select{flex:0 1 auto}
- .bar input{flex:1 1 60px;min-width:34px;width:8vw;height:32px;margin:0 3px}
- #pct{font:12px Consolas;min-width:32px}
- .foot{bottom:5px;font-size:11px;color:#52677f}
- .tag{min-height:30px;font-size:11px;gap:3px;padding:4px 6px}
- #view.flow #stage{bottom:86px}
- #view.flow .bar{bottom:29px}
- #view.flow #stepName{display:block;position:absolute;top:12px;right:12px;color:#b24714;background:#fff5eb;border:1px solid #f4d6bd;border-radius:7px;padding:7px;font-size:12px;pointer-events:none}
- .bar #stamp{font-size:12px;padding:2px}
- .bar #tracking{font-size:12px}
- #side{padding:18px 17px 32px;overflow:visible}
- #side .item{min-height:50px}
- #side .row button{min-height:42px}
- .metric{padding:12px 0 16px;gap:14px}
- .line{padding:11px 0}
- .line small{flex-shrink:0}
- #side h2{font-size:18px}
- #side .row select,#search{font-size:16px}
- #dlg{max-width:100vw;width:100%;margin:auto 0 0;height:92dvh;max-height:100dvh;padding:14px 12px calc(12px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0;gap:9px}
- #tabs{display:flex;gap:2px}
- #tabs button{flex:1;white-space:nowrap;min-height:40px;padding:5px 2px;font-size:12px}
- #source{line-height:1.45;font-size:11px}
- #results{overscroll-behavior:contain}
- #results summary{font-size:13px;padding:14px 6px}
- #results table,#results tbody{display:block}
- #results thead{display:none}
- #results tr{display:grid;grid-template-columns:1fr auto auto;align-items:baseline;gap:5px 6px;border-bottom:1px solid #dae3ec;padding:12px 6px}
- #results td{padding:0;border:0;min-width:0;overflow-wrap:anywhere}
- #results td:first-child,#results td:last-child{grid-column:1/-1;font-size:12px;color:#63778e}
- #results td:nth-child(2){font-weight:600}
- #results td:nth-child(3){font-weight:bold;color:#154f77}
- #results details tr{display:block}
- #results details td{display:block;line-height:1.75}
- #results details td:last-child{color:#42566f;font-weight:400}
- #source button{padding:8px 3px;min-height:38px}
- #results img{touch-action:pinch-zoom}
- body:has(dialog[open]){overflow:hidden}
+body{-webkit-text-size-adjust:100%;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+header{height:100px;padding:6px 12px 0;gap:6px;background:#fff}
+header strong{font-size:clamp(13px,4.05vw,18px)}
+header>svg{width:29px;height:38px}
+#full{width:38px;height:38px}
+nav{gap:0;justify-content:space-between;height:44px}
+nav button{flex:1;padding:4px 1px 0;font-size:clamp(11px,3.2vw,14px);white-space:nowrap}
+section{height:clamp(444px,61svh,660px);min-height:0}
+.top{top:10px;left:14px;padding:0;background:none;max-width:94%}
+.top h1{margin:3px 0;font-size:19px}
+.top small{display:none}
+.top .code{font-size:10px}
+#stage{inset:52px 0 127px}
+#tools,.bar{left:50%;right:auto;transform:translateX(-50%);flex-direction:row;top:auto;justify-content:space-around;width:min(94%,440px);padding:3px;gap:1px;border-radius:11px;box-shadow:0 3px 12px #1737570c}
+#tools{bottom:77px;background:#ffffffcf}
+#tools button{height:38px;flex:1;padding:6px}
+.bar{bottom:26px;overflow:visible}
+.bar button,.bar select{flex:auto;min-width:0;min-height:38px;padding:4px 5px;font-size:13px}
+.bar select{flex:0 1 auto}
+.bar input{flex:1 1 60px;min-width:34px;width:8vw;height:32px;margin:0 3px}
+#pct{font:12px Consolas;min-width:32px}
+.foot{bottom:5px;font-size:11px;color:#52677f}
+.tag{min-height:30px;font-size:11px;gap:3px;padding:4px 6px}
+#view.flow #stage{bottom:86px}
+#view.flow .bar{bottom:29px}
+#view.flow #stepName{display:block;position:absolute;top:12px;right:12px;color:#b24714;background:#fff5eb;border:1px solid #f4d6bd;border-radius:7px;padding:7px;font-size:12px;pointer-events:none}
+.bar #stamp{font-size:12px;padding:2px}
+.bar #tracking{font-size:12px}
+#side{padding:18px 17px 32px;overflow:visible}
+#side .item{min-height:50px}
+#side .row button{min-height:42px}
+.metric{padding:12px 0 16px;gap:14px}
+.line{padding:11px 0}
+.line small{flex-shrink:0}
+#side h2{font-size:18px}
+#side .row select,#search{font-size:16px}
+#dlg{max-width:100vw;width:100%;margin:auto 0 0;height:92dvh;max-height:100dvh;padding:14px 12px calc(12px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0;gap:9px}
+#tabs{display:flex;gap:2px}
+#tabs button{flex:1;white-space:nowrap;min-height:40px;padding:5px 2px;font-size:12px}
+#source{line-height:1.45;font-size:11px}
+#results{overscroll-behavior:contain}
+#results summary{font-size:13px;padding:14px 6px}
+#results table,#results tbody{display:block}
+#results thead{display:none}
+#results tr{display:grid;grid-template-columns:1fr auto auto;align-items:baseline;gap:5px 6px;border-bottom:1px solid #dae3ec;padding:12px 6px}
+#results td{padding:0;border:0;min-width:0;overflow-wrap:anywhere}
+#results td:first-child,#results td:last-child{grid-column:1/-1;font-size:12px;color:#63778e}
+#results td:nth-child(2){font-weight:600}
+#results td:nth-child(3){font-weight:bold;color:#154f77}
+#results details tr{display:block}
+#results details td{display:block;line-height:1.75}
+#results details td:last-child{color:#42566f;font-weight:400}
+#source button{padding:8px 3px;min-height:38px}
+#results img{touch-action:pinch-zoom}
+body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:370px){
- header{padding-inline:7px;gap:3px}
- .bar button,.bar select,.bar #tracking{font-size:11px;padding:3px}
- #go{min-width:45px}
- #view.flow #stepName{right:6px;font-size:10px}
- .foot{font-size:10px}
- #tabs button{font-size:11px}
- .top h1{font-size:17px}
+header{padding-inline:7px;gap:3px}
+.bar button,.bar select,.bar #tracking{font-size:11px;padding:3px}
+#go{min-width:45px}
+#view.flow #stepName{right:6px;font-size:10px}
+.foot{font-size:10px}
+#tabs button{font-size:11px}
+.top h1{font-size:17px}
 }
 @media(orientation:landscape) and (max-height:520px) and (max-width:1024px){
- header{height:46px;display:flex;flex-wrap:nowrap;padding:0 8px;gap:5px}
- header>div{display:none}
- header>svg{width:25px}
- nav{order:0;flex:1;width:auto;height:100%;margin:0}
- nav button{font-size:13px}
- main{display:grid;grid-template-columns:minmax(0,1fr) clamp(209px,32vw,300px);height:calc(100dvh - 46px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
- #view{height:100%}
- #side{overflow:auto;border-left:1px solid var(--line);padding:12px}
- #side .line{flex-wrap:wrap}
- #stage{inset:0 45px 48px 0}
- #view.flow #stage{inset:0 0 52px}
- #tools{left:auto;right:4px;top:4px;bottom:auto;width:39px;flex-direction:column;transform:none;max-height:calc(100% - 58px)}
- #tools button{min-height:0;width:33px;height:34px;padding:3px}
- .bar,#view.flow .bar{bottom:4px;max-width:97%;width:min(94%,400px)}
- .bar button,.bar select{font-size:12px;min-height:34px}
- .bar button svg,.foot,.top{display:none}
- #view.flow #stepName{top:6px;right:8px;font-size:11px}
- #dlg{height:100dvh;gap:4px;padding:6px 12px}
- #dlg h2{font-size:16px}#tabs button{min-height:32px}
- #search{padding:6px}
- #source{font-size:10px}
+header{height:46px;display:flex;flex-wrap:nowrap;padding:0 8px;gap:5px}
+header>div{display:none}
+header>svg{width:25px}
+nav{order:0;flex:1;width:auto;height:100%;margin:0}
+nav button{font-size:13px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(209px,32vw,300px);height:calc(100dvh - 46px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
+#view{height:100%}
+#side{overflow:auto;border-left:1px solid var(--line);padding:12px}
+#side .line{flex-wrap:wrap}
+#stage{inset:0 45px 48px 0}
+#view.flow #stage{inset:0 0 52px}
+#tools{left:auto;right:4px;top:4px;bottom:auto;width:39px;flex-direction:column;transform:none;max-height:calc(100% - 58px)}
+#tools button{min-height:0;width:33px;height:34px;padding:3px}
+.bar,#view.flow .bar{bottom:4px;max-width:97%;width:min(94%,400px)}
+.bar button,.bar select{font-size:12px;min-height:34px}
+.bar button svg,.foot,.top{display:none}
+#view.flow #stepName{top:6px;right:8px;font-size:11px}
+#dlg{height:100dvh;gap:4px;padding:6px 12px}
+#dlg h2{font-size:16px}#tabs button{min-height:32px}
+#search{padding:6px}
+#source{font-size:10px}
 }
 @media(max-width:640px) and (orientation:landscape) and (max-height:520px){
- main{grid-template-columns:minmax(0,1fr) 200px}
- .bar button,.bar select,#tracking{font-size:11px}
- #side .item{font-size:12px;gap:5px}
- #side .item small{display:none}
+main{grid-template-columns:minmax(0,1fr) 200px}
+.bar button,.bar select,#tracking{font-size:11px}
+#side .item{font-size:12px;gap:5px}
+#side .item small{display:none}
 }
 body.expanded{overflow:hidden}
 body.expanded main{display:block;height:calc(100dvh - var(--header-height) - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
 body.expanded #view{height:100%}
 body.expanded #side{display:none}
-
 #sampleView{position:absolute;z-index:4;left:20px;bottom:94px;width:clamp(136px,19%,192px);display:block;padding:10px 12px;background:rgba(251,253,255,.96);border:1px solid #cfdae7;border-radius:14px;box-shadow:0 6px 25px #18345415;color:#18344f;line-height:1.4;height:auto;cursor:zoom-in}
 #sampleView[hidden],#view:not(.flow) #sampleView{display:none!important}
 #sampleView div{font-size:11px;letter-spacing:.1em;color:#506780;text-align:left}
@@ -122,8 +121,6 @@ body.expanded #side{display:none}
 #sampleView.zoomStock{left:50%;bottom:52%;transform:translate(-50%,50%);width:min(390px,78%,58vh);cursor:zoom-out;box-shadow:0 15px 80px #1227443d;z-index:7}
 @media(max-width:760px),(max-height:550px){#sampleView{left:9px;bottom:94px;width:96px;border-radius:10px;padding:6px 7px}#sampleView div,#sampleView strong{font-size:10px}}
 @media(max-height:480px) and (orientation:landscape){#sampleView{bottom:57px;width:91px}}
-
-
 #mechView{display:none}
 #view.flow #mechView{display:block;position:absolute;right:17px;top:17px;width:clamp(184px,26%,286px);height:auto;aspect-ratio:1.28;z-index:3;border:1px solid #b7c8d7;border-radius:5px;box-shadow:0 6px 20px #1d3b5217;background:transparent;cursor:zoom-in;overflow:hidden;padding:0;color:#18344f}
 #mechView span,#mechView b,#mechView i{position:absolute;background:#fffffff2;font-size:11px;line-height:1.5;white-space:nowrap}
@@ -132,22 +129,40 @@ body.expanded #side{display:none}
 #mechView i{right:0;top:0;font-size:15px;padding:0 6px;color:#c64e11;font-style:normal}
 #view.flow #mechView.open{width:min(72%,520px,65vh);right:0;left:0;top:0;bottom:0;margin:auto;cursor:zoom-out;z-index:8}
 @media(max-width:860px),(max-height:520px) and (max-width:1024px){
- #view.flow #mechView{width:clamp(109px,30%,177px);right:7px;top:6px;aspect-ratio:1.08}
- #mechView span,#mechView b,#mechView i{font-size:10px;padding:2px 3px}
- #mechView b{font-size:10px}
- #view.flow #mechView.open{width:min(90%,50vh);max-height:95%}
+#view.flow #mechView{width:clamp(109px,30%,177px);right:7px;top:6px;aspect-ratio:1.08}
+#mechView span,#mechView b,#mechView i{font-size:10px;padding:2px 3px}
+#mechView b{font-size:10px}
+#view.flow #mechView.open{width:min(90%,50vh);max-height:95%}
 }
 @media(max-height:480px) and (orientation:landscape){#view.flow #mechView{width:116px;top:39px}}
-
-
 #view.flow #mechView,#view.flow #mechView:hover,#view.flow #mechView:active{transition:none!important;transform:none!important;background:transparent}
-
-
 #view.flow:has(#mechView.open) #sampleView{display:none!important;transition:none;pointer-events:none}
 #view.flow:has(#sampleView.zoomStock) #mechView{display:none!important;transition:none;pointer-events:none}
-
-
-
+#gauge{position:sticky;top:0;z-index:6;background:linear-gradient(124deg,#132b43,#1c4059);color:#fff;padding:12px 15px;margin:0 0 16px;border-radius:13px;box-shadow:0 5px 15px #152d4421;font-size:13px;font-variant-numeric:tabular-nums;line-height:1.5}
+#gauge .gTop,#gauge .gMain{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#gauge .gTop span{color:#9fe8db;font-weight:bold;margin-right:auto}
+#gauge select,#gauge button{background:none;color:white;font-size:12px;border:0;cursor:pointer;padding:0;min-height:0}
+#gauge select{background:#ffffff14;border:1px solid #ffffff33;padding:3px 5px;border-radius:6px}
+#gauge option{background:white;color:#18334a}
+#gauge .gTop button{font-size:18px;width:25px}
+#gauge .gMain{width:100%;padding:9px 0 5px;text-align:left}
+#gauge .gMain strong{font-size:19px;color:#ffbd78;white-space:nowrap}
+#gauge .gLine{height:4px;background:#ffffff30;border-radius:5px;overflow:hidden;margin:3px 0 9px}
+#gauge .gLine i{display:block;height:100%;background:#ffac5f;transform-origin:left}
+#gauge .gRows{display:grid;grid-template-columns:1fr auto;row-gap:4px;border-top:1px solid #ffffff25;padding-top:8px;color:#d4e4f1}
+#gauge .gRows b{color:white;text-align:right}
+#gauge .gNote{font-size:11px;margin-top:8px;color:#a7cfda}
+#gauge.fold .gExtra,#view:has(.zoomStock,#mechView.open) #stage #gauge{display:none}
+#stage #gauge{position:absolute;right:8px;top:6px;width:min(271px,94%);padding:9px 12px;max-height:95%;overflow:auto;margin:0}
+#stage #gauge.fold{width:auto;padding:5px 9px;max-width:143px;border-radius:8px}
+#stage #gauge.fold .gTop{display:none}
+#stage #gauge.fold .gMain{display:block;padding:0;font-size:10px}
+#stage #gauge.fold .gMain strong{display:block;font-size:14px}
+#stage #gauge.fold .gMain span:after{content:' ＋';color:#83e2ce}
+#view.flow #stage #gauge.fold{top:auto;bottom:8px}
+body.expanded #view:not(.flow) #stage #gauge{right:74px}
+@media(min-width:861px) and (max-height:670px){#side #gauge{position:relative}}
+@media(max-height:480px) and (orientation:landscape){#stage #gauge{font-size:12px}#view.flow #stage #gauge.fold{bottom:0}}
 </style>
 <header><svg viewBox="0 0 40 44"><path fill="#183957" stroke="none" d="M2 11 20 1 38 11 20 21Z M2 15 18 24V43L2 34Z"/><path fill="#ef6927" stroke="none" d="M22 24 38 15V24L22 33ZM22 36 38 27V34L22 43Z"/></svg><div><strong>小型 3D 打印废料再制丝装置设计</strong><small>机械设计毕业项目　/　公开演示版</small></div><nav id="nav"></nav><button class="border" id="full" title="全屏展示"></button></header>
 <main><section id="view"><div id="stage"><canvas id="canvas"></canvas><img hidden id="fallback"><svg id="links"></svg><div id="tags"></div></div><div id="stepName"></div><div class="top"><div class="code" id="code"></div><h1 id="title"></h1><small id="sub"></small></div><div class="tools" id="tools"></div><div class="bar" id="bar"></div><div class="foot" id="foot">拖动旋转　·　滚轮缩放　·　点击标注查看特写</div></section><aside id="side"></aside></main>
@@ -180,62 +195,60 @@ function motor(p,x,y,z,r,l,angle=0){let g=group(p,x,y,z);g.rotation.z=angle;cy(g
 function gear(p,c,n,r,h,axis='z',cut=false){let s=new T.Shape;for(let i=0;i<n;i++)for(let [f,k] of (cut?[[0,.68],[.39,.70],[.73,1],[.92,1]]:[[0,.925],[.32,.925],[.43,1.045],[.77,1.045]])){let a=(i+f)*6.283185/n;s[i+f?'lineTo':'moveTo'](Math.cos(a)*k*r,Math.sin(a)*k*r)}s.closePath();let g=new T.ExtrudeGeometry(s,{depth:h,bevelEnabled:false});g.translate(0,0,-h/2);if(axis=='x')g.rotateY(Math.PI/2);return mesh(p,g,c,0,0,0)}
 function screw(p,h,pitch,r,t,root){let v=[],idx=[],N=Math.round(h/pitch*48);for(let i=0;i<=N;i++){let y=i*h/N,a=y*2*Math.PI/pitch;for(let [R,b] of [[root(y)-.1,0],[r,0],[r,t],[root(y)-.1,t]])v.push(R*Math.cos(a),y+b,R*Math.sin(a));if(i)for(let j=0;j<4;j++){let a=i*4+j,b=i*4+(j+1)%4;idx.push(a-4,a,b,b,b-4,a-4)}}let g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.setIndex(idx);g.computeVertexNormals();mesh(p,g,gold,0,0,0)}
 function horizontal(p,c,x,y,z,w,d,t,holes){
- let m=plate(p,c,x,y,z,w,d,t,holes);m.geometry.translate(0,0,-t/2);m.position.z=z;m.rotation.x=-Math.PI/2;return m
+let m=plate(p,c,x,y,z,w,d,t,holes);m.geometry.translate(0,0,-t/2);m.position.z=z;m.rotation.x=-Math.PI/2;return m
 }
-
 function duct(p,A,B,c){
- const v=[]
- for(let i=0;i<4;i++){
-  let j=(i+1)%4
-  for(let q of [A[i],A[j],B[j],A[i],B[j],B[i]])v.push(...q)
- }
- let g=new T.BufferGeometry
- g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.computeVertexNormals()
- return mesh(p,g,c,0,0,0)
+const v=[]
+for(let i=0;i<4;i++){
+let j=(i+1)%4
+for(let q of [A[i],A[j],B[j],A[i],B[j],B[i]])v.push(...q)
+}
+let g=new T.BufferGeometry
+g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.computeVertexNormals()
+return mesh(p,g,c,0,0,0)
 }
 function mouth(x1,y1,x2,y2,z){return [[x1,y1,-z],[x2,y2,-z],[x2,y2,z],[x1,y1,z]]}
 function portTube(p,c,R,r,h,ports){
- let v=[]
- function quad(a,b,c,d){for(let q of [a,b,c,a,c,d])v.push(...q)}
- function point(t,y,rad){return [rad*Math.cos(t),y,rad*Math.sin(t)]}
- let pos=0
- function shellBand(y0,y1,off=0,half=0){
-  if(y1<=y0)return
-  for(let j=0;j<64;j++){
-   let a=off+half+(2*Math.PI-2*half)*j/64,b=off+half+(2*Math.PI-2*half)*(j+1)/64
-   for(let d of [r,R])quad(point(a,y0,d),point(a,y1,d),point(b,y1,d),point(b,y0,d))
-   for(let y of [y0,y1])if(y==0||y==h)quad(point(a,y,r),point(a,y,R),point(b,y,R),point(b,y,r))
-  }
- }
- for(let [lo,hi,sign,width] of ports){
-  let a=Math.asin(width/R),off=sign<0?Math.PI:0
-  shellBand(pos,lo);shellBand(lo,hi,off,a)
-  for(let k of [-1,1]){
-   let t=off+k*a
-   quad(point(t,lo,r),point(t,hi,r),point(t,hi,R),point(t,lo,R))
-   quad(point(t,lo,R),point(t,hi,R),[sign*R,hi,sign*k*width],[sign*R,lo,sign*k*width])
-  }
-  for(let y of [lo,hi])for(let j=0;j<16;j++){
-   let t=off-a+2*a*j/16,u=t+2*a/16
-   let L=point(t,y,R),M=point(u,y,R)
-   quad(point(t,y,r),point(u,y,r),M,L)
-   quad(L,M,[sign*R,y,M[2]],[sign*R,y,L[2]])
-  }
-  pos=hi
- }
- shellBand(pos,h)
- let g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.computeVertexNormals()
- return mesh(p,g,c,0,0,0)
+let v=[]
+function quad(a,b,c,d){for(let q of [a,b,c,a,c,d])v.push(...q)}
+function point(t,y,rad){return [rad*Math.cos(t),y,rad*Math.sin(t)]}
+let pos=0
+function shellBand(y0,y1,off=0,half=0){
+if(y1<=y0)return
+for(let j=0;j<64;j++){
+let a=off+half+(2*Math.PI-2*half)*j/64,b=off+half+(2*Math.PI-2*half)*(j+1)/64
+for(let d of [r,R])quad(point(a,y0,d),point(a,y1,d),point(b,y1,d),point(b,y0,d))
+for(let y of [y0,y1])if(y==0||y==h)quad(point(a,y,r),point(a,y,R),point(b,y,R),point(b,y,r))
+}
+}
+for(let [lo,hi,sign,width] of ports){
+let a=Math.asin(width/R),off=sign<0?Math.PI:0
+shellBand(pos,lo);shellBand(lo,hi,off,a)
+for(let k of [-1,1]){
+let t=off+k*a
+quad(point(t,lo,r),point(t,hi,r),point(t,hi,R),point(t,lo,R))
+quad(point(t,lo,R),point(t,hi,R),[sign*R,hi,sign*k*width],[sign*R,lo,sign*k*width])
+}
+for(let y of [lo,hi])for(let j=0;j<16;j++){
+let t=off-a+2*a*j/16,u=t+2*a/16
+let L=point(t,y,R),M=point(u,y,R)
+quad(point(t,y,r),point(u,y,r),M,L)
+quad(L,M,[sign*R,y,M[2]],[sign*R,y,L[2]])
+}
+pos=hi
+}
+shellBand(pos,h)
+let g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.computeVertexNormals()
+return mesh(p,g,c,0,0,0)
 }
 function joinPipe(x,y1,y2,z){
- return mouth(-800+.96*x+.28*y1,100-.28*x+.96*y1,-800+.96*x+.28*y2,100-.28*x+.96*y2,z)
+return mouth(-800+.96*x+.28*y1,100-.28*x+.96*y1,-800+.96*x+.28*y2,100-.28*x+.96*y2,z)
 }
 function inPart(o,pts){return pts.map(([x,y,z])=>[x-o.position.x,y-o.position.y,z-o.position.z])}
-
 function sleeve(p,c,y,r,b,h){
- let s=new T.Shape;s.absarc(0,0,r,0,Math.PI*2,false)
- let hole=new T.Path;hole.absarc(0,0,b,0,Math.PI*2,true);s.holes.push(hole)
- let g=new T.ExtrudeGeometry(s,{depth:h,curveSegments:32,bevelEnabled:false});g.translate(0,0,-h/2);g.rotateX(-Math.PI/2);return mesh(p,g,c,0,y,0)
+let s=new T.Shape;s.absarc(0,0,r,0,Math.PI*2,false)
+let hole=new T.Path;hole.absarc(0,0,b,0,Math.PI*2,true);s.holes.push(hole)
+let g=new T.ExtrudeGeometry(s,{depth:h,curveSegments:32,bevelEnabled:false});g.translate(0,0,-h/2);g.rotateX(-Math.PI/2);return mesh(p,g,c,0,y,0)
 }
 let base=part(0,0,0,0,0,-335,0)
 for(let y of [-10,-90])box(base,steel,-562.5,y,0,1900,20,680)
@@ -245,7 +258,6 @@ let frame=part(0,0,0,0,100,0,-380)
 plate(frame,alu,0,493.25,-115,700,986.5,20,[[230,26.75,31],[-231,-361.25,13]])
 for(let x of [-362.5,362.5]){box(frame,steel,x,493.25,0,25,986.5,300);for(let y of [100,300,500,700,900])cy(frame,ink,Math.sign(x)*378,y,-115,5,6,"x",6)}
 horizontal(frame,steel,0,1000,0,750,300,15,[[-215,0,42]]);horizontal(frame,ink,0,989.5,0,750,300,6,[[-215,0,42]])
-
 const support=group(frame,-375,650,0)
 let wall=plate(support,steel,-6,0,0,106,90,12,[-38,38].flatMap(x=>[-29,29].map(y=>[x,y,3.3])))
 wall.geometry.translate(0,0,-6);wall.rotation.y=Math.PI/2
@@ -255,8 +267,6 @@ function ribEnd(h){return (42+.28*(550+h))/.96-425}
 ribProfile.moveTo(-12,-32);ribProfile.lineTo(ribEnd(-32),-32)
 ribProfile.lineTo(ribEnd(32),32);ribProfile.lineTo(-12,32);ribProfile.closePath()
 mesh(support,new T.ExtrudeGeometry(ribProfile,{depth:38,bevelEnabled:false}),steel,0,0,-19)
-
-
 let controls=group(frame,375,350,0);controls.rotation.y=Math.PI/2
 box(controls,ink,0,0,52.5,156,104,105)
 box(controls,navy,0,18,106,123,36,4)
@@ -279,29 +289,27 @@ box(stand,ink,0,312,163,216,145,56);bolts(stand,0,312,193,96,61)
 box(stand,black,-27,342,194,98,36,6)
 for(let x of [-51,-27,-3])for(let i of [-1,1]){box(stand,0x2ee8b2,x+i*6,342,198,2,18,2);box(stand,0x2ee8b2,x,342+i*10,198,12,2,2)}
 for(let [x,y,r,c] of [[-60,283,12,0x00b882],[-12,283,12,0xe53524],[53,283,22,0xed3223],[51,342,6,0x24e292],[75,342,6,gold]]){disc(stand,r==22?gold:steel,x,y,195,r+4,8);disc(stand,c,x,y,203,r,14)}
-
 let chute=part(1,-898,333,0,-140,-48,0,320,-190,0);let dropCover=skin(.96,steel,.19)
 const funnelRim=mouth(-1162,375,-978,375,32)
 duct(chute,inPart(chute,mouth(-1178,450,-962,450,103)),inPart(chute,funnelRim),dropCover)
 duct(chute,inPart(chute,funnelRim),inPart(chute,joinPipe(-42,67,223,32)),dropCover)
 let hood=part(1,-1070,540,0,-315,100,0,0,190,0)
 for(let k of [-1,1]){
- let w=plate(hood,shell,k*122,0,0,234,160,10,[[-44,0,31],[44,0,31]])
- w.geometry.translate(0,0,-5);w.position.z=0;w.rotation.y=Math.PI/2
- box(hood,shell,0,0,k*122,254,160,10)
+let w=plate(hood,shell,k*122,0,0,234,160,10,[[-44,0,31],[44,0,31]])
+w.geometry.translate(0,0,-5);w.position.z=0;w.rotation.y=Math.PI/2
+box(hood,shell,0,0,k*122,254,160,10)
 }
 box(hood,glass,0,0,130,199,108,6)
-
 function rimPlate(p,c,y,S,w,d,t,holes=[]){
- const a=new T.Shape(),b=new T.Path()
- for(let [q,x,z] of [[a,S/2,S/2],[b,w/2,d/2]]){
-  q.moveTo(-x,-z);q.lineTo(x,-z);q.lineTo(x,z);q.lineTo(-x,z);q.closePath()
- }
- a.holes.push(b)
- for(let [x,z,r] of holes){let h=new T.Path();h.absarc(x,z,r,0,Math.PI*2,true);a.holes.push(h)}
- let g=new T.ExtrudeGeometry(a,{depth:t,bevelEnabled:false,curveSegments:12})
- g.rotateX(-Math.PI/2)
- return mesh(p,g,c,0,y,0)
+const a=new T.Shape(),b=new T.Path()
+for(let [q,x,z] of [[a,S/2,S/2],[b,w/2,d/2]]){
+q.moveTo(-x,-z);q.lineTo(x,-z);q.lineTo(x,z);q.lineTo(-x,z);q.closePath()
+}
+a.holes.push(b)
+for(let [x,z,r] of holes){let h=new T.Path();h.absarc(x,z,r,0,Math.PI*2,true);a.holes.push(h)}
+let g=new T.ExtrudeGeometry(a,{depth:t,bevelEnabled:false,curveSegments:12})
+g.rotateX(-Math.PI/2)
+return mesh(p,g,c,0,y,0)
 }
 const flangeHoles=[-109,109].flatMap(x=>[-111,111].map(z=>[x,z,4.5]))
 rimPlate(hood,skin(.96,steel,.08),80,260,180,204,5,flangeHoles)
@@ -313,8 +321,8 @@ rimPlate(bowl,alu,-5,254,164,164,10,flangeHoles)
 const funnelWall=rimPlate(bowl,alu,5,174,164,164,160)
 const fp=funnelWall.geometry.attributes.position
 for(let j=0;j<fp.count;j++)if(fp.getY(j)>80){
- let x=fp.getX(j),z=fp.getZ(j)
- fp.setXYZ(j,x+60*Math.sign(x),160,z+60*Math.sign(z))
+let x=fp.getX(j),z=fp.getZ(j)
+fp.setXYZ(j,x+60*Math.sign(x),160,z+60*Math.sign(z))
 }
 funnelWall.geometry.computeVertexNormals()
 const lidHoles=[-150,150].flatMap(x=>[-150,150].map(z=>[x,z,2.75]))
@@ -331,21 +339,20 @@ for(let x of [-112,112])cy(shaft,alu,x,0,0,29,16,'x')
 let g=group(shaft,130,0,0);gear(g,steel,22,44,17,'x');g.rotation.x=.3*Math.PI/22}
 let pipe=part(2,-800,100,0,-146,155,-134,112,0,-144),lift=part(2,-800,100,0,-180,155,120)
 for(let p of [pipe,lift])p.rotation.z=-Math.asin(.28)
-
 const jacket=skin(.98,0x91a9bf,.18)
 function pipeSection(lo,hi,half=0,rot=0){
- const q=new T.Shape()
- if(half){
-  let a=Math.asin(half/38),x=Math.sqrt(38**2-half**2)
-  q.moveTo(42,half);q.lineTo(42,42);q.lineTo(-42,42);q.lineTo(-42,-42)
-  q.lineTo(42,-42);q.lineTo(42,-half);q.lineTo(x,-half)
-  q.absarc(0,0,38,-a,a,true);q.closePath()
- }else{
-  q.moveTo(-42,-42);q.lineTo(42,-42);q.lineTo(42,42);q.lineTo(-42,42);q.closePath()
-  let h=new T.Path();h.absarc(0,0,38,0,Math.PI*2,true);q.holes.push(h)
- }
- let g=new T.ExtrudeGeometry(q,{depth:hi-lo,curveSegments:48,bevelEnabled:false})
- g.rotateX(-Math.PI/2);g.rotateY(rot);mesh(pipe,g,jacket,0,lo,0)
+const q=new T.Shape()
+if(half){
+let a=Math.asin(half/38),x=Math.sqrt(38**2-half**2)
+q.moveTo(42,half);q.lineTo(42,42);q.lineTo(-42,42);q.lineTo(-42,-42)
+q.lineTo(42,-42);q.lineTo(42,-half);q.lineTo(x,-half)
+q.absarc(0,0,38,-a,a,true);q.closePath()
+}else{
+q.moveTo(-42,-42);q.lineTo(42,-42);q.lineTo(42,42);q.lineTo(-42,42);q.closePath()
+let h=new T.Path();h.absarc(0,0,38,0,Math.PI*2,true);q.holes.push(h)
+}
+let g=new T.ExtrudeGeometry(q,{depth:hi-lo,curveSegments:48,bevelEnabled:false})
+g.rotateX(-Math.PI/2);g.rotateY(rot);mesh(pipe,g,jacket,0,lo,0)
 }
 pipeSection(-10,67);pipeSection(67,223,32,Math.PI);pipeSection(223,510)
 pipeSection(510,842,21,-Math.PI/2);pipeSection(842,1169)
@@ -379,7 +386,6 @@ let neck=part(4,-215,1098,0,82,169,80,0,-22,0)
 cy(neck,steel,0,4,0,7.5,52);cy(neck,navy,0,-2.75,0,12.7,5.5)
 for(let [y,r,h,d,c] of [[1.25,14,2.5,-10,steel],[5,14,4,0,gold],[7.75,14,2.5,12,steel],[31.25,16,29.5,32,blue]]){let p=part(4,-215,1098+y,0,82,190+d*2,80,0,d,0);if(h==4){for(let i=0;i<12;i++)mesh(p,new T.SphereGeometry(2,16,12),gold,11*Math.sin(i*.524),-.5,11*Math.cos(i*.524))}else cy(p,c,0,0,0,r,h);if(h>10){cy(p,gold,0,-8,0,2.5,34,'z');cy(p,steel,0,-8,0,2.15,35,'z')}
 if(h==4||d<0||h>10)turn(p,'y',h==4?-1.25:-2.5)}
-
 for(let x of [-289,-141])for(let y of [410,280]){
 let f=part(5,x,y,0,x==-289?-132:102,-40,351,x==-289?-68:68,0,0)
 box(f,steel,0,-50,-37,62,8,160);f=group(f);f.rotation.y=Math.PI/2
@@ -390,73 +396,69 @@ for(let z of [-26,25]){let p=part(6,-215,132,z,-155,-212,337+z*4,0,0,z*2);plate(
 let back=part(0,0,0,0,170,0,-651);let rearDrive=group(back,-231,132,-187);rearDrive.rotation.x=-Math.PI/2;motor(rearDrive,0,0,0,36,135);for(let [x,y,r] of [[-231,132,16],[230,520,38.2],[-12,340,17]]){disc(back,navy,x,y,-171,r,18);disc(back,alu,x,y,-180,8,8)}
 for(let i of [-1,1])rod(back,black,[-231-i*10,132+i*12,-171],[230-i*24,520+i*29,-171],4)
 let rearShell=part(0,0,0,0,170,0,-1060)
-
 {
- const enamel=skin(1,0x91899a,.12),tinted=skin(.22,0x8192a9,.055),trim=0xc65c20
- const a=Math.atan2(245,290),co=Math.cos(a),si=Math.sin(a)
- function rectangle(x,y,w,h){
-  let g=new T.Shape()
-  g.moveTo(x-w/2,y-h/2);g.lineTo(x+w/2,y-h/2);g.lineTo(x+w/2,y+h/2);g.lineTo(x-w/2,y+h/2);g.closePath();return g
- }
- function oval(r){
-  let s=new T.Shape()
-  for(let sign of [1,-1])for(let j=0;j<=28;j++){
-   let t=(j/28-.5)*Math.PI+(sign<0?Math.PI:0),x=sign*190+r*Math.cos(t),y=r*Math.sin(t)
-   s[sign===1&&!j?'moveTo':'lineTo'](85+x*co-y*si,398+x*si+y*co)
-  }
-  s.closePath();return s
- }
- function sheet(shape,z,d,c){
-  return mesh(rearShell,new T.ExtrudeGeometry(shape,{depth:d,bevelEnabled:false,curveSegments:14}),c,0,0,z)
- }
- let cover=rectangle(0,500,680,970)
- cover.holes.push(oval(69),rectangle(-237,132,144,120))
- for(let x of [-126,126])for(let j=0;j<6;j++)cover.holes.push(rectangle(x,725+19*j,212,7))
- sheet(cover,-262,4,enamel)
- for(let x of [-338,338])box(rearShell,enamel,x,500,-191.5,4,970,133)
- for(let y of [17,983])box(rearShell,enamel,0,y,-191.5,672,4,133)
- sheet(oval(83),-266,4,tinted)
- let frameShape=oval(92);frameShape.holes.push(oval(70));sheet(frameShape,-269,3,trim)
- function fastener(x,y,z,r=4){
-  disc(rearShell,steel,x,y,z-2,r,4)
-  box(rearShell,ink,x,y,z-4.2,1.45*r,1.4,.5).rotation.z=.37
- }
- for(let i of [-1,1])for(let j of [-190,0,190]){
-  fastener(85+j*co-i*80*si,398+j*si+i*80*co,-269)
- }
- for(let k of [-270,270])fastener(85+k*co,398+k*si,-269)
- for(let x of [-316,316])for(let y of [36,380,950]){
-  disc(back,steel,x,y,-191.5,9,133)
-  fastener(x,y,-262,6)
- }
- const hood=skin(1,0x344558,.19)
- let face=rectangle(-237,132,162,136)
- for(let j=-2;j<=2;j++)face.holes.push(rectangle(-237,132+18*j,91,7))
- sheet(face,-371,4,hood)
- for(let x of [-316,-158])box(rearShell,hood,x,132,-314.5,4,136,105)
- for(let y of [66,198])box(rearShell,hood,-237,y,-314.5,154,4,105)
- for(let x of [-322,-152]){
-  box(rearShell,hood,x,132,-264,8,126,4)
-  for(let y of [83,181])fastener(x,y,-266,3.5)
- }
- // Bearing carriers on the motor, tensioner and winding axes.
- for(let [x,y,r] of [[230,520,29],[-12,340,13],[-231,132,13]]){
-  disc(back,steel,x,y,-143,r,36)
-  disc(back,steel,x,y,-183,r*.65,6)
- }
- box(back,steel,-12,340,-132,80,62,14)
- box(back,ink,-231,132,-192,94,90,6)
+const enamel=skin(1,0x91899a,.12),tinted=skin(.22,0x8192a9,.055),trim=0xc65c20
+const a=Math.atan2(245,290),co=Math.cos(a),si=Math.sin(a)
+function rectangle(x,y,w,h){
+let g=new T.Shape()
+g.moveTo(x-w/2,y-h/2);g.lineTo(x+w/2,y-h/2);g.lineTo(x+w/2,y+h/2);g.lineTo(x-w/2,y+h/2);g.closePath();return g
 }
-
-
+function oval(r){
+let s=new T.Shape()
+for(let sign of [1,-1])for(let j=0;j<=28;j++){
+let t=(j/28-.5)*Math.PI+(sign<0?Math.PI:0),x=sign*190+r*Math.cos(t),y=r*Math.sin(t)
+s[sign===1&&!j?'moveTo':'lineTo'](85+x*co-y*si,398+x*si+y*co)
+}
+s.closePath();return s
+}
+function sheet(shape,z,d,c){
+return mesh(rearShell,new T.ExtrudeGeometry(shape,{depth:d,bevelEnabled:false,curveSegments:14}),c,0,0,z)
+}
+let cover=rectangle(0,500,680,970)
+cover.holes.push(oval(69),rectangle(-237,132,144,120))
+for(let x of [-126,126])for(let j=0;j<6;j++)cover.holes.push(rectangle(x,725+19*j,212,7))
+sheet(cover,-262,4,enamel)
+for(let x of [-338,338])box(rearShell,enamel,x,500,-191.5,4,970,133)
+for(let y of [17,983])box(rearShell,enamel,0,y,-191.5,672,4,133)
+sheet(oval(83),-266,4,tinted)
+let frameShape=oval(92);frameShape.holes.push(oval(70));sheet(frameShape,-269,3,trim)
+function fastener(x,y,z,r=4){
+disc(rearShell,steel,x,y,z-2,r,4)
+box(rearShell,ink,x,y,z-4.2,1.45*r,1.4,.5).rotation.z=.37
+}
+for(let i of [-1,1])for(let j of [-190,0,190]){
+fastener(85+j*co-i*80*si,398+j*si+i*80*co,-269)
+}
+for(let k of [-270,270])fastener(85+k*co,398+k*si,-269)
+for(let x of [-316,316])for(let y of [36,380,950]){
+disc(back,steel,x,y,-191.5,9,133)
+fastener(x,y,-262,6)
+}
+const hood=skin(1,0x344558,.19)
+let face=rectangle(-237,132,162,136)
+for(let j=-2;j<=2;j++)face.holes.push(rectangle(-237,132+18*j,91,7))
+sheet(face,-371,4,hood)
+for(let x of [-316,-158])box(rearShell,hood,x,132,-314.5,4,136,105)
+for(let y of [66,198])box(rearShell,hood,-237,y,-314.5,154,4,105)
+for(let x of [-322,-152]){
+box(rearShell,hood,x,132,-264,8,126,4)
+for(let y of [83,181])fastener(x,y,-266,3.5)
+}
+for(let [x,y,r] of [[230,520,29],[-12,340,13],[-231,132,13]]){
+disc(back,steel,x,y,-143,r,36)
+disc(back,steel,x,y,-183,r*.65,6)
+}
+box(back,steel,-12,340,-132,80,62,14)
+box(back,ink,-231,132,-192,94,90,6)
+}
 const machined=0xb7bdc1,armColor=0xc67832,anodized=0x244774
 function slot(p,x,y,z,r=5){disc(p,steel,x,y,z+1.6,r,3.2);box(p,black,x,y,z+3.25,r*1.85,.29*r,.2).rotation.z=-.17}
 function washer(p,x,y,z){disc(p,machined,x,y,z+1,12,2);slot(p,x,y,z+2)}
 function mount(p,x,y,z,s,t,r=3.8){for(let i of [-1,1])for(let j of [-1,1]){disc(p,steel,x+i*s,y+j*t,z+1,r*1.32,2);slot(p,x+i*s,y+j*t,z+2,r)}}
 function plate(p,c,x,y,z,w,h,d,holes){
- let s=new T.Shape;s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath()
- for(let [a,b,r] of holes){let path=new T.Path;path.absarc(a,b,r,0,Math.PI*2,true);s.holes.push(path)}
- return mesh(p,new T.ExtrudeGeometry(s,{depth:d,bevelEnabled:false,curveSegments:24}),c,x,y,z-d/2)}
+let s=new T.Shape;s.moveTo(-w/2,-h/2);s.lineTo(w/2,-h/2);s.lineTo(w/2,h/2);s.lineTo(-w/2,h/2);s.closePath()
+for(let [a,b,r] of holes){let path=new T.Path;path.absarc(a,b,r,0,Math.PI*2,true);s.holes.push(path)}
+return mesh(p,new T.ExtrudeGeometry(s,{depth:d,bevelEnabled:false,curveSegments:24}),c,x,y,z-d/2)}
 let arm=part(7,187,736,-30,362,73,147,0,60,20)
 plate(arm,armColor,0,0,0,140,32,12,[[-52,0,8],[52,0,8]])
 let pivot=part(7,239,736,0,362,73,32,0,60,-75)
@@ -465,26 +467,25 @@ disc(pivot,steel,0,0,-29,8,12);washer(pivot,0,0,-23)
 let pin=part(7,135,736,0,362,73,213,0,60,64)
 disc(pin,steel,0,0,-12,8,48);disc(pin,machined,0,0,-17.5,13,15);disc(pin,steel,0,0,-37,11.5,4)
 for(let [x,y,k] of [[-175,55,1],[-25,55,1],[55,875,-1],[215,875,-1],[135,736,1]]){
- let moving=y==736
- let hub=part(7,x,y,0,362,moving?73:(y-520)*.35,301,0,moving?60:0,125)
- let wheel=turn(group(hub),'z',k*4.5)
- disc(wheel,anodized,0,0,0,39.125,20)
- for(let i of [-1,1]){disc(wheel,anodized,0,0,7*i,46,6);disc(wheel,anodized,0,0,10*i,30,2)}
- washer(hub,0,0,12)
- if(!moving){let ax=part(7,x,y,0,362,(y-520)*.35,49,0,0,-56)
- disc(ax,machined,0,0,-57.5,12,95);disc(ax,machined,0,0,-101,27,8);disc(ax,steel,0,0,1,8,22);mount(ax,0,0,-97,14,14,3)}
+let moving=y==736
+let hub=part(7,x,y,0,362,moving?73:(y-520)*.35,301,0,moving?60:0,125)
+let wheel=turn(group(hub),'z',k*4.5)
+disc(wheel,anodized,0,0,0,39.125,20)
+for(let i of [-1,1]){disc(wheel,anodized,0,0,7*i,46,6);disc(wheel,anodized,0,0,10*i,30,2)}
+washer(hub,0,0,12)
+if(!moving){let ax=part(7,x,y,0,362,(y-520)*.35,49,0,0,-56)
+disc(ax,machined,0,0,-57.5,12,95);disc(ax,machined,0,0,-101,27,8);disc(ax,steel,0,0,1,8,22);mount(ax,0,0,-97,14,14,3)}
 }
 const seat=part(7,230,520,0,428,0,8,0,-35,-96)
 plate(seat,machined,0,0,-102,236,254,6,[[0,0,30.5]]);mount(seat,0,0,-99,96,106,5)
 box(seat,steel,0,0,-95,126,116,8);mount(seat,0,0,-91,52,46,5);disc(seat,machined,0,0,-101,30,88);disc(seat,steel,0,0,-52,21,10);disc(seat,ink,0,0,-30,10,60)
 const ramp=4.75/10.5,helixAngle=13.051645
 function grooveAt(t){
- t=(t%15+15)%15
- const a=t%7.5,b=Math.min(a,7.5-a),k=Math.min(1,b/ramp)
- const z=b<ramp?-37+5.25*b*k:(b-3.75)*10.5
- return [(a<=3.75?1:-1)*(t<7.5?1:-1)*z,helixAngle+(t<7.5?-1:1)*Math.atan(k*Math.tan(helixAngle*Math.PI/180))*180/Math.PI]
+t=(t%15+15)%15
+const a=t%7.5,b=Math.min(a,7.5-a),k=Math.min(1,b/ramp)
+const z=b<ramp?-37+5.25*b*k:(b-3.75)*10.5
+return [(a<=3.75?1:-1)*(t<7.5?1:-1)*z,helixAngle+(t<7.5?-1:1)*Math.atan(k*Math.tan(helixAngle*Math.PI/180))*180/Math.PI]
 }
-
 const traverse=part(7,314,707,0,550,80,70,60,0,-63)
 const spindle=group(traverse),carriage=part(7,314,707,0,551,80,228,60,0,41),slide=group(carriage)
 const second=part(7,230,520,-238,430,50,-520,0,0,-136)
@@ -493,31 +494,29 @@ let pawl,gearIn,isolateSlot=false
 {
 const dark=0x224665,accent=0xe37726
 function bush(p,c,x,y,z,r,h,hole){
- let q=group(p,x,y,z);q.rotation.x=Math.PI/2
- return sleeve(q,c,0,r,hole,h)
+let q=group(p,x,y,z);q.rotation.x=Math.PI/2
+return sleeve(q,c,0,r,hole,h)
 }
 pawl=group(slide),gearIn=group(traverse)
-
 function cutDiamond(){
- // Sweep both centre lines on the unwrapped cylinder, storing the deepest cut at crossings.
- const g=new T.BufferGeometry(),N=64,M=416,depth=new Float32Array(N*(M+1))
- const track=null
- for(let j=0;j<=720;j+=.25){
-  let z=track?track[Math.floor(j)]+(j%1)*(track[Math.ceil(j)]-track[Math.floor(j)]):grooveAt(j/48)[0],u=-j*N/48,v=(z+40)*M/80
-  for(let a=Math.floor(u)-2;a<=u+2;a++)for(let b=Math.floor(v)-7;b<=v+7;b++){
-   let r2=1.44-((a-u)*47.124/N)**2-((b-v)*80/M)**2
-   if(r2>0){let ix=b*N+(a%N+N)%N;depth[ix]=Math.max(depth[ix],Math.sqrt(r2))}
-  }
- }
- let pos=[],rgb=[],idx=[]
- for(let b=0;b<=M;b++)for(let a=0;a<N;a++){
-  let i=b*N+a,j=b*N+(a+1)%N,w=a*2*Math.PI/N,r=7.5-depth[i],f=1-depth[i]*.62
-  pos.push(r*Math.cos(w),r*Math.sin(w),80*b/M-40);rgb.push(.55*f,.65*f,.75*f)
-  if(b<M)idx.push(i,j,i+N,j,j+N,i+N)
- }
- g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setAttribute('color',new T.Float32BufferAttribute(rgb,3));g.setIndex(idx);g.computeVertexNormals()
- let shaft=mesh(spindle,g,new T.MeshStandardMaterial({vertexColors:true,roughness:.48,metalness:.27}),0,0,0)
- shaft.userData.smooth=true
+const g=new T.BufferGeometry(),N=64,M=416,depth=new Float32Array(N*(M+1))
+const track=null
+for(let j=0;j<=720;j+=.25){
+let z=track?track[Math.floor(j)]+(j%1)*(track[Math.ceil(j)]-track[Math.floor(j)]):grooveAt(j/48)[0],u=-j*N/48,v=(z+40)*M/80
+for(let a=Math.floor(u)-2;a<=u+2;a++)for(let b=Math.floor(v)-7;b<=v+7;b++){
+let r2=1.44-((a-u)*47.124/N)**2-((b-v)*80/M)**2
+if(r2>0){let ix=b*N+(a%N+N)%N;depth[ix]=Math.max(depth[ix],Math.sqrt(r2))}
+}
+}
+let pos=[],rgb=[],idx=[]
+for(let b=0;b<=M;b++)for(let a=0;a<N;a++){
+let i=b*N+a,j=b*N+(a+1)%N,w=a*2*Math.PI/N,r=7.5-depth[i],f=1-depth[i]*.62
+pos.push(r*Math.cos(w),r*Math.sin(w),80*b/M-40);rgb.push(.55*f,.65*f,.75*f)
+if(b<M)idx.push(i,j,i+N,j,j+N,i+N)
+}
+g.setAttribute('position',new T.Float32BufferAttribute(pos,3));g.setAttribute('color',new T.Float32BufferAttribute(rgb,3));g.setIndex(idx);g.computeVertexNormals()
+let shaft=mesh(spindle,g,new T.MeshStandardMaterial({vertexColors:true,roughness:.48,metalness:.27}),0,0,0)
+shaft.userData.smooth=true
 }
 cutDiamond()
 disc(spindle,alu,0,0,61,7.5,42)
@@ -534,7 +533,6 @@ let tongue=new T.Shape()
 tongue.moveTo(-2.45,7);tongue.quadraticCurveTo(0,6.12,2.45,7)
 tongue.lineTo(2.45,8);tongue.lineTo(-2.45,8);tongue.closePath()
 mesh(pawl,new T.ExtrudeGeometry(tongue,{depth:1.12,bevelEnabled:false}),accent,0,0,-.56)
-
 disc(spindle,steel,0,0,82.1,7.5,.2)
 disc(spindle,orange,4,0,82.3,1.6,.3)
 disc(traverse,steel,0,-40,-11,6,188)
@@ -544,9 +542,8 @@ plate(traverse,dark,0,0,-116,44,52,10,[[0,0,8],...[[-16,20],[16,20],[-16,-20],[1
 bolts(traverse,0,0,-103,16,20,4)
 bush(traverse,dark,0,0,-141.5,14,41,7.55)
 for(let k of [-1,1]){
- stops.push(bush(traverse,accent,0,-40,k*63,11,10,6.1))
- cy(traverse,ink,0,-29,k*63,2,2)
-
+stops.push(bush(traverse,accent,0,-40,k*63,11,10,6.1))
+cy(traverse,ink,0,-29,k*63,2,2)
 }
 plate(slide,dark,0,-5.1,0,38,25.8,32,[[0,5.1,7.6]])
 horizontal(slide,dark,0,11.3,0,38,32,7,[[0,0,5.2]])
@@ -558,49 +555,47 @@ horizontal(slide,steel,0,19.5,0,34,24,3,[[0,0,3.1],[-13,0,1.6],[13,0,1.6]])
 for(let k of [-1,1])cy(slide,ink,k*13,22,0,2.5,2)
 let bracket=group(second);bracket.rotation.z=-Math.atan2(84,187)
 for(let y of [0,205]){
- let wheel=group(bracket,0,y,0);pulleys.push(wheel)
- disc(wheel,navy,0,0,0,15.8,14)
- for(let z of [-7,7])disc(wheel,blue,0,0,z,18,1.5)
- disc(wheel,steel,0,0,-10,8,4);disc(wheel,orange,11,0,-8,2,.7)
+let wheel=group(bracket,0,y,0);pulleys.push(wheel)
+disc(wheel,navy,0,0,0,15.8,14)
+for(let z of [-7,7])disc(wheel,blue,0,0,z,18,1.5)
+disc(wheel,steel,0,0,-10,8,4);disc(wheel,orange,11,0,-8,2,.7)
 }
 disc(second,steel,0,0,20,7,24)
 for(let k of [-1,1])box(bracket,black,k*16,102.5,0,2,205,10)
 for(let y of [0,205]){
- let arc=mesh(bracket,new T.TorusGeometry(16,1,6,32,Math.PI),black,0,y,0)
- arc.scale.z=5;if(!y)arc.rotation.z=Math.PI
+let arc=mesh(bracket,new T.TorusGeometry(16,1,6,32,Math.PI),black,0,y,0)
+arc.scale.z=5;if(!y)arc.rotation.z=Math.PI
 }
 for(let p of [traverse,second,carriage])p.userData.r14=true
 }
-
 function linkDrive(n){
- let t=3.75-n/6,[z,angle]=grooveAt(t)
- slide.position.z=z
- spindle.rotation.z=-2*Math.PI*(n%6)/6
- pawl.rotation.y=(angle-helixAngle)*Math.PI/180
- for(let w of [reel,gearIn,...pulleys])w.rotation.z=-2*Math.PI*(n%1)
+let t=3.75-n/6,[z,angle]=grooveAt(t)
+slide.position.z=z
+spindle.rotation.z=-2*Math.PI*(n%6)/6
+pawl.rotation.y=(angle-helixAngle)*Math.PI/180
+for(let w of [reel,gearIn,...pulleys])w.rotation.z=-2*Math.PI*(n%1)
 }
-function showGroove(){
- isolateSlot=!isolateSlot
- if(isolateSlot){dest=[314,714,0,107,-1.57,.32];auto=false}
- else reset()
- renderUI()
+function showGroove(){dancerView=false;
+isolateSlot=!isolateSlot
+if(isolateSlot){dest=[314,714,0,107,-1.57,.32];auto=false}
+else reset()
+renderUI()
 }
-
 let reel=turn(part(7,230,520,0,498,0,340),'z',0)
 let coil=cy(reel,copper,0,0,0,40,76,'z',96)
 let wrap=sleeve(reel,copper,0,40.1,40,76);wrap.rotation.x=Math.PI/2
 const wrapPos=wrap.geometry.attributes.position,wrapBase=wrapPos.array.slice()
 function windLayer(){
- let R=dia/2
- coil.visible=!reel.userData.cad
- wrap.visible=R>40.001
- if(!wrap.visible||wrap.userData.r===R)return
- wrap.userData.r=R
- for(let j=0;j<wrapPos.count;j++){
- let x=wrapBase[3*j],z=wrapBase[3*j+2]
- if(Math.hypot(x,z)>40.05){wrapPos.setX(j,x*R/40.1);wrapPos.setZ(j,z*R/40.1)}
- }
- wrapPos.needsUpdate=true;wrap.geometry.computeBoundingSphere()
+let R=dia/2
+coil.visible=!reel.userData.cad
+wrap.visible=R>40.001
+if(!wrap.visible||wrap.userData.r===R)return
+wrap.userData.r=R
+for(let j=0;j<wrapPos.count;j++){
+let x=wrapBase[3*j],z=wrapBase[3*j+2]
+if(Math.hypot(x,z)>40.05){wrapPos.setX(j,x*R/40.1);wrapPos.setZ(j,z*R/40.1)}
+}
+wrapPos.needsUpdate=true;wrap.geometry.computeBoundingSphere()
 }
 const ringBatch=new T.InstancedMesh(new T.TorusGeometry(40,.76,6,72),new T.MeshStandardMaterial({color:0xe67c30,roughness:.51}),43)
 ringBatch.frustumCulled=false
@@ -608,13 +603,13 @@ for(let i=0;i<43;i++)ringBatch.setMatrixAt(i,new T.Matrix4().makeTranslation(0,0
 reel.add(ringBatch)
 const rings=[ringBatch],ringBase=ringBatch.geometry.attributes.position.array.slice()
 function windRidges(){
- if(ringBatch.userData.dia===dia)return
- let a=ringBatch.geometry.attributes.position
- for(let j=0;j<a.count;j++){
-  let x=ringBase[j*3],y=ringBase[j*3+1],r=1+(dia/2-40)/Math.hypot(x,y)
-  a.setX(j,x*r);a.setY(j,y*r)
- }
- a.needsUpdate=true;ringBatch.userData.dia=dia
+if(ringBatch.userData.dia===dia)return
+let a=ringBatch.geometry.attributes.position
+for(let j=0;j<a.count;j++){
+let x=ringBase[j*3],y=ringBase[j*3+1],r=1+(dia/2-40)/Math.hypot(x,y)
+a.setX(j,x*r);a.setY(j,y*r)
+}
+a.needsUpdate=true;ringBatch.userData.dia=dia
 }
 for(let z of [-43,43]){let s=new T.Shape;s.absarc(0,0,103,0,Math.PI*2,false);for(let i of [-49,49])for(let j of [-49,49]){let h=new T.Path;h.absarc(i,j,22,0,Math.PI*2,true);s.holes.push(h)}mesh(reel,new T.ExtrudeGeometry(s,{depth:6,bevelEnabled:false,curveSegments:44}),navy,0,0,z-3)}
 disc(reel,blue,0,0,49,33,7);cy(reel,orange,0,0,59,19,16,'z',8);disc(reel,steel,0,0,69,7,5);disc(reel,orange,0,88,47.5,5,3)
@@ -632,17 +627,17 @@ let shadowCanvas=document.createElement('canvas');shadowCanvas.width=shadowCanva
 let shadow=mesh(scene,new T.PlaneGeometry(2900,1350),new T.MeshBasicMaterial({map:new T.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false}),-550,-105,0);shadow.rotation.x=-Math.PI/2
 turn(neck,'y',-2.5)
 const leaders=parts.map(p=>{
- let a=p.pos.clone()
- if(p.o===base)a.x=-550
- if(p.o===frame)a.y=500
- if(p.o===rearShell)a.set(0,500,-260)
- if(p.o===stand)a.y=210
- let line=new T.Line(new T.BufferGeometry().setFromPoints([a,a.clone()]),new T.LineDashedMaterial({color:0x41658c,dashSize:13,gapSize:8,transparent:true,opacity:.62}))
- line.frustumCulled=false;scene.add(line);return {line,p,a}
+let a=p.pos.clone()
+if(p.o===base)a.x=-550
+if(p.o===frame)a.y=500
+if(p.o===rearShell)a.set(0,500,-260)
+if(p.o===stand)a.y=210
+let line=new T.Line(new T.BufferGeometry().setFromPoints([a,a.clone()]),new T.LineDashedMaterial({color:0x41658c,dashSize:13,gapSize:8,transparent:true,opacity:.62}))
+line.frustumCulled=false;scene.add(line);return {line,p,a}
 })
 function liftChip(m,h,i){
- let a=(h-14)*Math.PI/35-aug.rotation.y+Math.PI,r=22+5*Math.sin(i),x=r*Math.cos(a)
- m.position.set(-800+.28*h+.96*x,100+.96*h-.28*x,r*Math.sin(a))
+let a=(h-14)*Math.PI/35-aug.rotation.y+Math.PI,r=22+5*Math.sin(i),x=r*Math.cos(a)
+m.position.set(-800+.28*h+.96*x,100+.96*h-.28*x,r*Math.sin(a))
 }
 function motion(dt){
 let factor=rate/200,rpm=4.5*80/dia*factor
@@ -652,7 +647,7 @@ windRidges()
 travel+=dt*19*factor;turns+=dt*rpm/60
 linkDrive(turns)
 thread.visible=focus===0&&exp<.05
-dots.forEach((m,i)=>{m.visible=mode===2;if(m.visible)m.position.copy(route.getPoint((travel/route.getLength()+i/29)%1))})
+dots.forEach((m,i)=>{m.visible=mode===2;if(m.visible)m.position.copy(dancerPoint((travel/route.getLength()+i/29)%1))})
 chips.forEach((m,i)=>{m.visible=mode==2&&(!focus||focus==(i<20?1:2));if(!m.visible)return;let q=(travel/(i<20?60:420)+i*.047)%1,s=Math.sin(i*33);if(i<20)m.position.set(-1070+s*75,760-q*156,Math.cos(i*4)*43);else liftChip(m,165+956*q,i);m.rotation.z=q*16})
 }
 </script><script>const paths=['M12 2 2 7.5v10L12 23l10-5.5v-10ZM2 7.5 12 13l10-5.5M12 13v10','M2 7l10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5','M5 3v18l15-9Z','M3 4h18v16H3ZM3 10h18M3 15h18M10 10v10','M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5','M4 10a8 8 0 1 1 1 7M4 4v6h6','M4 12h16M12 4v16','M4 12h16','M2 12Q12 -4 22 12 12 28 2 12ZM15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0','M9 6l6 6-6 6','M8 5v14M16 5v14','M3 5h18v14H3ZM3 16l6-6 5 5 3-3 4 4','M3 12a9 9 0 1 1 18 0 9 9 0 1 1-18 0M3 12h18M12 3c-5 6-5 12 0 18 5-6 5-12 0-18','M2 5h20l-5 7H7ZM10 17a4 4 0 1 1-8 0 4 4 0 1 1 8 0M22 17a4 4 0 1 1-8 0 4 4 0 1 1 8 0','M3 21 11 3h9l-8 18ZM8 10l8 4M6 15l8 3M10 5l8 4','M7 2h10v15l-5 5-5-5ZM7 7h10M7 12h10','M3 5q9-6 18 0v4q-9 6-18 0ZM3 14v4q9 6 18 0v-4M3 13q9 6 18 0','M12 12C-2 4 18-4 12 12c8-14 16 6 0 0 14 8-6 16 0 0-8 14-16-6 0 0','M11 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M23 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v20','M2 12a10 10 0 1 1 20 0 10 10 0 1 1-20 0M8 12a4 4 0 1 1 8 0 4 4 0 1 1-8 0M12 2v6m0 8v6M2 12h6m8 0h6']
@@ -663,21 +658,22 @@ let mode=0,focus=0,exp=0,target=0,play=false,auto=false,xray=false,labels=true,r
 const ok=typeof window.WebGLRenderingContext!='undefined'&&!!$('canvas').getContext('webgl2')||!!$('canvas').getContext('webgl')
 let rearView=false
 function inspectRear(){
- if(rearView){reset()}else{
-  rearView=true;auto=tour=false
-  dest=[-40,476,-165,1410,3.52,.19]
- }
- renderUI()
+if(rearView){reset()}else{
+rearView=true;auto=tour=false
+dest=[-40,476,-165,1410,3.52,.19]
 }
-function reset(){if(isolateSlot)queueMicrotask(renderUI);isolateSlot=false;rearView=false;dest=(focus?D[focus][2]:D[0][2]).slice();if(focus==4)dest[3]=118;if(focus==8){dest[0]=265;dest[1]=692;dest[3]=357;dest[4]=-1.01;dest[5]=.22};auto=false;tools()}
+renderUI()
+}
+function reset(){if(dancerView)queueMicrotask(renderUI);dancerView=false;if(isolateSlot)queueMicrotask(renderUI);isolateSlot=false;rearView=false;dest=(focus?D[focus][2]:D[0][2]).slice();if(focus==4)dest[3]=118;if(focus==8){dest[0]=265;dest[1]=692;dest[3]=357;dest[4]=-1.01;dest[5]=.22};auto=false;tools()}
 function tools(){$('tools').innerHTML=['复位视角','放大','缩小','自动旋转','显示标注','带边线上色'].map((t,i)=>'<button title="'+t+'" class="'+([false,false,false,auto,labels,outlines][i]?'on':'')+'" onclick="tool('+i+')">'+icon([5,6,7,12,8,0][i])+'</button>').join('')}
 function tool(i){if(!i){reset();renderUI()}if(i==1||i==2)zoom(i==1?.8:1.25);if(i==3)auto=!auto;if(i==4)labels=!labels;if(i==5)outlines=!outlines;tools()}
 function zoom(k){if(mode==3)follow=false;dest[3]=Math.min(6000,Math.max(30,dest[3]*k))}
-function change(m,i=0,keep=false){const stay=isolateSlot&&i===8&&m===2;isolateSlot=false;if(mode==3){rate=priorRate;dia=priorDia}if(!keep)tour=false;if(m!==1&&mode===1)exp=0;if(m==2&&i==8&&focus!=8||m==2&&i==8&&mode!=2)speed=64;else if(i!=8&&speed>16)speed=4;focus=i;mode=m;play=m==2;xray=i==8?false:m==2||!!i||m==1;target=m==1?1:0;if(stay){isolateSlot=true;auto=false}else reset();renderUI()}
+function change(m,i=0,keep=false){dancerView=false;const stay=isolateSlot&&i===8&&m===2;isolateSlot=false;if(mode==3){rate=priorRate;dia=priorDia}if(!keep)tour=false;if(m!==1&&mode===1)exp=0;if(m==2&&i==8&&focus!=8||m==2&&i==8&&mode!=2)speed=64;else if(i!=8&&speed>16)speed=4;focus=i;mode=m;play=m==2;xray=i==8?false:m==2||!!i||m==1;target=m==1?1:0;if(stay){isolateSlot=true;auto=false}else reset();renderUI()}
 function currentPart(){return focus}
 function selectPart(i){change(mode,i)}
 function rows(s){let a=s.split('|'),v='';for(let j=0;j<a.length;j+=2)v+='<div class="line"><small>'+a[j]+'</small><b>'+a[j+1]+'</b></div>';return v}
 function renderUI(){
+queueMicrotask(dockGauge)
 if(typeof mechanism!=='undefined'&&mode!==3&&expandedMech)mechanism.click()
 $('view').classList.toggle('flow',mode===3)
 returnView()
@@ -692,15 +688,19 @@ $('sub').textContent=mode==2?'运动学示意 · 颗粒、丝路与扇叶速度�
 $('bar').innerHTML=(focus?btn(-1,'← 整机','change(mode)'):'')+(mode==1?btn(-1,target?'收拢':'展开','toggleExp()','primary')+'<input aria-label="展开程度" type="range" id="extent" value="'+target*100+'" oninput="target=this.value/100"><b id="pct"></b>':mode==2?btn(play?10:2,play?'暂停':'播放','play=!play;renderUI()','primary')+'<select aria-label="播放速度" onchange="speed=+this.value">'+(focus===8?[1,4,16,32,64,96]:[.5,1,2,4,8,16]).map(i=>'<option value="'+i+'" '+(speed==i?'selected':'')+'>'+i+'×</option>').join('')+'</select>':(focus?btn(2,'运行仿真','change(2,focus)','primary'):btn(2,'全流程回收','startFlow()','primary')))+btn(8,'透视','xray=!xray;renderUI()',xray?'on':'')+(!focus||tour?btn(tour?10:11,tour?'结束导览':'自动导览','guide()'):btn(1,mode==1?'装配':'爆炸','change(mode==1?0:1,focus)'))
 if(mode===0&&!focus&&!tour)$('bar').innerHTML+=btn(-1,rearView?'正面':'背面','inspectRear()',rearView?'on':'')
 if(rearView&&mode===0&&!focus){
- $('title').textContent='后传动防护罩'
- $('sub').textContent=xray?'同步带 · 张紧轮 · 电机':'开启透视查看同步带、张紧轮与电机'
+$('title').textContent='后传动防护罩'
+$('sub').textContent=xray?'同步带 · 张紧轮 · 电机':'开启透视查看同步带、张紧轮与电机'
 }
-let v='',d=D[focus]
+let v='',d=dancerView?['浮轮张紧','E05',null,'摆臂右端绕固定销转动。浮轮下摆时，两个固定导轮之间的丝路变长。浮轮抬起时，暂存的线材送往卷盘。','运动形式|绕支点摆动|参考位置|摆臂水平|数据性质|几何示意']:D[focus]
 if(focus)v='<div class="row"><h2>'+d[0]+'</h2><span class="badge">'+d[1]+'</span></div><p>'+d[3]+'</p>'+rows(d[4])+'<div class="row">'+btn(-1,'‹ 上一部件','selectPart(focus==1?8:focus-1)')+btn(-1,'下一部件 ›','selectPart(focus%8+1)')+'</div>'
 else if(mode!=2)v='<div class="row"><h2>设计指标</h2><span class="badge">R15 设计值</span></div><div class="metric">'+[['目标净产量','200','g/h'],['冷态丝径','1.75','± 0.05 mm'],['牵引线速','1.118','m/min'],['目标料温','200','°C']].map(a=>'<div><small>'+a[0]+'</small><b>'+a[1]+' <i>'+a[2]+'</i></b></div>').join('')+'</div>'
 if(mode==2)v+='<div class="row"><h2>运动演示</h2><span class="badge">示意</span></div><p class="row">收卷进度<input aria-label="收卷进度" type="range" min="0" max="100" style="width:50%" value="'+(dia-80)+'" oninput="dia=80+Number(this.value);stats()"><b id="diam"></b></p><p>恒定线速下，卷径越大，卷盘转速越低。可拖动滑块对比空卷和满卷。</p>'
-if(focus===8&&mode!=1)v=btn(-1,isolateSlot?'恢复装配':'隔离槽轴与拨块','showGroove()','wide border')+v
-if(focus===8||focus===7)v=btn(2,'排线原理动画','openTraverse()','wide primary')+v
+if(dancerView){$('code').textContent='R15　/　浮轮机构';$('title').textContent='浮轮张紧 · 储放线';$('sub').textContent='右端铰接 · 下摆储线 / 抬升放线'}
+if(focus===8&&!dancerView&&mode!=1)v=btn(-1,isolateSlot?'恢复装配':'隔离槽轴与拨块','showGroove()','wide border')+v
+if(focus===8||focus===7)v=btn(2,'排线原理动画','openTraverse(8)','wide border')+v
+v=btn(2,focus?['','粉碎原理动画','提升原理动画','挤出原理动画','止推原理动画','风冷测径原理动画','牵引原理动画','收卷原理动画','张紧原理动画'][focus]:'原理动画 · 全部 12 项','openTraverse('+[1,1,2,3,4,5,6,9,7][focus]+')','wide primary')+v
+if((focus===8||focus===7||(!focus&&mode===2))&&mode!==1)v=btn(2,dancerView?'返回排线视角':'浮轮储放线特写',dancerView?'change(2,8)':'watchDancer()','wide border')+v
+if(rearView||focus===8)v=btn(2,'背面滑动张紧轮','openTraverse(11)','wide border')+v
 if(!focus)v+='<div class="row"><h2>部件特写</h2><small>08 个机构</small></div><div style="margin-top:10px">'+D.slice(1).map((d,i)=>'<button class="item" onclick="selectPart('+(i+1)+')"><span>'+icon(i+13)+'</span>'+d[0]+'<small>'+d[1]+'</small>'+icon(9)+'</button>').join('')+'</div>'
 $('side').innerHTML='<div class="fade">'+v+'<p>© huangxiaoP996 · 公开演示版<br>模型比例和运动已简化，仅用于说明工作原理。设计目标尚需样机验证。</p></div>'
 $('side').scrollTop=0;stats()
@@ -711,51 +711,48 @@ function toggleExp(){target=target>.5?0:1;renderUI()}
 function stats(){if($('diam'))$('diam').textContent=Math.round(dia-80)+'%'}
 function guide(){if(tour)return change(0);tour=true;next=performance.now()+5100;change(2,1,true)}
 $('full').innerHTML=icon(4);$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
-
 const cv=$('canvas')
 const pointers=new Map(),smallView=matchMedia('(max-width:860px),(max-height:520px) and (max-width:1024px)')
 function returnView(){if(smallView.matches&&window.scrollY>0)window.scrollTo({top:0,behavior:'instant'})}
 function pairDistance(){let [a,b]=[...pointers.values()];return Math.hypot(a.x-b.x,a.y-b.y)}
 let lastTap=0,tapX=0,tapY=0,moved=false
 cv.onpointerdown=e=>{
- if(pointers.size>=2)return
- pointers.set(e.pointerId,{x:e.clientX,y:e.clientY})
- moved=pointers.size>1;tapX=e.clientX;tapY=e.clientY
- cv.setPointerCapture(e.pointerId);auto=false;tools()
+if(pointers.size>=2)return
+pointers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+moved=pointers.size>1;tapX=e.clientX;tapY=e.clientY
+cv.setPointerCapture(e.pointerId);auto=false;tools()
 }
 cv.onpointermove=e=>{
- if(!pointers.has(e.pointerId))return
- let old=pointers.get(e.pointerId),before=pointers.size==2?pairDistance():0
- pointers.set(e.pointerId,{x:e.clientX,y:e.clientY})
- if(Math.hypot(e.clientX-tapX,e.clientY-tapY)>5)moved=true
- if(!moved)return
- if(mode==3)follow=false
- if(pointers.size==2){let d=pairDistance();if(d>5&&before>5)zoom(before/d);return}
- dest[4]-=(e.clientX-old.x)*.008
- dest[5]=Math.min(1.54,Math.max(-1.54,dest[5]+(e.clientY-old.y)*.008))
+if(!pointers.has(e.pointerId))return
+let old=pointers.get(e.pointerId),before=pointers.size==2?pairDistance():0
+pointers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+if(Math.hypot(e.clientX-tapX,e.clientY-tapY)>5)moved=true
+if(!moved)return
+if(mode==3)follow=false
+if(pointers.size==2){let d=pairDistance();if(d>5&&before>5)zoom(before/d);return}
+dest[4]-=(e.clientX-old.x)*.008
+dest[5]=Math.min(1.54,Math.max(-1.54,dest[5]+(e.clientY-old.y)*.008))
 }
 cv.onpointerup=e=>{
- if(e.pointerType==='touch'&&!moved&&pointers.size===1){
- let now=performance.now()
- if(lastTap&&now-lastTap<340){reset();lastTap=0}else lastTap=now
- }else lastTap=0
- pointers.delete(e.pointerId)
+if(e.pointerType==='touch'&&!moved&&pointers.size===1){
+let now=performance.now()
+if(lastTap&&now-lastTap<340){reset();lastTap=0}else lastTap=now
+}else lastTap=0
+pointers.delete(e.pointerId)
 }
 cv.onpointercancel=cv.onlostpointercapture=e=>pointers.delete(e.pointerId)
 function touchLayout(){
- $('foot').textContent=mode==3?(smallView.matches?'54 秒演示 · 各工序分段加速':'演示时长 54 秒　·　各工序按不同时间比例展示'):smallView.matches?'单指旋转　·　双指缩放　·　双击复位':'拖动旋转　·　滚轮缩放　·　点击标注查看特写'
- document.body.style.setProperty('--header-height',document.querySelector('header').offsetHeight+'px')
+$('foot').textContent=mode==3?(smallView.matches?'54 秒演示 · 各工序分段加速':'演示时长 54 秒　·　各工序按不同时间比例展示'):smallView.matches?'单指旋转　·　双指缩放　·　双击复位':'拖动旋转　·　滚轮缩放　·　点击标注查看特写'
+document.body.style.setProperty('--header-height',document.querySelector('header').offsetHeight+'px')
 }
 window.addEventListener('resize',touchLayout)
 $('full').onclick=async()=>{
- if(document.fullscreenElement)return document.exitFullscreen()
- if(document.body.classList.contains('expanded')){document.body.classList.remove('expanded');return}
- if(document.fullscreenEnabled){try{await document.documentElement.requestFullscreen();return}catch{}}
- returnView();touchLayout();document.body.classList.add('expanded')
+if(document.fullscreenElement)return document.exitFullscreen()
+if(document.body.classList.contains('expanded')){document.body.classList.remove('expanded');return}
+if(document.fullscreenEnabled){try{await document.documentElement.requestFullscreen();return}catch{}}
+returnView();touchLayout();document.body.classList.add('expanded')
 }
 $('side').addEventListener('click',e=>{if(mode==3&&e.target.closest('.item'))returnView()})
-
-
 cv.onwheel=e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.001))};cv.ondblclick=reset
 document.onkeydown=e=>{if(e.target.matches('input,select,button'))return;if(e.key=='Escape')change(0);if(e.code=='Space'){e.preventDefault();if(mode==3)toggleFlow();else if(mode==2){play=!play;renderUI()}else if(mode==1)toggleExp();else change(2,focus)}}
 const anchors=[[-1070,540,132,-.28,-.04],[-587,827,30,-.23,-.09],[-215,852,34,.24,-.05],[-215,1122,24,.205,-.052],[-289,343,40,-.19,-.055],[-215,132,41,-.20,.025],[230,520,51,.145,.116]]
@@ -771,170 +768,164 @@ const steps=[
 let ft=0,fs=1,stage=-1,follow=true,priorDia=80,priorRate=200
 const clamp=n=>Math.max(0,Math.min(1,n)),ease=n=>(n=clamp(n),n*n*(3-2*n))
 function startFlow(){isolateSlot=false;
- if(mode!=3){priorDia=dia;priorRate=rate}
- ft=0;fs=1;stage=-1;play=follow=true;xray=false;exp=target=mode=focus=0;mode=3;tour=auto=false;rate=200;dia=80;reset();renderUI()
+if(mode!=3){priorDia=dia;priorRate=rate}
+ft=0;fs=1;stage=-1;play=follow=true;xray=false;exp=target=mode=focus=0;mode=3;tour=auto=false;rate=200;dia=80;reset();renderUI()
 }
 function flowUI(){
- $('code').textContent='R15　/　PLA RECOVERY'
- $('title').textContent='线材全流程回收'
- $('sub').textContent='随物料局部透视 · 点击特写放大'
- $('foot').textContent='演示时长 54 秒　·　各工序按不同时间比例展示'
- $('bar').innerHTML='<button class="primary" id="go" onclick="toggleFlow()"></button><input type="range" min="0" max="54" step=".05" id="seek" aria-label="演示进度" oninput="ft=+this.value;flowInfo()"><b id="stamp"></b><select aria-label="演示速度" onchange="fs=+this.value"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button id="tracking" onclick="follow=!follow;if(!follow)reset();flowInfo()">镜头跟随</button>'
- $('side').innerHTML='<div class="row"><h2>回收工序</h2><span class="badge">PLA · 200 g/h</span></div><div style="margin:12px 0">'+steps.map(([s,n,c],i)=>'<button class="item" onclick="ft='+s+';follow=true;play=true;flowInfo()"><span>0'+(i+1)+'</span>'+n+'<small>'+c+'</small></button>').join('')+'</div><div id="explain"></div>'+btn(5,'从头演示','startFlow()','wide border')+'<p>按 R15 设计工况演示。分选、干燥、必要的筛分及试打需机外配合，未模拟实际热流场或自动穿丝。</p>'
- $('side').scrollTop=0;stage=-1;flowInfo()
+$('code').textContent='R15　/　PLA RECOVERY'
+$('title').textContent='线材全流程回收'
+$('sub').textContent='随物料局部透视 · 点击特写放大'
+$('foot').textContent='演示时长 54 秒　·　各工序按不同时间比例展示'
+$('bar').innerHTML='<button class="primary" id="go" onclick="toggleFlow()"></button><input type="range" min="0" max="54" step=".05" id="seek" aria-label="演示进度" oninput="ft=+this.value;flowInfo()"><b id="stamp"></b><select aria-label="演示速度" onchange="fs=+this.value"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button id="tracking" onclick="follow=!follow;if(!follow)reset();flowInfo()">镜头跟随</button>'
+$('side').innerHTML='<div class="row"><h2>回收工序</h2><span class="badge">PLA · 200 g/h</span></div><div style="margin:12px 0">'+steps.map(([s,n,c],i)=>'<button class="item" onclick="ft='+s+';follow=true;play=true;flowInfo()"><span>0'+(i+1)+'</span>'+n+'<small>'+c+'</small></button>').join('')+'</div><div id="explain"></div>'+btn(5,'从头演示','startFlow()','wide border')+'<p>按 R15 设计工况演示。分选、干燥、必要的筛分及试打需机外配合，未模拟实际热流场或自动穿丝。</p>'
+$('side').scrollTop=0;stage=-1;flowInfo()
 }
 function toggleFlow(){if(ft>=54){ft=0;play=true}else play=!play;flowInfo()}
 function flowInfo(){
- const j=steps.findLastIndex(a=>ft>=a[0])
- if(j!=stage){stage=j;let a=steps[j];$('stepName').textContent='0'+(j+1)+' · '+a[1];$('side').querySelectorAll('.item').forEach((b,k)=>{b.classList.toggle('on',j==k);b.firstChild.textContent=k<j?'✓':'0'+(k+1)})
- $('explain').innerHTML='<div class="fade"><h2>'+a[1]+'</h2><p>'+a[3]+'</p>'+rows(a[4])+'<div id="live"></div></div>'}
- let label=ft>=54?'重播':play?'暂停':'继续'
- if($('go').textContent!==label)$('go').innerHTML=icon(play?10:2)+label
- $('tracking').classList.toggle('on',follow)
- $('stamp').textContent=String(Math.floor(ft)).padStart(2,'0')+' / 54 s';$('seek').value=ft
+const j=steps.findLastIndex(a=>ft>=a[0])
+if(j!=stage){stage=j;let a=steps[j];$('stepName').textContent='0'+(j+1)+' · '+a[1];$('side').querySelectorAll('.item').forEach((b,k)=>{b.classList.toggle('on',j==k);b.firstChild.textContent=k<j?'✓':'0'+(k+1)})
+$('explain').innerHTML='<div class="fade"><h2>'+a[1]+'</h2><p>'+a[3]+'</p>'+btn(2,'查看原理动画','openTraverse('+[0,1,2,3,5,6,8,10][j]+')','wide primary')+rows(a[4])+'<div id="live"></div></div>'}
+let label=ft>=54?'重播':play?'暂停':'继续'
+if($('go').textContent!==label)$('go').innerHTML=icon(play?10:2)+label
+$('tracking').classList.toggle('on',follow)
+$('stamp').textContent=String(Math.floor(ft)).padStart(2,'0')+' / 54 s';$('seek').value=ft
 }
 const keys=[[0,-550,600,2110,.30,.20],[3,-1070,829,640,.36,.36],[6,-1070,686,545,.50,.40],[8,-1020,493,640,.32,.25],[10,-836,315,668,.25,.16],[15.8,-509,1140,720,.29,.18],[18,-267,1090,570,.21,.12],[21,-215,879,415,.24,.12],[23,-215,690,253,.29,.12],[25,-215,565,460,.18,.12],[29,-215,304,530,.28,.16],[31,-215,154,335,.14,.17],[33,-119,110,484,.14,.24],[36,18,534,1160,.19,.14],[38,137,786,566,.2,.16],[40,216,655,638,.09,.16],[45,231,585,520,-.62,.26],[49,227,560,510,-.85,.22],[51,230,545,540,-.42,.24],[54,230,542,505,-.54,.24]]
 function flowTime(dt){
- if(play&&true){ft=Math.min(54,ft+dt*fs);if(ft==54)play=false}
- dia=Math.sqrt(6400+26000*clamp((ft-40.85)/9.15))
- if(follow){let j=keys.findIndex(k=>k[0]>ft);if(j<0)j=keys.length-1;let a=keys[j-1],b=keys[j],t=ease((ft-a[0])/(b[0]-a[0]));dest=a.slice(1).map((v,i)=>v+t*(b[i+1]-v));dest.splice(2,0,0)}
- flowInfo()
+if(play&&true){ft=Math.min(54,ft+dt*fs);if(ft==54)play=false}
+dia=Math.sqrt(6400+26000*clamp((ft-40.85)/9.15))
+if(follow){let j=keys.findIndex(k=>k[0]>ft);if(j<0)j=keys.length-1;let a=keys[j-1],b=keys[j],t=ease((ft-a[0])/(b[0]-a[0]));dest=a.slice(1).map((v,i)=>v+t*(b[i+1]-v));dest.splice(2,0,0)}
+flowInfo()
 }
 const tracer=group(scene),hot=new T.MeshBasicMaterial({color:0xff4620,depthTest:true,transparent:true}),warm=new T.MeshBasicMaterial({color:0xff8a16,depthTest:true,transparent:true}),lit=new T.MeshBasicMaterial({color:0xffdd54,depthTest:true,transparent:true})
 function highlight(o){o.renderOrder=30;return o}
-// Standalone material specimens, deliberately independent of the machine's CAD data.
 const polymer=(color,roughness=.44)=>new T.MeshStandardMaterial({color,roughness,metalness:.025,side:T.DoubleSide})
 const amber=polymer(0xf27621),saffron=polymer(0xffae39),brick=polymer(0xd84a1a),printEdge=polymer(0xffbc62)
 const plastics=[amber,saffron,brick]
 function cutShape(s,x,y,r){let h=new T.Path;h.absarc(x,y,r,0,Math.PI*2,true);s.holes.push(h)}
 function billet(parent,shape,depth,c,x=0,y=0,z=0,bevel=.45){
- let g=new T.ExtrudeGeometry(shape,{depth,bevelEnabled:!!bevel,bevelSegments:2,bevelSize:bevel,bevelThickness:bevel,curveSegments:20})
- g.translate(0,0,-depth/2)
- return mesh(parent,g,c,x,y,z)
+let g=new T.ExtrudeGeometry(shape,{depth,bevelEnabled:!!bevel,bevelSegments:2,bevelSize:bevel,bevelThickness:bevel,curveSegments:20})
+g.translate(0,0,-depth/2)
+return mesh(parent,g,c,x,y,z)
 }
 function profile(list){
- let s=new T.Shape
- list.forEach(([x,y],i)=>i?s.lineTo(x,y):s.moveTo(x,y));s.closePath();return s
+let s=new T.Shape
+list.forEach(([x,y],i)=>i?s.lineTo(x,y):s.moveTo(x,y));s.closePath();return s
 }
 function printPart(kind){
- let o=new T.Group
- if(kind===0){
- // Broken bearing flange with a missing sector and four bolt holes.
- let s=new T.Shape;s.absarc(0,0,27,.28,5.91,false)
- s.lineTo(19,-6);s.lineTo(16,-8);s.lineTo(11,-4);s.absarc(0,0,11,5.91,.28,true);s.lineTo(17,3);s.lineTo(21,8);s.closePath()
- for(let i of [1,3,5,7])cutShape(s,19*Math.cos(i*Math.PI/4),19*Math.sin(i*Math.PI/4),3.1)
- billet(o,s,7,amber)
- let lip=new T.Shape;lip.absarc(0,0,14.5,.32,5.88,false);lip.absarc(0,0,11,5.88,.32,true);lip.closePath()
- billet(o,lip,5,amber,0,0,6,.25)
- }else if(kind===1){
- // Thin-wall bracket, counter holes and a fractured edge.
- let s=profile([[-26,-15],[24,-15],[27,-5],[19,0],[23,7],[16,15],[-26,15]])
- cutShape(s,-15,0,4);cutShape(s,8,0,6)
- billet(o,s,4,saffron,0,0,-9)
- let f=profile([[-26,-11],[19,-11],[17,4],[8,3],[4,10],[-26,10]])
- cutShape(f,-15,0,4.1);billet(o,f,3.5,saffron,0,-13,0).rotation.x=Math.PI/2
- for(let x of [-24,0])billet(o,profile([[-11,-7],[8,-7],[-11,9]]),2.4,saffron,x,0,0,.18).rotation.y=Math.PI/2
- }else{
- let s=new T.Shape
- for(let i=0;i<14;i++)for(let [u,r] of [[0,22],[.17,26],[.63,26],[.8,22]]){
- let a=(i+u)*Math.PI/7;s[i+u?'lineTo':'moveTo'](r*Math.cos(a),r*Math.sin(a))
- }
- s.closePath();cutShape(s,0,0,5.5)
- for(let j=0;j<6;j++)cutShape(s,14*Math.cos(j*Math.PI/3),14*Math.sin(j*Math.PI/3),4.1)
- billet(o,s,8,brick)
- let collar=new T.Shape;collar.absarc(0,0,8,0,Math.PI*2,false);cutShape(collar,0,0,5.5);billet(o,collar,6,brick,0,0,7,.18)
- }
- return o
+let o=new T.Group
+if(kind===0){
+let s=new T.Shape;s.absarc(0,0,27,.28,5.91,false)
+s.lineTo(19,-6);s.lineTo(16,-8);s.lineTo(11,-4);s.absarc(0,0,11,5.91,.28,true);s.lineTo(17,3);s.lineTo(21,8);s.closePath()
+for(let i of [1,3,5,7])cutShape(s,19*Math.cos(i*Math.PI/4),19*Math.sin(i*Math.PI/4),3.1)
+billet(o,s,7,amber)
+let lip=new T.Shape;lip.absarc(0,0,14.5,.32,5.88,false);lip.absarc(0,0,11,5.88,.32,true);lip.closePath()
+billet(o,lip,5,amber,0,0,6,.25)
+}else if(kind===1){
+let s=profile([[-26,-15],[24,-15],[27,-5],[19,0],[23,7],[16,15],[-26,15]])
+cutShape(s,-15,0,4);cutShape(s,8,0,6)
+billet(o,s,4,saffron,0,0,-9)
+let f=profile([[-26,-11],[19,-11],[17,4],[8,3],[4,10],[-26,10]])
+cutShape(f,-15,0,4.1);billet(o,f,3.5,saffron,0,-13,0).rotation.x=Math.PI/2
+for(let x of [-24,0])billet(o,profile([[-11,-7],[8,-7],[-11,9]]),2.4,saffron,x,0,0,.18).rotation.y=Math.PI/2
+}else{
+let s=new T.Shape
+for(let i=0;i<14;i++)for(let [u,r] of [[0,22],[.17,26],[.63,26],[.8,22]]){
+let a=(i+u)*Math.PI/7;s[i+u?'lineTo':'moveTo'](r*Math.cos(a),r*Math.sin(a))
+}
+s.closePath();cutShape(s,0,0,5.5)
+for(let j=0;j<6;j++)cutShape(s,14*Math.cos(j*Math.PI/3),14*Math.sin(j*Math.PI/3),4.1)
+billet(o,s,8,brick)
+let collar=new T.Shape;collar.absarc(0,0,8,0,Math.PI*2,false);cutShape(collar,0,0,5.5);billet(o,collar,6,brick,0,0,7,.18)
+}
+return o
 }
 const failedPrints=[0,1,2].map(printPart)
 const chips3D=Array.from({length:9},(_,j)=>{
- let contour=[],n=4+j%4
- for(let k=0;k<n;k++){
- let a=2*Math.PI*(k+.12*Math.sin(k*17+j))/n,r=2.5+.9*Math.cos(13*j+8*k)
- contour.push([r*Math.cos(a),.82*r*Math.sin(a)])
- }
- let g=new T.ExtrudeGeometry(profile(contour),{depth:1.1+j%3*.39,bevelSize:.09,bevelThickness:.08,bevelSegments:1})
- g.center();return g
+let contour=[],n=4+j%4
+for(let k=0;k<n;k++){
+let a=2*Math.PI*(k+.12*Math.sin(k*17+j))/n,r=2.5+.9*Math.cos(13*j+8*k)
+contour.push([r*Math.cos(a),.82*r*Math.sin(a)])
+}
+let g=new T.ExtrudeGeometry(profile(contour),{depth:1.1+j%3*.39,bevelSize:.09,bevelThickness:.08,bevelSegments:1})
+g.center();return g
 })
 const gloss=polymer(0xff5b16,.2);gloss.emissive.setHex(0x8d1d02);gloss.emissiveIntensity=.6
 const softGeo=new T.SphereGeometry(1,12,8)
 const flake=Array.from({length:198},()=>new T.Object3D)
 const batches=[...chips3D.slice(0,3),softGeo].map((g,i)=>{
- let b=new T.InstancedMesh(g,i===3?gloss:plastics[i],198)
- b.instanceMatrix.setUsage(T.DynamicDrawUsage);b.frustumCulled=false;b.count=0;tracer.add(b);return b
+let b=new T.InstancedMesh(g,i===3?gloss:plastics[i],198)
+b.instanceMatrix.setUsage(T.DynamicDrawUsage);b.frustumCulled=false;b.count=0;tracer.add(b);return b
 })
 const scrap=Array.from({length:12},(_,i)=>put(tracer,failedPrints[i%3].clone(),0,0,0))
-// The feed is clipped at the cutter envelope instead of shrinking before contact.
 renderer.localClippingEnabled=true
 const shearPlane=new T.Plane(V(0,1,0),-591.4)
 const shearStock=plastics.map(m=>{let c=m.clone();c.clippingPlanes=[shearPlane];return c})
 scrap.forEach(o=>o.traverse(m=>{if(m.isMesh)m.material=shearStock[plastics.indexOf(m.material)]}))
 const molten=group(tracer,-215,622,0)
 const meltSkin=polymer(0xff5916,.26);meltSkin.emissive.setHex(0x962604);meltSkin.transparent=true;meltSkin.opacity=.78;meltSkin.depthWrite=false
-// Annular flow between the flights. The screw core remains free of material.
 let meltPoints=[]
 for(let j=0;j<=350;j++){
- let y=2+j*215/350,a=y*2*Math.PI/33+Math.PI
- meltPoints.push(V(11.61*Math.cos(a),y,11.61*Math.sin(a)))
+let y=2+j*215/350,a=y*2*Math.PI/33+Math.PI
+meltPoints.push(V(11.61*Math.cos(a),y,11.61*Math.sin(a)))
 }
 const ribbon=mesh(molten,new T.TubeGeometry(new T.CatmullRomCurve3(meltPoints),430,.89,8,false),meltSkin,0,0,0)
 const dieFill=cy(molten,meltSkin,0,-6,0,10,12,'y',32,2)
 function stockFlow(t){
- scrap.forEach((o,i)=>{
- let u=t-i*.4
- o.visible=u>=0&&u<2.91
- if(!o.visible)return
- let k=clamp(u/2.9),x=((i%3)-1)*61
- o.position.set(-1070+x*(1-k*.12),995-450*Math.pow(k,1.48),Math.sin(i*4)*44*(1-k*.58))
- o.rotation.set(.18+i*.28+u*.78,u*.82+i*1.7,u*.6+i)
- o.scale.setScalar(.94)
- })
- for(let b of batches)b.count=0
- for(let i=0;i<flake.length;i++){
- let m=flake[i],u=t-i*.025
- m.visible=u>=2.54&&u<19.7
- if(!m.visible)continue
- let a=u*5+i*2.4,[x,y]=atKey(feedPath,u)
- let plastic=plastics[i%3]
- m.geometry=chips3D[i%9];m.material=plastic;m.scale.setScalar(1);m.rotation.set(a,i,u*4)
- if(u<3.5){
- let h=(u-2.54)/.96
- if(h<.22){m.visible=false;continue}
- m.position.set(-1070+Math.sin(i*5)*68,475-84*h*h,Math.cos(i*2)*33)
- }else if(u<6){
- m.position.set(x,y+Math.sin(i*2)*8,Math.cos(a*.32)*18)
- }else if(u<=11.7){
- liftChip(m,153+1025*(u-6)/5.7,i)
- m.scale.setScalar(1.12)
- }else if(u<14){
- m.position.set(x,y+4*Math.sin(i*8),Math.cos(a)*10)
- }else{
- let theta=(y-622)*2*Math.PI/33-worm.rotation.y+Math.PI
- let k=ease((u-15.35)/1.5)
- m.position.set(x+11.55*Math.cos(theta),y,11.55*Math.sin(theta))
- if(k>.24){m.material=gloss;m.geometry=softGeo;m.scale.set(.82,1.1+k*1.8,.82);m.rotation.set(0,0,0)}
- else m.scale.setScalar(.29)
- }
- }
- for(let i=0;i<flake.length;i++){
- let o=flake[i];if(!o.visible)continue
- let b=batches[o.geometry===softGeo?3:i%3]
- o.updateMatrix();b.setMatrixAt(b.count++,o.matrix)
- }
- for(let b of batches){b.visible=b.count>0;if(b.visible)b.instanceMatrix.needsUpdate=true}
- let fill=clamp((t-17.08)/2.86)
- molten.visible=fill>0&&t<24.5
- molten.rotation.y=worm.rotation.y
- ribbon.geometry.setDrawRange((430-Math.floor(430*fill))*48,Math.floor(430*fill)*48)
- dieFill.visible=t>19.76
+scrap.forEach((o,i)=>{
+let u=t-i*.4
+o.visible=u>=0&&u<2.91
+if(!o.visible)return
+let k=clamp(u/2.9),x=((i%3)-1)*61
+o.position.set(-1070+x*(1-k*.12),995-450*Math.pow(k,1.48),Math.sin(i*4)*44*(1-k*.58))
+o.rotation.set(.18+i*.28+u*.78,u*.82+i*1.7,u*.6+i)
+o.scale.setScalar(.94)
+})
+for(let b of batches)b.count=0
+for(let i=0;i<flake.length;i++){
+let m=flake[i],u=t-i*.025
+m.visible=u>=2.54&&u<19.7
+if(!m.visible)continue
+let a=u*5+i*2.4,[x,y]=atKey(feedPath,u)
+let plastic=plastics[i%3]
+m.geometry=chips3D[i%9];m.material=plastic;m.scale.setScalar(1);m.rotation.set(a,i,u*4)
+if(u<3.5){
+let h=(u-2.54)/.96
+if(h<.22){m.visible=false;continue}
+m.position.set(-1070+Math.sin(i*5)*68,475-84*h*h,Math.cos(i*2)*33)
+}else if(u<6){
+m.position.set(x,y+Math.sin(i*2)*8,Math.cos(a*.32)*18)
+}else if(u<=11.7){
+liftChip(m,153+1025*(u-6)/5.7,i)
+m.scale.setScalar(1.12)
+}else if(u<14){
+m.position.set(x,y+4*Math.sin(i*8),Math.cos(a)*10)
+}else{
+let theta=(y-622)*2*Math.PI/33-worm.rotation.y+Math.PI
+let k=ease((u-15.35)/1.5)
+m.position.set(x+11.55*Math.cos(theta),y,11.55*Math.sin(theta))
+if(k>.24){m.material=gloss;m.geometry=softGeo;m.scale.set(.82,1.1+k*1.8,.82);m.rotation.set(0,0,0)}
+else m.scale.setScalar(.29)
 }
-// Synchronized scale model in a separate viewport.
+}
+for(let i=0;i<flake.length;i++){
+let o=flake[i];if(!o.visible)continue
+let b=batches[o.geometry===softGeo?3:i%3]
+o.updateMatrix();b.setMatrixAt(b.count++,o.matrix)
+}
+for(let b of batches){b.visible=b.count>0;if(b.visible)b.instanceMatrix.needsUpdate=true}
+let fill=clamp((t-17.08)/2.86)
+molten.visible=fill>0&&t<24.5
+molten.rotation.y=worm.rotation.y
+ribbon.geometry.setDrawRange((430-Math.floor(430*fill))*48,Math.floor(430*fill)*48)
+dieFill.visible=t>19.76
+}
 let sampleView,previewRenderer,lastSample=-1,sampleKey=-1
 const sampleScene=new T.Scene,sampleCam=new T.OrthographicCamera(-48,48,38,-38,.1,500)
 sampleCam.position.set(0,0,140)
 sampleScene.add(new T.HemisphereLight(0xfffcf6,0x8096b1,1.92))
 for(let [x,y,z,intensity] of [[4,7,6,2.2],[-6,4,-2,1.8]]){
- let l=new T.DirectionalLight(0xfffbf2,intensity);l.position.set(x,y,z);sampleScene.add(l)
+let l=new T.DirectionalLight(0xfffbf2,intensity);l.position.set(x,y,z);sampleScene.add(l)
 }
 const specimens=[]
 function specimen(){let o=group(sampleScene);specimens.push(o);return o}
@@ -944,22 +935,22 @@ let tooth=put(waste,failedPrints[2].clone(),20,-10,-14);tooth.scale.setScalar(.6
 let bracket=specimen();bracket.add(failedPrints[1].clone())
 let crushed=specimen()
 for(let i=0;i<33;i++){
- let r=5+24*Math.sqrt(i/33),a=i*2.4
- let m=mesh(crushed,chips3D[i%9],plastics[i%3],r*Math.cos(a),r*Math.sin(a)*.72,Math.sin(i*4)*9)
- m.rotation.set(i*13,i*6,i*1.47);m.scale.setScalar(1.6+.38*Math.cos(i))
+let r=5+24*Math.sqrt(i/33),a=i*2.4
+let m=mesh(crushed,chips3D[i%9],plastics[i%3],r*Math.cos(a),r*Math.sin(a)*.72,Math.sin(i*4)*9)
+m.rotation.set(i*13,i*6,i*1.47);m.scale.setScalar(1.6+.38*Math.cos(i))
 }
 let melt=specimen()
 let pool=[]
 for(let i=0;i<=44;i++){
- let h=i/44
- pool.push(new T.Vector2(1+22*Math.sin(Math.PI*Math.pow(h,.57))*(1-h*.73),-22+48*h))
+let h=i/44
+pool.push(new T.Vector2(1+22*Math.sin(Math.PI*Math.pow(h,.57))*(1-h*.73),-22+48*h))
 }
 let viscous=new T.LatheGeometry(pool,64)
 let posM=viscous.attributes.position
 for(let i=0;i<posM.count;i++){
- let x=posM.getX(i),y=posM.getY(i),z=posM.getZ(i),a=Math.atan2(z,x)
- let w=1+.11*Math.cos(a*3+y*.19)+.06*Math.sin(a*4-y*.25)
- posM.setXYZ(i,x*w+5*Math.sin(.14*y),y,z*w)
+let x=posM.getX(i),y=posM.getY(i),z=posM.getZ(i),a=Math.atan2(z,x)
+let w=1+.11*Math.cos(a*3+y*.19)+.06*Math.sin(a*4-y*.25)
+posM.setXYZ(i,x*w+5*Math.sin(.14*y),y,z*w)
 }
 viscous.computeVertexNormals()
 mesh(melt,viscous,gloss,0,0,0)
@@ -967,20 +958,20 @@ let puddle=mesh(melt,new T.SphereGeometry(1,40,24),gloss,0,-20,0);puddle.scale.s
 let strand=specimen()
 let sampleFilament=polymer(0xef6521,.29)
 for(let i=-1;i<=1;i++){
- let strandPart=cy(strand,i===0?sampleFilament:amber,i*13,0,0,5,52,'y',48)
- strandPart.rotation.z=.32
+let strandPart=cy(strand,i===0?sampleFilament:amber,i*13,0,0,5,52,'y',48)
+strandPart.rotation.z=.32
 }
 let bead=specimen()
 let loopPoints=[]
 for(let i=0;i<=420;i++){
- let angle=i*Math.PI/42;loopPoints.push(V(24*Math.sin(angle),24*Math.cos(angle),i*.065-14))
+let angle=i*Math.PI/42;loopPoints.push(V(24*Math.sin(angle),24*Math.cos(angle),i*.065-14))
 }
 mesh(bead,new T.TubeGeometry(new T.CatmullRomCurve3(loopPoints),480,2.6,10,false),sampleFilament,0,0,0)
 let bobbin=specimen()
 for(let z of [-15,15]){
- let face=new T.Shape;face.absarc(0,0,30,0,Math.PI*2,false);cutShape(face,0,0,6)
- for(let i=0;i<4;i++)cutShape(face,18*Math.sin(i*Math.PI/2),18*Math.cos(i*Math.PI/2),5.7)
- billet(bobbin,face,2,navy,0,0,z,.2)
+let face=new T.Shape;face.absarc(0,0,30,0,Math.PI*2,false);cutShape(face,0,0,6)
+for(let i=0;i<4;i++)cutShape(face,18*Math.sin(i*Math.PI/2),18*Math.cos(i*Math.PI/2),5.7)
+billet(bobbin,face,2,navy,0,0,z,.2)
 }
 sleeve(bobbin,steel,0,12,6,28).rotation.x=Math.PI/2
 const modelTurns=[]
@@ -989,193 +980,184 @@ const proof=specimen()
 proof.add(failedPrints[2].clone())
 const specimenNames=['破损法兰','打印支架','剪切碎片','塑化熔体','挤出丝段','牵引丝圈','再生料卷','试打印样件']
 function sampleDraw(){
- if(mode!==3){if(sampleView&&!sampleView.hidden){sampleView.hidden=true;sampleView.classList.remove('zoomStock');sampleView.querySelector('span').textContent='＋'}return}
- if(!sampleView){
- sampleView=document.createElement('button')
- sampleView.id='sampleView';sampleView.type='button';sampleView.setAttribute('aria-label','放大或缩小物料特写')
- sampleView.innerHTML='<div>物料特写　<span>＋</span></div><canvas></canvas><strong></strong>'
- $('view').appendChild(sampleView)
- sampleView.onclick=()=>{viewDirty=true;restFrames=0;if(expandedMech)mechanism.click();let big=sampleView.classList.toggle('zoomStock');sampleView.querySelector('span').textContent=big?'−':'＋';lastSample=-1}
- previewRenderer=new T.WebGLRenderer({canvas:sampleView.querySelector('canvas'),alpha:true,antialias:true})
- previewRenderer.setSize(300,237,false)
- }
- sampleView.hidden=false
- if(expandedMech)return
- let k=ft<4?0:ft<6.55?1:ft<20?2:ft<25?3:ft<31?4:ft<40.85?5:ft<51?6:7
- if(k===sampleKey&&Math.abs(ft-lastSample)<.065)return
- lastSample=ft;sampleKey=k
- let o=specimens[k]
- specimens.forEach(v=>v.visible=v===o)
- o.rotation.set(-.38+.18*Math.sin(ft*1.72),.57*Math.sin(ft*1.38)+.25,ft*.4)
- if(k===6)o.rotation.y=.79+.24*Math.sin(ft)
- if(k===2)o.rotation.z=ft*.3
- if(k===3){o.rotation.set(.32,ft*1.1,0);puddle.scale.x=25+1.2*Math.sin(ft*3)}
- for(let i=0;i<modelTurns.length;i++){
- let a=modelTurns[i],r=12+(dia-80)*.135
- a.scale.set(r,r,22);a.visible=i<=Math.min(20,(ft-40.85)*35)
- }
- sampleView.querySelector('strong').textContent=specimenNames[k]
- previewRenderer.render(sampleScene,sampleCam)
+if(mode!==3){if(sampleView&&!sampleView.hidden){sampleView.hidden=true;sampleView.classList.remove('zoomStock');sampleView.querySelector('span').textContent='＋'}return}
+if(!sampleView){
+sampleView=document.createElement('button')
+sampleView.id='sampleView';sampleView.type='button';sampleView.setAttribute('aria-label','放大或缩小物料特写')
+sampleView.innerHTML='<div>物料特写　<span>＋</span></div><canvas></canvas><strong></strong>'
+$('view').appendChild(sampleView)
+sampleView.onclick=()=>{viewDirty=true;restFrames=0;if(expandedMech)mechanism.click();let big=sampleView.classList.toggle('zoomStock');sampleView.querySelector('span').textContent=big?'−':'＋';lastSample=-1}
+previewRenderer=new T.WebGLRenderer({canvas:sampleView.querySelector('canvas'),alpha:true,antialias:true})
+previewRenderer.setSize(300,237,false)
 }
-
+sampleView.hidden=false
+if(expandedMech)return
+let k=ft<4?0:ft<6.55?1:ft<21.08?2:ft<25?3:ft<31?4:ft<40.85?5:ft<51?6:7
+if(k===sampleKey&&Math.abs(ft-lastSample)<.065)return
+lastSample=ft;sampleKey=k
+let o=specimens[k]
+specimens.forEach(v=>v.visible=v===o)
+o.rotation.set(-.38+.18*Math.sin(ft*1.72),.57*Math.sin(ft*1.38)+.25,ft*.4)
+if(k===6)o.rotation.y=.79+.24*Math.sin(ft)
+if(k===2)o.rotation.z=ft*.3
+if(k===3){o.rotation.set(.32,ft*1.1,0);puddle.scale.x=25+1.2*Math.sin(ft*3)}
+for(let i=0;i<modelTurns.length;i++){
+let a=modelTurns[i],r=12+(dia-80)*.135
+a.scale.set(r,r,22);a.visible=i<=Math.min(20,(ft-40.85)*35)
+}
+sampleView.querySelector('strong').textContent=specimenNames[k]
+previewRenderer.render(sampleScene,sampleCam)
+}
 let head=highlight(mesh(tracer,new T.SphereGeometry(1,18,12),lit,0,0,0))
 let tail=highlight(mesh(tracer,new T.CylinderGeometry(2.2,2.2,1,10),warm,0,0,0))
 let feedPath=[[0,-1070,960],[2.5,-1070,606],[3.5,-1070,391],[3.67,-1070,374],[5.8,-809,271],[6,-757,247],[11.7,-470,1231],[12,-427,1231],[12.9,-337,1153],[13.8,-240,1069],[14,-215,1069],[19.7,-215,640],[21,-215,586]]
 let lineMesh=thread.children[0],total=route.getLength(),toSlide=total-path.at(-2).distanceTo(path.at(-1))
 let cutPoints=[[25,0],[31,454],[33,715],[36,1370],[38,1900],[40,toSlide],[40.85,total]]
 function atKey(arr,t){
- let j=arr.findIndex(a=>a[0]>t);if(j<0)return arr.at(-1).slice(1);if(!j)return arr[0].slice(1)
- let a=arr[j-1],b=arr[j];return a.slice(1).map((n,i)=>n+(t-a[0])/(b[0]-a[0])*(b[i+1]-n))
+let j=arr.findIndex(a=>a[0]>t);if(j<0)return arr.at(-1).slice(1);if(!j)return arr[0].slice(1)
+let a=arr[j-1],b=arr[j];return a.slice(1).map((n,i)=>n+(t-a[0])/(b[0]-a[0])*(b[i+1]-n))
 }
 const lid=group(hopper,0,173,-159)
 for(let o of hopper.children.slice(2,-1)){o.position.sub(lid.position);lid.add(o)}
 function flowDraw(){
 lid.rotation.x=mode==3?-1.95*(ease(ft-2.5)-ease(ft-10.5)):0
 lid.userData.sync?.()
- tracer.visible=mode==3;sampleDraw()
+tracer.visible=mode==3;sampleDraw()
 lineMesh.material.depthTest=true;lineMesh.material.transparent=mode==3;lineMesh.renderOrder=mode==3?16:0
 if(mode==3){door.visible=false;for(let o of dots){o.renderOrder=18;o.material.depthTest=true;o.material.transparent=true}}
 else if(dots[0].material.transparent)for(let o of dots){o.renderOrder=0;o.material.depthTest=true;o.material.transparent=false}
- if(mode!=3){lineMesh.geometry.setDrawRange(0,Infinity);ringBatch.count=43;ringBatch.visible=true;coil.material=materials[copper];return}
- let t=ft-4
- stockFlow(t)
- let len=atKey(cutPoints,ft)[0],n=Math.floor(Math.min(len,toSlide)/total*wireSteps)
- thread.visible=ft>=25&&ft<50.5;lineMesh.geometry.setDrawRange(0,n*42)
- 
- linkDrive((dia-80)/100*90)
- head.visible=ft>=25&&ft<41;head.position.copy(route.getPoint(n/wireSteps))
- dots.forEach((o,i)=>{let d=(ft*176+i*110)%total;o.visible=d<Math.min(len,toSlide);if(o.visible)o.position.copy(route.getPoint(d/total))})
- ringBatch.count=Math.max(0,Math.min(43,Math.ceil((ft-40.85)/.013)));ringBatch.visible=ringBatch.count>0;coil.material=ft<40.85?materials[navy]:materials[copper]
+if(mode!=3){lineMesh.geometry.setDrawRange(0,Infinity);ringBatch.count=43;ringBatch.visible=true;coil.material=materials[copper];return}
+let t=ft-4
+stockFlow(t)
+let len=atKey(cutPoints,ft)[0],n=Math.floor(Math.min(len,toSlide)/total*wireSteps)
+thread.visible=ft>=25&&ft<50.5;lineMesh.geometry.setDrawRange(0,n*42)
+linkDrive((dia-80)/100*90)
+head.visible=ft>=25&&ft<41;head.position.copy(dancerPoint(n/wireSteps))
+dots.forEach((o,i)=>{let d=(ft*176+i*110)%total;o.visible=d<Math.min(len,toSlide);if(o.visible)o.position.copy(dancerPoint(d/total))})
+ringBatch.count=Math.max(0,Math.min(43,Math.ceil((ft-40.85)/.013)));ringBatch.visible=ringBatch.count>0;coil.material=ft<40.85?materials[navy]:materials[copper]
 }
-
-
-// Feature edges and view-dependent silhouettes. Skip transparent covers.
 let outlines=true
 const edgeMat=new T.LineBasicMaterial({color:0x0f1924,transparent:true,opacity:.88,depthWrite:false}),edges=[],silhouettes=[]
 function makeDrawing(){
- let meshes=[]
- for(let {o} of parts)o.traverse(m=>{if(m!==wrap&&m.visible&&m.isMesh&&!rings.includes(m))meshes.push(m)})
- for(let obj of meshes){
- let g=obj.geometry,mat=obj.material
- if(obj.userData.smooth)continue
- if(g.type=='SphereGeometry'||g.type=='TorusGeometry'||mat===glass)continue
- if(g.index?.count>150000)continue
- let geo=g.userData.edges??=new T.EdgesGeometry(g,28)
- if(!geo.attributes.position.count)continue
- let wire=new T.LineSegments(geo,edgeMat)
- wire.renderOrder=4;obj.add(wire);edges.push([wire,obj])
- if(!mat.transparent){mat.polygonOffset=true;mat.polygonOffsetFactor=1;mat.polygonOffsetUnits=1}
- if(obj.userData.smooth)continue
- if(g.type=='CylinderGeometry'&&g.parameters.radialSegments>12&&g.parameters.height>5){
- let side=new T.LineSegments(new T.BufferGeometry().setAttribute('position',new T.Float32BufferAttribute(new Float32Array(12),3)),edgeMat)
- side.renderOrder=4;side.frustumCulled=false;obj.add(side);silhouettes.push([side,obj,wire])
- }
- }
+let meshes=[]
+for(let {o} of parts)o.traverse(m=>{if(m!==wrap&&m.visible&&m.isMesh&&!rings.includes(m))meshes.push(m)})
+for(let obj of meshes){
+let g=obj.geometry,mat=obj.material
+if(obj.userData.smooth)continue
+if(g.type=='SphereGeometry'||g.type=='TorusGeometry'||mat===glass)continue
+if(g.index?.count>150000)continue
+let geo=g.userData.edges??=new T.EdgesGeometry(g,28)
+if(!geo.attributes.position.count)continue
+let wire=new T.LineSegments(geo,edgeMat)
+wire.renderOrder=4;obj.add(wire);edges.push([wire,obj])
+if(!mat.transparent){mat.polygonOffset=true;mat.polygonOffsetFactor=1;mat.polygonOffsetUnits=1}
+if(obj.userData.smooth)continue
+if(g.type=='CylinderGeometry'&&g.parameters.radialSegments>12&&g.parameters.height>5){
+let side=new T.LineSegments(new T.BufferGeometry().setAttribute('position',new T.Float32BufferAttribute(new Float32Array(12),3)),edgeMat)
+side.renderOrder=4;side.frustumCulled=false;obj.add(side);silhouettes.push([side,obj,wire])
+}
+}
 }
 function drawing(span){
- edgeMat.opacity=outlines?Math.min(.95,.62+230/span):0
- if(!outlines){for(let [o] of edges)o.visible=false;for(let [o] of silhouettes)o.visible=false;return}
- if(mode!==3)scene.updateMatrixWorld()
- let normal=cam.getWorldDirection(V()),q=new T.Quaternion(),dir=V()
- for(let [w,m] of edges)w.visible=(!m.material.transparent||m.material.opacity>.33)&&(!m.name||span<830||!/^([JGVM]|X2[5789]|U0[5-9])/.test(m.name))
- for(let [side,m,w] of silhouettes){
- side.visible=mode!==3&&w.visible&&m.geometry.parameters.radiusTop>span/460
- if(!side.visible)continue
- dir.copy(normal).applyQuaternion(m.getWorldQuaternion(q).invert())
- let {radiusTop:r,radiusBottom:b,height:h}=m.geometry.parameters,den=Math.hypot(dir.x,dir.z)
- if(den<.025){side.visible=false;continue}
- let x=dir.z/den,z=-dir.x/den,p=side.geometry.attributes.position
- for(let j=0;j<2;j++){let k=1-2*j;p.setXYZ(j*2,x*k*r,h*.5,z*k*r);p.setXYZ(j*2+1,x*k*b,-h*.5,z*k*b)}
- p.needsUpdate=true
- }
+edgeMat.opacity=outlines?Math.min(.95,.62+230/span):0
+if(!outlines){for(let [o] of edges)o.visible=false;for(let [o] of silhouettes)o.visible=false;return}
+if(mode!==3)scene.updateMatrixWorld()
+let normal=cam.getWorldDirection(V()),q=new T.Quaternion(),dir=V()
+for(let [w,m] of edges)w.visible=(!m.material.transparent||m.material.opacity>.33)&&(!m.name||span<830||!/^([JGVM]|X2[5789]|U0[5-9])/.test(m.name))
+for(let [side,m,w] of silhouettes){
+side.visible=mode!==3&&w.visible&&m.geometry.parameters.radiusTop>span/460
+if(!side.visible)continue
+dir.copy(normal).applyQuaternion(m.getWorldQuaternion(q).invert())
+let {radiusTop:r,radiusBottom:b,height:h}=m.geometry.parameters,den=Math.hypot(dir.x,dir.z)
+if(den<.025){side.visible=false;continue}
+let x=dir.z/den,z=-dir.x/den,p=side.geometry.attributes.position
+for(let j=0;j<2;j++){let k=1-2*j;p.setXYZ(j*2,x*k*r,h*.5,z*k*r);p.setXYZ(j*2+1,x*k*b,-h*.5,z*k*b)}
+p.needsUpdate=true
+}
 }
 makeDrawing()
 function syncThread(){
- let z=slide.position.z,R=dia/2,angle=Math.atan2(181,57)-Math.acos(R/Math.hypot(181,57))
- let entry=V(287,719,z),eye=V(287,701,z),contact=V(230+R*Math.cos(angle),520+R*Math.sin(angle),z)
- let top=path.at(-3),d=top.distanceTo(eye)
- function run(o,a,b){o.position.copy(a).lerp(b,.5);o.scale.y=a.distanceTo(b);o.quaternion.setFromUnitVectors(V(0,1,0),b.clone().sub(a).normalize())}
- let front=mode==3?atKey(cutPoints,ft)[0]:Infinity,baseLen=total-path.at(-2).distanceTo(path.at(-1))-top.distanceTo(path.at(-2))
- let on=(mode==3?ft>=25&&ft<50.5:(!focus||focus==7||focus==8)&&exp<.04)
- thread.visible=on
- if(!on)return
- let start=focus==7||focus==8?Math.floor(900/total*wireSteps):0
- let last=Math.floor(Math.min(front,baseLen)/total*wireSteps)
- lineMesh.geometry.setDrawRange(start*42,Math.max(0,last-start)*42)
- bore.visible=front>=toSlide;run(bore,entry,eye);let exit=route.getPoint(Math.floor(baseLen/total*wireSteps)/wireSteps)
- inWire.visible=front>=baseLen;outWire.visible=front>=toSlide
- if(inWire.visible){run(inWire,exit,exit.clone().lerp(entry,clamp((front-baseLen)/(toSlide-baseLen))))}
- if(outWire.visible)run(outWire,eye,eye.clone().lerp(contact,clamp((front-toSlide)/(total-toSlide))))
- tail.visible=false
- if(head.visible&&mode==3&&front>=baseLen)head.position.copy(front>=toSlide?eye.clone().lerp(contact,clamp((front-toSlide)/(total-toSlide))):exit.clone().lerp(entry,clamp((front-baseLen)/(toSlide-baseLen))))
- for(let i=0;i<dots.length;i++){let dot=dots[i],l=mode==3?(ft*176+i*110)%total:(travel+i*total/29)%total
- if((focus&&l<900)||(mode==3&&l>front))dot.visible=false
- if(l>=baseLen)dot.position.copy(l>=toSlide?eye.clone().lerp(contact,(l-toSlide)/(total-toSlide)):exit.clone().lerp(entry,(l-baseLen)/(toSlide-baseLen)))
- }
+let z=slide.position.z,R=dia/2,angle=Math.atan2(181,57)-Math.acos(R/Math.hypot(181,57))
+let entry=V(287,719,z),eye=V(287,701,z),contact=V(230+R*Math.cos(angle),520+R*Math.sin(angle),z)
+let top=path.at(-3),d=top.distanceTo(eye)
+function run(o,a,b){o.position.copy(a).lerp(b,.5);o.scale.y=a.distanceTo(b);o.quaternion.setFromUnitVectors(V(0,1,0),b.clone().sub(a).normalize())}
+let front=mode==3?atKey(cutPoints,ft)[0]:Infinity,baseLen=total-path.at(-2).distanceTo(path.at(-1))-top.distanceTo(path.at(-2))
+let on=(mode==3?ft>=25&&ft<50.5:(!focus||focus==7||focus==8)&&exp<.04)
+thread.visible=on
+if(!on)return
+let start=focus==7||focus==8?Math.floor(900/total*wireSteps):0
+let last=Math.floor(Math.min(front,baseLen)/total*wireSteps)
+lineMesh.geometry.setDrawRange(start*42,Math.max(0,last-start)*42)
+bore.visible=front>=toSlide;run(bore,entry,eye);let exit=route.getPoint(Math.floor(baseLen/total*wireSteps)/wireSteps)
+inWire.visible=front>=baseLen;outWire.visible=front>=toSlide
+if(inWire.visible){run(inWire,exit,exit.clone().lerp(entry,clamp((front-baseLen)/(toSlide-baseLen))))}
+if(outWire.visible)run(outWire,eye,eye.clone().lerp(contact,clamp((front-toSlide)/(total-toSlide))))
+tail.visible=false
+if(head.visible&&mode==3&&front>=baseLen)head.position.copy(front>=toSlide?eye.clone().lerp(contact,clamp((front-toSlide)/(total-toSlide))):exit.clone().lerp(entry,clamp((front-baseLen)/(toSlide-baseLen))))
+for(let i=0;i<dots.length;i++){let dot=dots[i],l=mode==3?(ft*176+i*110)%total:(travel+i*total/29)%total
+if((focus&&l<900)||(mode==3&&l>front))dot.visible=false
+if(l>=baseLen)dot.position.copy(l>=toSlide?eye.clone().lerp(contact,(l-toSlide)/(total-toSlide)):exit.clone().lerp(entry,(l-baseLen)/(toSlide-baseLen)))
+}
 }
 const bore=cy(thread,0xd84c19,0,0,0,.875,1),inWire=cy(thread,0xd84c19,0,0,0,.875,1),outWire=cy(thread,0xd84c19,0,0,0,.875,1)
-
-
-// A single batch. Each shell starts to open only at the material's arrival.
 const transit={
- hopper:[5.55,11.31,.23],cut:[6.45,11.75,.15],bin:[6.93,12.7,.18],
- inlet:[7.5,14.95,.20],lift:[10,20.64,.23],bridge:[15.7,22.75,.19],
- barrel:[17.82,28.45,.13],hot1:[19.32,25.75,.22],hot2:[20.92,27.35,.22],hot3:[22.53,28.45,.22],
- nozzle:[23.8,28.45,.29],meter:[30.05,50.5,.34],nip:[30.8,50.5,.2]
+hopper:[5.55,11.31,.23],cut:[6.45,11.75,.15],bin:[6.93,12.7,.18],
+inlet:[7.5,14.95,.20],lift:[10,20.64,.23],bridge:[15.7,22.75,.19],
+barrel:[17.82,28.45,.13],hot1:[19.32,25.75,.22],hot2:[20.92,27.35,.22],hot3:[22.53,28.45,.22],
+nozzle:[23.8,28.45,.29],meter:[30.05,50.5,.34],nip:[30.8,50.5,.2]
 }
 const shellSets=[],zoneMats=new Map()
 function mapCovers(){
- for(let {o,id,pos} of parts)o.traverse(m=>{
-  if(!m.visible||!m.isMesh)return
-  let zone,code=m.name,old=m.material
-  if(o===hopper&&(!code?m.parent===bowl||old===glass:['X13','X15'].includes(code)))zone='hopper'
-  if(o===hood&&(!code?old.transparent:['X01','X08','X09'].includes(code)))zone='cut'
-  if(o===stand&&m.position.z<160&&(!code||code==='X21'||code==='X22'))zone='bin'
-  if(o===chute)zone=code==='X23'||(!code&&m===o.children[0])?'bin':'inlet'
-  if(o===pipe&&(code==='Y01'||code==='Y04'||!code&&old.transparent))zone='lift'
-  if(o===feed)zone='bridge'
-  if(o===barrel&&(code==='Q51'||old===shell))zone='barrel'
-  if(o===barrel&&(code==='C04'||!code&&(old===materials[copper]||old===materials[ink])))zone='nozzle'
-  if(id===3&&o!==worm&&o!==barrel&&[677,798,919].includes(pos.y))zone=pos.y>900?'hot1':pos.y>750?'hot2':'hot3'
-  if(o===meter&&(code==='F03'||m===meter.children[0]))zone='meter'
-  if(id===6&&old.transparent)zone='nip'
-  if(!zone)return
-  let key=zone+'-'+old.id
-  if(!zoneMats.has(key)){
-   let c=old.clone()
-   c.transparent=true;c.depthWrite=false;c.forceSinglePass=true
-   let solid=old.clone();solid.transparent=false;solid.opacity=1;solid.depthWrite=true
-   if(zone==='hopper'||zone==='cut'||zone==='lift')solid.color.setHex(zone==='lift'?0x899baa:0x9eacb9)
-   zoneMats.set(key,{c,solid,zone,items:[]})
-  }
-  zoneMats.get(key).items.push([m,old])
- })
- shellSets.push(...zoneMats.values())
+for(let {o,id,pos} of parts)o.traverse(m=>{
+if(!m.visible||!m.isMesh)return
+let zone,code=m.name,old=m.material
+if(o===hopper&&(!code?m.parent===bowl||old===glass:['X13','X15'].includes(code)))zone='hopper'
+if(o===hood&&(!code?old.transparent:['X01','X08','X09'].includes(code)))zone='cut'
+if(o===stand&&m.position.z<160&&(!code||code==='X21'||code==='X22'))zone='bin'
+if(o===chute)zone=code==='X23'||(!code&&m===o.children[0])?'bin':'inlet'
+if(o===pipe&&(code==='Y01'||code==='Y04'||!code&&old.transparent))zone='lift'
+if(o===feed)zone='bridge'
+if(o===barrel&&(code==='Q51'||old===shell))zone='barrel'
+if(o===barrel&&(code==='C04'||!code&&(old===materials[copper]||old===materials[ink])))zone='nozzle'
+if(id===3&&o!==worm&&o!==barrel&&[677,798,919].includes(pos.y))zone=pos.y>900?'hot1':pos.y>750?'hot2':'hot3'
+if(o===meter&&(code==='F03'||m===meter.children[0]))zone='meter'
+if(id===6&&old.transparent)zone='nip'
+if(!zone)return
+let key=zone+'-'+old.id
+if(!zoneMats.has(key)){
+let c=old.clone()
+c.transparent=true;c.depthWrite=false;c.forceSinglePass=true
+let solid=old.clone();solid.transparent=false;solid.opacity=1;solid.depthWrite=true
+if(zone==='hopper'||zone==='cut'||zone==='lift')solid.color.setHex(zone==='lift'?0x899baa:0x9eacb9)
+zoneMats.set(key,{c,solid,zone,items:[]})
+}
+zoneMats.get(key).items.push([m,old])
+})
+shellSets.push(...zoneMats.values())
 }
 mapCovers()
 const rearPanels=[]
 rearShell.traverse(o=>{
- if(!o.isMesh||!o.visible||!o.material.transparent||o.material.opacity<.95)return
- let closed=o.material.clone();closed.opacity=1;closed.transparent=false;closed.depthWrite=true
- rearPanels.push([o,closed,o.material])
+if(!o.isMesh||!o.visible||!o.material.transparent||o.material.opacity<.95)return
+let closed=o.material.clone();closed.opacity=1;closed.transparent=false;closed.depthWrite=true
+rearPanels.push([o,closed,o.material])
 })
 function transitAlpha(zone,time){
- let [a,b,min]=transit[zone]
- return 1-(1-min)*ease((time-a)/.42)*ease((b+.52-time)/.52)
+let [a,b,min]=transit[zone]
+return 1-(1-min)*ease((time-a)/.42)*ease((b+.52-time)/.52)
 }
 let lastShellMode=-1
 function localShells(){
- let state=mode===3?'flow':xray?'xray':'closed'
- if(state!=='flow'&&state===lastShellMode)return
- for(let {zone,items,c,solid} of shellSets){
-  let opacity=transitAlpha(zone,ft)
-  c.opacity=opacity
-  for(let [m,old] of items)m.material=mode===3?(opacity>.999?solid:c):(xray?old:solid)
- }
- for(let [m,closed,clear] of rearPanels)m.material=state==='xray'?clear:closed
- lastShellMode=state
+let state=mode===3?'flow':xray?'xray':'closed'
+if(state!=='flow'&&state===lastShellMode)return
+for(let {zone,items,c,solid} of shellSets){
+let opacity=transitAlpha(zone,ft)
+c.opacity=opacity
+for(let [m,old] of items)m.material=mode===3?(opacity>.999?solid:c):(xray?old:solid)
 }
-
+for(let [m,closed,clear] of rearPanels)m.material=state==='xray'?clear:closed
+lastShellMode=state
+}
 const closeCamera=new T.OrthographicCamera(-1,1,1,-1,1,8000)
 const mechanism=document.createElement('button')
 mechanism.type='button';mechanism.id='mechView';mechanism.setAttribute('aria-label','放大或缩小运动机构特写')
@@ -1183,84 +1165,198 @@ mechanism.innerHTML='<span>机构特写</span><b></b><i>＋</i>'
 $('stage').appendChild(mechanism)
 let expandedMech=false,viewDirty=true
 mechanism.onclick=e=>{
- e.stopPropagation();expandedMech=!expandedMech
- mechanism.classList.toggle('open',expandedMech)
- mechanism.querySelector('i').textContent=expandedMech?'−':'＋';viewDirty=true
- if(expandedMech&&sampleView){sampleView.classList.remove('zoomStock');sampleView.querySelector('span').textContent='＋'}
+e.stopPropagation();expandedMech=!expandedMech
+mechanism.classList.toggle('open',expandedMech)
+mechanism.querySelector('i').textContent=expandedMech?'−':'＋';viewDirty=true
+if(expandedMech&&sampleView){sampleView.classList.remove('zoomStock');sampleView.querySelector('span').textContent='＋'}
 }
 for(let ev of ['pointerdown','pointerup','wheel','dblclick'])mechanism.addEventListener(ev,e=>e.stopPropagation())
 const closeJobs=[
- [0,'双轴刀组',-1070,540,0,318,.56,.69,[1]],
- [4,'投料斗',-1070,752,0,406,.6,.62,[1]],
- [6.45,'双轴剪切',-1070,540,0,295,.38,.85,[1]],
- [8.8,'落料斜槽',-891,314,0,324,.12,.16,[1,2]],
- [10.3,'螺旋提升',-703,433,0,248,.32,.19,[2]],
- [15.7,'顶部转料',-399,1200,0,231,.37,.31,[2,3]],
- [17.8,'侧向喂料',-252,1060,0,169,.38,.2,[2,3]],
- [19.4,'加热套 · 塑化',-215,924,0,145,.55,.2,[3]],
- [21.05,'螺杆压缩',-215,798,0,140,.47,.22,[3]],
- [22.72,'熔体计量',-215,675,0,146,.43,.19,[3]],
- [24.15,'喷嘴挤出',-215,608,0,103,.6,-.24,[3]],
- [26.55,'风冷定型',-215,410,0,211,.78,.26,[5]],
- [29.68,'测径探头',-215,181,0,111,.43,.49,[5,6]],
- [30.88,'双辊牵引',-215,132,0,130,.37,.55,[6]],
- [33.2,'导轮换向',-98,55,0,214,.25,.18,[7]],
- [36.6,'浮轮张紧',135,770,0,261,.2,.21,[7]],
- [39.55,'菱形槽换向',309,690,0,201,-1.22,.23,[7]],
- [45.2,'卷盘收线',230,520,0,263,-.86,.15,[7]]
+[0,'双轴刀组',-1070,540,0,318,.56,.69,[1]],
+[4,'投料斗',-1070,752,0,406,.6,.62,[1]],
+[6.45,'双轴剪切',-1070,540,0,295,.38,.85,[1]],
+[8.8,'落料斜槽',-891,314,0,324,.12,.16,[1,2]],
+[10.3,'螺旋提升',-703,433,0,248,.32,.19,[2]],
+[15.7,'顶部转料',-399,1200,0,231,.37,.31,[2,3]],
+[17.8,'侧向喂料',-252,1060,0,169,.38,.2,[2,3]],
+[19.4,'加热套 · 塑化',-215,924,0,145,.55,.2,[3]],
+[21.05,'螺杆压缩',-215,798,0,140,.47,.22,[3]],
+[22.72,'熔体计量',-215,675,0,146,.43,.19,[3]],
+[24.15,'喷嘴挤出',-215,608,0,103,.6,-.24,[3]],
+[26.55,'风冷定型',-215,410,0,211,.78,.26,[5]],
+[29.68,'测径探头',-215,181,0,111,.43,.49,[5,6]],
+[30.88,'双辊牵引',-215,132,0,130,.37,.55,[6]],
+[33.2,'导轮换向',-98,55,0,214,.25,.18,[7]],
+[36.6,'浮轮张紧',143,802,0,318,.1,.08,[7]],
+[41.9,'菱形槽换向',309,690,0,201,-1.22,.23,[7]],
+[45.2,'卷盘收线',230,520,0,263,-.86,.15,[7]]
 ]
 let closeIndex=-1,insetBox=null
 new ResizeObserver(()=>viewDirty=true).observe($('stage'))
 function detailPass(){
- if(mode!==3){closeIndex=-1;viewDirty=false;return}
- if(sampleView?.classList.contains('zoomStock'))return
- let k=closeJobs.findLastIndex(j=>j[0]<=ft)
- let [start,title,x,y,z,span,az,el,ids]=closeJobs[k]
- if(closeIndex!==k){
-  closeIndex=k;mechanism.querySelector('b').textContent=title
-  for(let {o,id} of parts){
-   let enabled=ids.includes(id)&&!(k===0&&[hopper,stand,chute].includes(o))
-   o.traverse(m=>enabled?m.layers.enable(1):m.layers.disable(1))
-  }
-  for(let g of [thread,tracer])g.traverse(m=>m.layers.enable(1))
-  scene.children.forEach(l=>{if(l.isLight)l.layers.enable(1)})
-  closeCamera.layers.set(1);viewDirty=true
- }
- if(viewDirty){
-  insetBox=[mechanism.offsetLeft+1,H-mechanism.offsetTop-mechanism.offsetHeight+1,mechanism.clientWidth,mechanism.clientHeight]
-  viewDirty=false
- }
- let [left,bottom,w,h]=insetBox
- if(!w||!h)return
- if(k===4){let s=clamp((ft-10)/5.7);x=-757+287*s;y=247+984*s}
- let c=closeCamera
- span*=Math.max(1,1.34*h/w)
- c.left=-span*.5*w/h;c.right=-c.left;c.top=span/2;c.bottom=-c.top
- c.position.set(x+3000*Math.sin(az)*Math.cos(el),y+3000*Math.sin(el),z+3000*Math.cos(az)*Math.cos(el))
- c.lookAt(x,y,z);c.updateProjectionMatrix()
- renderer.setScissorTest(true);renderer.setScissor(left,bottom,w,h);renderer.setViewport(left,bottom,w,h)
- renderer.setClearColor(0xe6eef5,1)
- scene.matrixWorldAutoUpdate=false
- renderer.render(scene,c)
- scene.matrixWorldAutoUpdate=true
- renderer.setClearColor(0x000000,0);renderer.setScissorTest(false);renderer.setViewport(0,0,W,H)
+if(mode!==3){closeIndex=-1;viewDirty=false;return}
+if(sampleView?.classList.contains('zoomStock'))return
+let k=closeJobs.findLastIndex(j=>j[0]<=ft)
+let [start,title,x,y,z,span,az,el,ids]=closeJobs[k]
+if(closeIndex!==k){
+closeIndex=k;mechanism.querySelector('b').textContent=title
+for(let {o,id} of parts){
+let enabled=ids.includes(id)&&!(k===0&&[hopper,stand,chute].includes(o))
+o.traverse(m=>enabled?m.layers.enable(1):m.layers.disable(1))
 }
-
+for(let g of [thread,tracer])g.traverse(m=>m.layers.enable(1))
+scene.children.forEach(l=>{if(l.isLight)l.layers.enable(1)})
+closeCamera.layers.set(1);viewDirty=true
+}
+if(viewDirty){
+insetBox=[mechanism.offsetLeft+1,H-mechanism.offsetTop-mechanism.offsetHeight+1,mechanism.clientWidth,mechanism.clientHeight]
+viewDirty=false
+}
+let [left,bottom,w,h]=insetBox
+if(!w||!h)return
+if(k===4){let s=clamp((ft-10)/5.7);x=-757+287*s;y=247+984*s}
+let c=closeCamera
+span*=Math.max(1,1.34*h/w)
+c.left=-span*.5*w/h;c.right=-c.left;c.top=span/2;c.bottom=-c.top
+c.position.set(x+3000*Math.sin(az)*Math.cos(el),y+3000*Math.sin(el),z+3000*Math.cos(az)*Math.cos(el))
+c.lookAt(x,y,z);c.updateProjectionMatrix()
+renderer.setScissorTest(true);renderer.setScissor(left,bottom,w,h);renderer.setViewport(left,bottom,w,h)
+renderer.setClearColor(0xe6eef5,1)
+scene.matrixWorldAutoUpdate=false
+renderer.render(scene,c)
+scene.matrixWorldAutoUpdate=true
+renderer.setClearColor(0x000000,0);renderer.setScissorTest(false);renderer.setViewport(0,0,W,H)
+}
+const gauge=document.createElement('div')
+gauge.id='gauge'
+const gNames=['整机','双轴粉碎','螺旋提升','加热挤出','轴向止推','风冷测径','双辊牵引','卷盘收线','往复排线','成品检验','浮轮张紧']
+gauge.innerHTML='<div class="gTop"><span>工况数据</span><select aria-label="数据窗机构"><option value="-1">自动跟随</option>'+gNames.map((v,i)=>'<option value="'+i+'">'+v+'</option>').join('')+'</select><button aria-label="收起数据窗">−</button></div><button class="gMain"><span></span><strong></strong></button><div class="gExtra"><div class="gLine"><i></i></div><div class="gRows"></div><div class="gNote"></div></div>'
+const gPick=gauge.querySelector('select'),gSmall=gauge.querySelector('.gTop button'),gMain=gauge.querySelector('.gMain'),gBar=gauge.querySelector('i'),gRows=gauge.querySelector('.gRows'),gNote=gauge.querySelector('.gNote')
+let gFold=false,gFloat=false,gMode=-1,gLast='',gStamp=0
+function foldGauge(b){
+gFold=b;gauge.classList.toggle('fold',b)
+gSmall.textContent=b?'＋':'−';gSmall.setAttribute('aria-label',b?'展开数据窗':'收起数据窗')
+gMain.setAttribute('aria-expanded',String(!b))
+}
+gSmall.onclick=gMain.onclick=()=>foldGauge(!gFold)
+gPick.onchange=()=>{foldGauge(false);refreshGauge(true)}
+function dockGauge(){
+if(mode!==2&&mode!==3){gauge.remove();gMode=mode;return}
+const floating=smallView.matches||document.body.classList.contains('expanded')
+if(gMode!==mode||floating!==gFloat){
+if(gMode!==mode)gPick.value='-1'
+gMode=mode;gFloat=floating;foldGauge(floating)
+}
+const host=floating?$('stage'):$('side')
+if(gauge.parentNode!==host)host.prepend(gauge)
+refreshGauge(true)
+}
+window.addEventListener('resize',dockGauge)
+new MutationObserver(dockGauge).observe(document.body,{attributes:true,attributeFilter:['class']})
+function refreshGauge(force=false){
+if(mode!==2&&mode!==3)return
+let now=performance.now()
+if(!force&&play&&now-gStamp<100)return
+gStamp=now
+const flow=mode===3,f=rate/200,n=4.4468*f*80/dia,rpm=x=>x.toFixed(2)+' r/min'
+const autoIndex=flow?(ft<4?0:ft<10?1:ft<18?2:ft<25?3:ft<31?5:ft<36.6?6:ft<41.9?10:ft<45.2?8:ft<50?7:9):dancerView?10:focus
+const j=gPick.value==='-1'?autoIndex:+gPick.value
+let key=[j,mode,play,rate,dia,flow?Math.round(ft*20):0,j===10?swingAngle:j===8||j===0&&!flow?slide.position.z.toFixed(1):0].join()
+if(gLast===key&&!force)return
+gLast=key
+const heat=flow&&ft>=18&&ft<25,cool=flow&&ft>=25&&ft<31
+const q=heat?1-(1-clamp((ft-18)/6.15))**3:cool?1-ease((ft-25)/6):1
+const z=slide.position.z
+let [title,value,rows,note,pct]=[
+['目标料温','200 °C',['粉碎电机候选','400 W','加热套候选','3 × 300 W',...(flow?['目标产量',rate+' g/h']:['滑座位置',Math.round((z+37)/.74)+'%'])],'设计工况 · 可切换机构查看',flow?null:(z+37)/74],
+['电机候选','400 W',['轴功率估算','约 89 W','粉碎轴转速','20 r/min','剪切方式','双轴交错'],'选型算例 · 未计传动损失',null],
+['螺旋转速',rpm(f),['提升电机候选','40 W','卸料方式','重力落料','目标产量',rate+' g/h'],'按固定填充率估算',null],
+[heat?'料温示意':'目标料温',Math.round(25+175*q)+' °C',['目标料温','200 °C','三段加热候选','3 × 300 W','螺杆转速',rpm(2.47*f)],heat?'随物料位置插值 · 非实测温度':'稳态目标 · 非分区温控设定',heat?q:null],
+['受力方向','轴向',['反力来源','挤出螺杆','承载部件','止推轴承','传扭方式','横销'],'结构校核算例 · 非在线载荷',null],
+[cool?'丝温示意':'辊前目标',Math.round(50+150*(cool?q:0))+' °C',['辊前目标','50 °C','风机输入假设','4 × 4 W','测径延迟估算',(21.47/f).toFixed(1)+' s'],cool?'降温趋势示意 · 非实测温度':'按冷态目标丝径估算延迟',cool?q:null],
+['牵引线速',(1.1176*f).toFixed(3)+' m/min',['胶辊转速',rpm(11.66*f),'共用电机候选','25 W','目标丝径','1.75 mm'],'按无滑移工况估算',null],
+['卷盘转速',rpm(n),['当前卷径',dia.toFixed(1)+' mm','离合滑差率',(100*(1-n/(4.8599*f))).toFixed(1)+' %','收卷方式','摩擦离合'],'按恒定线速推算 · 卷径进度',(dia-80)/100],
+['滑座位置',Math.round((z+37)/.74)+'%',['卷盘转速',rpm(n),'丝杠转速',rpm(n/6),'换向方式','菱形槽'],'位置跟随动画 · 从左端计起',(z+37)/74],
+['目标丝径','1.75 mm',['允许偏差目标','±0.05 mm','产量目标',rate+' g/h','检验方式','取样试打'],'机外验证 · 无实测读数',null],
+['摆臂',swingState,['摆角示意',(swingAngle*180/Math.PI).toFixed(1)+'°','轮心位置',swingAngle>0?'中位以下':swingAngle<0?'中位以上':'中位','相对储线量',(swingGain>0?'+':'')+swingGain.toFixed(1)+' mm'],'相对水平中位 · 非实测行程',.5+swingAngle/.38]
+][j]
+const heading=gNames[j]+' · '+title
+if(gMain.firstChild.textContent!==heading)gMain.firstChild.textContent=heading
+gMain.lastChild.textContent=value
+gBar.parentElement.hidden=pct===null
+gBar.style.transform='scaleX('+clamp(pct)+')';gBar.style.background=heat?'#ffad5a':'#52d8c3'
+if(!gRows.children.length)for(let i=0;i<6;i++)gRows.append(document.createElement(i%2?'b':'span'))
+rows.forEach((v,i)=>{if(gRows.children[i].textContent!==v)gRows.children[i].textContent=v})
+gNote.textContent=(play?'模拟':'暂停')+' · '+note
+}
+/* Rotate around E07. Rebuild the three wrap arcs and both internal tangents. */
+let dancerView=false,swingTime=0,swingAngle=0,swingGain=0,swingState='中位'
+const dancerHub=parts.find(p=>p.id===7&&p.pos.x===135&&p.pos.y===736&&p.o!==pin).o
+const guideWheels=[55,135,215].map(x=>parts.find(p=>p.pos.x===x&&p.o.children.some(o=>spin.some(a=>a[0]===o))).o.children.find(o=>spin.some(a=>a[0]===o)))
+for(let wheel of guideWheels)disc(wheel,0xffba58,23,0,11.4,3,.7)
+const dancePos=lineMesh.geometry.attributes.position,danceBase=dancePos.array.slice()
+const wrapStart=163,wrapEnd=405
+const wireLengths=route.getCurveLengths().slice(),wireA=wireLengths[wrapStart-1],wireB=wireLengths[wrapEnd-1]
+const wireRings=[]
+for(let i=Math.ceil(wireA/total*wireSteps);i<=Math.floor(wireB/total*wireSteps);i++){
+let l=i*total/wireSteps,j=wireLengths.findIndex(v=>v>=l)
+wireRings.push([i,j,(l-wireLengths[j-1])/(wireLengths[j]-wireLengths[j-1]),route.getPoint(i/wireSteps)])
+}
+const movingPath=path.map(p=>p.clone())
+function dancerPoint(v){
+let l=v*total
+if(l<wireA||l>wireB)return route.getPoint(v)
+let lo=wrapStart,hi=wrapEnd-1
+while(lo<hi){let mid=(lo+hi)>>1;if(wireLengths[mid]<l)lo=mid+1;else hi=mid}
+return movingPath[lo].clone().lerp(movingPath[lo+1],(l-wireLengths[lo-1])/(wireLengths[lo]-wireLengths[lo-1]))
+}
+function swing(dt){
+if(mode===2&&play)swingTime+=dt*Math.sqrt(speed/4)
+const flow=mode===3,phase=(flow?(ft-38.35)/3.8:swingTime/7)*Math.PI*2
+const weight=flow?ease((ft-38.35)/.52)*ease((50.5-ft)/.8):mode===2?1:0
+const u=weight*.19*Math.sin(phase),x=239-104*Math.cos(u),y=736-104*Math.sin(u)
+swingState=!weight?'中位':Math.abs(Math.cos(phase))<.07?'换向':Math.cos(phase)>0?'下摆储线':'抬升放线'
+arm.rotation.z=u
+arm.position.x+=(x-135)/2;arm.position.y+=(y-736)/2
+for(let o of [pin,dancerHub]){o.position.x+=x-135;o.position.y+=y-736}
+if(u===swingAngle)return
+swingAngle=u
+let a=Math.atan2(y-875,x-55)+Math.acos(80/Math.hypot(x-55,y-875))
+let b=Math.atan2(875-y,215-x)-Math.acos(80/Math.hypot(215-x,875-y))
+let j=wrapStart
+for(let [X,Y,m,n] of [[55,875,Math.PI,a],[x,y,Math.PI+a,2*Math.PI+b],[215,875,Math.PI+b,10.7*Math.PI/180]]){
+for(let i=0;i<=80;i++){
+let h=m+(n-m)*i/80
+movingPath[j++].set(X+40*Math.cos(h),Y+40*Math.sin(h),0)
+}
+}
+swingGain=0
+for(let k=wrapStart;k<wrapEnd;k++)swingGain+=movingPath[k].distanceTo(movingPath[k+1])-path[k].distanceTo(path[k+1])
+for(let [i,k,f,p] of wireRings){
+let m=movingPath[k],n=movingPath[k+1],dx=m.x+f*(n.x-m.x)-p.x,dy=m.y+f*(n.y-m.y)-p.y
+for(let h=i*8;h<i*8+8;h++){dancePos.array[3*h]=danceBase[3*h]+dx;dancePos.array[3*h+1]=danceBase[3*h+1]+dy}
+}
+dancePos.needsUpdate=true
+}
+function watchDancer(){
+change(2,8);isolateSlot=false;dancerView=true;auto=false;speed=4;swingTime=0
+dest=[144,801,0,362,.09,.095];gPick.value='-1';renderUI()
+}
 let frameMean=.016,qualityUpdate=0,restFrames=0,previousStamp=''
 const maxRatio=renderer.getPixelRatio()
 function tick(now){requestAnimationFrame(tick);let dt=Math.min(.25,(now-last)/1000);last=now
 if(document.querySelector("dialog[data-roll]"))return; if(mode==3)flowTime(dt);if(tour&&play&&now>next&&true){next=now+5300;if(focus==8)change(0);else change(2,focus+1,true)}
 let w=cv.clientWidth,h=cv.clientHeight;if(w!=W||h!=H){viewDirty=true;W=w;H=h;renderer.setSize(W,H,false)}
-let stamp=[mode,focus,target,ft,play,auto,labels,xray,outlines,dia,W,H,...dest].join()
+let stamp=[mode,focus,target,ft,play,auto,labels,xray,outlines,dia,rate,W,H,...dest].join()
 if(!play&&!auto&&(!viewDirty||sampleView?.classList.contains("zoomStock"))&&stamp===previousStamp&&exp===target&&cur.every((v,i)=>Math.abs(v-dest[i])<.0002)){
- if(++restFrames>18)return
+if(++restFrames>18)return
 }else restFrames=0
 previousStamp=stamp
 if(play&&dt>0&&dt<.24)frameMean=frameMean*.93+dt*.07
 if(now-qualityUpdate>1700||!play&&renderer.getPixelRatio()!==maxRatio){
- let ratio=renderer.getPixelRatio(),next=!play?maxRatio:frameMean>.039?Math.max(.76,ratio-.15):frameMean<.021?Math.min(maxRatio,ratio+.1):ratio
- if(Math.abs(next-ratio)>.04){renderer.setPixelRatio(next);viewDirty=true}
- qualityUpdate=now
+let ratio=renderer.getPixelRatio(),next=!play?maxRatio:frameMean>.039?Math.max(.76,ratio-.15):frameMean<.021?Math.min(maxRatio,ratio+.1):ratio
+if(Math.abs(next-ratio)>.04){renderer.setPixelRatio(next);viewDirty=true}
+qualityUpdate=now
 }
 let a=1-Math.exp(-dt*6.5);exp+=(target-exp)*a;if(Math.abs(exp-target)<.001)exp=target
 if(auto||tour&&play)dest[4]+=dt*(tour?.12:.29)
@@ -1284,7 +1380,7 @@ if(line.visible){let b=a.clone().addScaledVector(focus?p.sub:p.dir,exp),attr=lin
 shadow.visible=!focus;shadow.position.y=-105-335*exp
 for(let [m,b,c] of skins)m.opacity+=((xray?c:b)-m.opacity)*a
 motion(play&&true?(mode==3?dt*fs*(ft<4||ft>=50?0:ft<25?2:ft<40?6:14):dt*speed):0)
-flowDraw();localShells()
+flowDraw();swing(dt);localShells();refreshGauge()
 for(let o of traverse.children)o.visible=!isolateSlot||o===spindle
 for(let o of slide.children)o.visible=!isolateSlot||o===pawl
 if(isolateSlot){thread.visible=false;$('sub').textContent='菱形槽与月牙拨块 · 卷盘转六圈，槽轴转一圈'}
@@ -1293,20 +1389,21 @@ let lines='',show=mode!=3&&labels&&!focus&&exp<.05&&!auto&&Math.abs(u-.34)<.58&&
 $('tags').style.display=show?'block':'none'
 if(show)anchors.forEach(([px,py,pz,dx,dy],i)=>{let t=$('tags').children[i],p=V(px,py,pz).project(cam),l=(p.x+1)*W/2,b=(1-p.y)*H/2,tx=Math.max(59,Math.min(W-59,l+dx*H)),ty=Math.max(62,Math.min(H-105,b+dy*H))
 if(smallView.matches){
- let narrow=H<295&&W>H*1.45
- let offsets=[[-.22,-.12],[-.25,-.09],[.23,-.07],[.16,-.06],[-.23,-.08],[-.17,.10],[.12,.16]]
- tx=Math.max(40,Math.min(W-40,l+offsets[i][0]*W));ty=Math.max(17,Math.min(H-18,b+offsets[i][1]*H))
- t.hidden=narrow||[3,4,5].includes(i)||Math.abs(u-.30)>.18||Math.abs(v-.20)>.19||size<1800
+let narrow=H<295&&W>H*1.45
+let offsets=[[-.22,-.12],[-.25,-.09],[.23,-.07],[.16,-.06],[-.23,-.08],[-.17,.10],[.12,.16]]
+tx=Math.max(40,Math.min(W-40,l+offsets[i][0]*W));ty=Math.max(17,Math.min(H-18,b+offsets[i][1]*H))
+t.hidden=narrow||[3,4,5].includes(i)||Math.abs(u-.30)>.18||Math.abs(v-.20)>.19||size<1800
 }else t.hidden=W<620&&[3,4,5].includes(i);if(t.hidden){t.style.display='none';return}t.style.display='';t.style.left=tx+'px';t.style.top=ty+'px';lines+='<path d="M'+l+' '+b+' L'+(l+Math.sign(dx)*Math.abs(ty-b))+' '+ty+' H'+tx+'"/><circle cx="'+l+'" cy="'+b+'" r="4.6" fill="#f4732a" stroke="white" stroke-width="2"/>'})
 if(cv.dataset.lines!=lines){cv.dataset.lines=lines;$('links').innerHTML=lines}
 if(isolateSlot)thread.visible=false;else syncThread();drawing(span);renderer.render(scene,cam);detailPass()}
 change(0,location.hash=='#E05'?8:0);if(ok)requestAnimationFrame(tick)</script><script>
-function openTraverse(){
- const box=document.createElement('dialog')
- box.dataset.roll=1;box.style.cssText='position:fixed;inset:0;margin:auto;padding:0;border:0;background:#eff4f8;width:min(940px,98vw);height:min(910px,96dvh);max-width:100vw;max-height:100dvh;border-radius:14px'
- box.innerHTML='<button style="display:block;margin-left:auto;height:40px;padding:0 20px" onclick="this.parentElement.close()">关闭 ×</button><iframe title="排线原理动画" style="display:block;border:0;width:100%;height:calc(100% - 40px)"></iframe>'
- document.body.append(box);box.onclose=()=>box.remove()
- box.querySelector('iframe').srcdoc="<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>菱形槽排线 · 往复运动原理<\/title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#eff4f8;color:#132d48;font:15px/1.55 \"Microsoft YaHei\",sans-serif}main{max-width:880px;margin:0 auto;padding:18px}header,footer,.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}small{letter-spacing:1px;color:#99601b;font-weight:bold}h1{font-size:25px;margin:0}article{background:white;border:1px solid #cad7e2;border-radius:16px;overflow:hidden;margin:12px 0;box-shadow:0 8px 24px #1232}svg{display:block;width:100%;max-height:54vh;background:radial-gradient(#b6c8d77a .7px,transparent 1px) 0 0/16px 16px}text{font:bold 18px \"Microsoft YaHei\",sans-serif;fill:#25435e}button,select{font:inherit;border:1px solid #c9d7e5;background:white;padding:7px 13px;border-radius:8px;color:inherit;cursor:pointer}button:hover{background:#ebf3fa}#play{background:#153859;color:white;min-width:76px}.controls{padding:12px 16px;border-top:1px solid #dde6ec}input{flex:1;min-width:105px;accent-color:#ce590c;cursor:pointer}#state{background:#ffecd9;color:#9c4004;border-radius:9px;padding:7px 14px;font-weight:bold}footer{justify-content:space-between;color:#48647b;font-size:14px}p{margin:9px 0}#tip{font-size:14px;color:#536c80}b{color:#ad4905}@media(max-width:600px){main{padding:10px}h1{font-size:20px}text{font-size:21px}.controls{gap:6px;padding:10px}input{order:5;flex-basis:100%}footer{gap:2px}button,select{padding:7px 6px;font-size:13px}svg{max-height:none}body{font-size:14px}}\n<\/style>\n<main><header><div><small>R15　/　收卷机构<\/small><h1>菱形槽如何换向？<\/h1><\/div><span id=\"state\"><\/span><\/header>\n<article><svg viewBox=\"0 0 760 408\" role=\"img\" aria-label=\"月牙拨块沿菱形槽运动，在槽端换向。\">\n<defs>\n<linearGradient id=\"steel\" x2=\"0\" y2=\"1\"><stop stop-color=\"#778da2\"/><stop offset=\".3\" stop-color=\"#f6fbff\"/><stop offset=\".65\" stop-color=\"#b4c6d5\"/><stop offset=\"1\" stop-color=\"#6a8095\"/><\/linearGradient>\n<linearGradient id=\"blue\" x2=\"0\" y2=\"1\"><stop stop-color=\"#416b96\"/><stop offset=\".47\" stop-color=\"#25496e\"/><stop offset=\"1\" stop-color=\"#132e4d\"/><\/linearGradient>\n<linearGradient id=\"amber\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffb24d\"/><stop offset=\"1\" stop-color=\"#df6617\"/><\/linearGradient>\n\n<pattern id=\"wrap\" width=\"5.775\" height=\"120\" patternUnits=\"userSpaceOnUse\"><rect width=\"5.8\" height=\"120\" fill=\"#de5b0d\"/><rect x=\"1\" width=\"4\" height=\"120\" rx=\"3\" fill=\"#ff923e\"/><path d=\"M3 0V120\" stroke=\"#ffd296\" stroke-width=\"2\"/><\/pattern>\n\n<\/defs>\n<g stroke=\"#243f58\" stroke-width=\"2\">\n<path d=\"M62 120H648M62 328H243\" stroke=\"#647e92\" stroke-width=\"16\"/>\n<path d=\"M38 120a24 24 0 0 1 48 0v208a24 24 0 0 1-48 0Z\" fill=\"none\" stroke=\"#1b344b\" stroke-width=\"9\"/>\n<path id=\"belt\" d=\"M38 120a24 24 0 0 1 48 0v208a24 24 0 0 1-48 0Z\" fill=\"none\" stroke=\"#f5ac54\" stroke-width=\"4\" stroke-dasharray=\"6 12\"/>\n<g fill=\"url(#blue)\"><circle cx=\"62\" cy=\"120\" r=\"21\"/><circle cx=\"62\" cy=\"328\" r=\"21\"/><\/g>\n<path id=\"wheel1\" d=\"M62 120v-17\" stroke=\"#ffa44e\" stroke-width=\"5\"/><path id=\"wheel2\" d=\"M62 328v-17\" stroke=\"#ffa44e\" stroke-width=\"5\"/>\n<rect x=\"99\" y=\"102\" width=\"558\" height=\"36\" rx=\"5\" fill=\"url(#steel)\"/>\n<rect x=\"102\" y=\"91\" width=\"87\" height=\"58\" rx=\"5\" fill=\"url(#blue)\"/>\n<text x=\"145\" y=\"126\" style=\"fill:white;stroke:none;text-anchor:middle\">6 ∶ 1<\/text>\n<path id=\"track\" fill=\"none\" stroke=\"#344c63\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<path id=\"route\" fill=\"none\" stroke=\"#00847d\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<rect x=\"103\" y=\"194\" width=\"494\" height=\"17\" rx=\"4\" fill=\"url(#steel)\"/>\n<rect id=\"left\" x=\"115.6\" y=\"177\" width=\"33\" height=\"51\" rx=\"5\" fill=\"url(#amber)\"/>\n<rect id=\"right\" x=\"531.4\" y=\"177\" width=\"33\" height=\"51\" rx=\"5\" fill=\"url(#amber)\"/>\n<rect x=\"208\" y=\"284\" width=\"264\" height=\"88\" fill=\"url(#steel)\"/>\n<rect id=\"layer\" x=\"217.9\" y=\"284\" height=\"88\" fill=\"url(#wrap)\" stroke=\"none\"/>\n<rect id=\"next\" y=\"277\" height=\"102\" fill=\"url(#wrap)\" stroke=\"none\"/>\n<g fill=\"url(#blue)\"><rect x=\"189\" y=\"263\" width=\"19\" height=\"130\" rx=\"4\"/><rect x=\"472\" y=\"263\" width=\"19\" height=\"130\" rx=\"4\"/><\/g>\n<\/g>\n<g text-anchor=\"middle\"><text x=\"340\" y=\"29\" id=\"width\">排线行程<\/text><text x=\"70\" y=\"63\">二级带<\/text><text x=\"660\" y=\"75\">单向旋转<\/text><text x=\"683\" y=\"155\">槽轴<\/text><text x=\"661\" y=\"207\">防转导杆<\/text><text x=\"629\" y=\"253\">保护挡圈<\/text><text x=\"622\" y=\"327\">卷盘取力<\/text><text x=\"622\" y=\"354\">1 ∶ 1<\/text><\/g>\n<path d=\"M218 60V43H462V60M588 242L554 225M510 325H555\" fill=\"none\" stroke=\"#66829d\" stroke-width=\"2\"/>\n<g id=\"block\" stroke=\"#142c44\" stroke-width=\"2\">\n<rect x=\"-35\" y=\"151\" width=\"70\" height=\"78\" rx=\"5\" fill=\"url(#blue)\"/>\n<rect x=\"-52.8\" y=\"82\" width=\"105.6\" height=\"85\" rx=\"7\" fill=\"#244b70\" fill-opacity=\".22\"/>\n<rect x=\"-52.8\" y=\"186\" width=\"105.6\" height=\"33\" rx=\"4\" fill=\"url(#blue)\"/>\n<circle cy=\"120\" r=\"16\" fill=\"#ffae59\" stroke=\"#a44408\"/>\n<path id=\"shoe\" d=\"M-4 100Q6 117 -4 140L3 140Q12 119 3 100Z\" fill=\"#a33900\" stroke=\"none\"/>\n<circle cy=\"236\" r=\"13\" fill=\"url(#steel)\"/><circle cy=\"236\" r=\"6\" fill=\"#ff7526\"/>\n<path id=\"arrow\" d=\"M-41 63H41M30 54L41 63L30 72\" stroke=\"#da5c12\" stroke-width=\"5\" fill=\"none\"/>\n<\/g>\n<path id=\"lay\" stroke=\"#f07119\" stroke-width=\"5\"/>\n<text id=\"label\" y=\"259\">导丝眼<\/text>\n<\/svg>\n<div class=\"controls\"><button id=\"play\">暂停<\/button><button id=\"step\">卷盘转一圈<\/button><button id=\"stopAt\">看换向<\/button><select id=\"speed\" aria-label=\"演示速度\"><option value=\".15\">慢放<\/option><option value=\"1\" selected>正常演示<\/option><option value=\"1.6\">快放<\/option><\/select><input id=\"seek\" type=\"range\" min=\"0\" max=\"90\" step=\".01\" value=\"0\" aria-label=\"往返进度\"><button id=\"reset\">重播<\/button><\/div><\/article>\n<footer><strong id=\"read\"><\/strong><span>绿色为当前槽道，橙色为月牙拨块<\/span><\/footer>\n<p><b>从卷盘取力。<\/b> 两个等齿数带轮同步旋转，经过同轴减速器，卷盘转六圈，槽轴转一圈。防转导杆限制滑座转动，导丝眼随滑座横移。<\/p>\n<p><b>在槽端换向。<\/b> 月牙拨块沿原槽越过交叉点，在端部转入另一条槽。滑座先减速到零，再反向移动。两侧挡圈仅作保护。<\/p>\n<p id=\"tip\">加速示意。端部减速，局部排线更密，实绕效果还需样机验证。<\/p><\/main>\n<script>\nconst ramp=4.75/10.5,helixAngle=13.051645\nfunction grooveAt(t){\n t=(t%15+15)%15\n const a=t%7.5,b=Math.min(a,7.5-a),k=Math.min(1,b/ramp)\n const z=b<ramp?-37+5.25*b*k:(b-3.75)*10.5\n return [(a<=3.75?1:-1)*(t<7.5?1:-1)*z,helixAngle+(t<7.5?-1:1)*Math.atan(k*Math.tan(helixAngle*Math.PI/180))*180/Math.PI]\n}\n\nconst el=id=>document.getElementById(id),attr=(id,k,v)=>el(id).setAttribute(k,v)\nlet d=16,playing=true,prev=performance.now(),end=null,zoom=false\nconst samples=Array.from({length:721},(_,i)=>340+3.3*grooveAt(i/48)[0])\nfunction paint(){\n const right=d<45,t=15-d/6,[pos,angle]=grooveAt(t),z=pos+37,x=340+3.3*pos,phase=d*360\n let paths=['',''],up=false\n for(let i=0;i<=720;i++){\n  let a=2*Math.PI*(t-i/48)\n  if(Math.cos(a)<0){up=false;continue}\n  paths[i<360?0:1]+=(up&&i!==360?'L':'M')+samples[i].toFixed(1)+' '+(120+17*Math.sin(a)).toFixed(1)\n  up=true\n }\n attr('track','d',paths[right?0:1]);attr('route','d',paths[right?1:0])\n attr('block','transform','translate('+x+' 0)')\n attr('arrow','transform','scale('+(right?1:-1)+' 1)')\n attr('shoe','transform','rotate('+(angle-helixAngle)+' 0 120)')\n for(let [id,y] of [['wheel1',120],['wheel2',328]])attr(id,'transform','rotate('+phase+' 62 '+y+')')\n attr('belt','stroke-dashoffset',-phase*Math.PI*24/180)\n attr('layer','width',right?z*3.3:244.2);attr('next','x',x);attr('next','width',right?0:Math.max(0,462.1-x))\n attr('lay','d','M'+x+' 236V'+(right?285:277));attr('label','x',x+14)\n el('state').textContent=(z<2.375?'左端换向':z>71.625?'右端换向':'滑座')+(right?'　向右 →':'　向左 ←')\n el('read').textContent='距左端 '+(z/74*100).toFixed(0)+'%　/　卷盘 '+d.toFixed(1)+' 圈'\n el('seek').value=d\n}\nfunction run(v){playing=v;end=null;zoom=false;el('play').textContent=v?'暂停':'播放'}\nel('play').onclick=()=>run(!playing)\nel('step').onclick=()=>{run(false);if(d>=90)d=0;end=d+1}\nel('stopAt').onclick=()=>{run(true);d=d<45?42:87;zoom=true}\nel('seek').oninput=e=>{run(false);d=+e.target.value;paint()}\nel('reset').onclick=()=>{run(true);d=0;paint()}\nfunction tick(t){let dt=Math.min(.06,(t-prev)/1000);prev=t\nif(end!==null){d=Math.min(end,d+dt*1.4);if(d>=end)end=null;if(d>=90){d-=90;if(end!==null)end-=90}paint()}\nelse if(playing){d=(d+dt*(zoom?1.2:4.5*Number(el('speed').value)))%90;if(zoom&&d%45>3&&d%45<38)zoom=false;paint()}\nrequestAnimationFrame(tick)}\npaint();requestAnimationFrame(tick)\n<\/script><\/html>\n"
- box.showModal()
+function openTraverse(which=8){
+const box=document.createElement('dialog')
+box.dataset.roll=1;box.style.cssText='position:fixed;inset:0;margin:auto;padding:0;border:0;background:#eff4f8;width:min(940px,98vw);height:min(910px,96dvh);max-width:100vw;max-height:100dvh;border-radius:14px'
+box.innerHTML='<button style="display:block;margin-left:auto;height:40px;padding:0 20px" onclick="this.parentElement.close()">关闭 ×</button><iframe title="机构原理动画" style="display:block;border:0;width:100%;height:calc(100% - 40px)"></iframe>'
+document.body.append(box);box.onclose=()=>box.remove()
+const lessonDoc="<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>R15 · 回收装置原理动画<\/title>\n<style>\n*{box-sizing:border-box}body{margin:0;background:#eff4f8;color:#132d48;font:15px/1.55 \"Microsoft YaHei\",sans-serif}main{max-width:880px;margin:0 auto;padding:18px}header,footer,.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}small{letter-spacing:1px;color:#99601b;font-weight:bold}h1{font-size:25px;margin:0}article{background:white;border:1px solid #cad7e2;border-radius:16px;overflow:hidden;margin:12px 0;box-shadow:0 8px 24px #1232}svg{display:block;width:100%;max-height:54vh;background:radial-gradient(#b6c8d77a .7px,transparent 1px) 0 0/16px 16px}text{font:bold 18px \"Microsoft YaHei\",sans-serif;fill:#25435e}button,select{font:inherit;border:1px solid #c9d7e5;background:white;padding:7px 13px;border-radius:8px;color:inherit;cursor:pointer}button:hover{background:#ebf3fa}#play{background:#153859;color:white;min-width:76px}.controls{padding:12px 16px;border-top:1px solid #dde6ec}input{flex:1;min-width:105px;accent-color:#ce590c;cursor:pointer}#state{background:#ffecd9;color:#9c4004;border-radius:9px;padding:7px 14px;font-weight:bold}footer{justify-content:space-between;color:#48647b;font-size:14px}p{margin:9px 0}#tip{font-size:14px;color:#536c80}b{color:#ad4905}@media(max-width:600px){main{padding:10px}h1{font-size:20px}text{font-size:21px}.controls{gap:6px;padding:10px}input{order:5;flex-basis:100%}footer{gap:2px}button,select{padding:7px 6px;font-size:13px}svg{max-height:none}body{font-size:14px}}\n<\/style>\n<style>\n[hidden]{display:none!important}nav{max-width:880px;margin:auto;padding:12px 18px 0;display:flex;align-items:center;gap:8px}nav select{flex:1;min-width:0;font-weight:700}main{padding-top:10px}canvas{display:block;width:100%;background:radial-gradient(#cfdeea .8px,transparent 1px) 0 0/17px 17px}#phase{color:#a34808;background:#ffeddc;font-weight:bold;padding:6px 12px;border-radius:8px}#pause{background:#173956;color:white}#chapters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#chapters button{flex:1;font-size:14px;padding:7px 1px}#chapters .hot{color:#036963;background:#e1f5f2;border-color:#7dbfba}#param{font-size:14px;color:#4c647a}#legend{font-size:13px}#theory{min-height:48px}#diagram{max-width:min(100%,92vh);margin:auto}button:focus-visible,select:focus-visible{outline:3px solid #ed9445} @media(max-width:600px){nav{padding:8px 10px 0;gap:5px}#chapters button{font-size:13px}h1{font-size:18px}#phase{padding:4px 7px;font-size:13px}.controls{gap:5px}#diagram{max-width:100%}#theory{min-height:0}}@media(max-height:480px) and (orientation:landscape){#diagram{max-width:70vw}nav,main{padding-top:4px}article{margin:4px 0}}\n<\/style>\n<nav><button id=\"backward\">‹ 上一项<\/button><select id=\"catalog\" aria-label=\"选择原理图\"><\/select><button id=\"forward\">下一项 ›<\/button><\/nav>\n<main id=\"lesson\" hidden>\n<header><div><small id=\"section\"><\/small><h1 id=\"question\"><\/h1><\/div><span id=\"phase\"><\/span><\/header>\n<article><canvas width=\"1520\" height=\"784\" id=\"diagram\" role=\"img\"><\/canvas>\n<div class=\"controls\"><button id=\"pause\">暂停<\/button><button id=\"single\">单步<\/button><select id=\"rate\" aria-label=\"动画速度\"><option value=\".25\">慢放<\/option><option value=\"1\" selected>正常演示<\/option><option value=\"2\">快放<\/option><\/select><input type=\"range\" id=\"position\" min=\"0\" max=\"1000\" step=\"1\" aria-label=\"动画进度\"><button id=\"again\">重播<\/button><\/div><\/article>\n<footer><strong id=\"reading\"><\/strong><span id=\"legend\"><\/span><\/footer>\n<div id=\"chapters\"><\/div><p id=\"theory\"><\/p><p id=\"param\"><\/p>\n<\/main>\n<main id=\"slot\"><header><div><small>R15　/　收卷机构<\/small><h1>菱形槽如何换向？<\/h1><\/div><span id=\"state\"><\/span><\/header>\n<article><svg viewBox=\"0 0 760 408\" role=\"img\" aria-label=\"月牙拨块沿菱形槽运动，在槽端换向。\">\n<defs>\n<linearGradient id=\"steel\" x2=\"0\" y2=\"1\"><stop stop-color=\"#778da2\"/><stop offset=\".3\" stop-color=\"#f6fbff\"/><stop offset=\".65\" stop-color=\"#b4c6d5\"/><stop offset=\"1\" stop-color=\"#6a8095\"/><\/linearGradient>\n<linearGradient id=\"blue\" x2=\"0\" y2=\"1\"><stop stop-color=\"#416b96\"/><stop offset=\".47\" stop-color=\"#25496e\"/><stop offset=\"1\" stop-color=\"#132e4d\"/><\/linearGradient>\n<linearGradient id=\"amber\" x2=\"0\" y2=\"1\"><stop stop-color=\"#ffb24d\"/><stop offset=\"1\" stop-color=\"#df6617\"/><\/linearGradient>\n\n<pattern id=\"wrap\" width=\"5.775\" height=\"120\" patternUnits=\"userSpaceOnUse\"><rect width=\"5.8\" height=\"120\" fill=\"#de5b0d\"/><rect x=\"1\" width=\"4\" height=\"120\" rx=\"3\" fill=\"#ff923e\"/><path d=\"M3 0V120\" stroke=\"#ffd296\" stroke-width=\"2\"/><\/pattern>\n\n<\/defs>\n<g stroke=\"#243f58\" stroke-width=\"2\">\n<path d=\"M62 120H648M62 328H243\" stroke=\"#647e92\" stroke-width=\"16\"/>\n<path d=\"M38 120a24 24 0 0 1 48 0v208a24 24 0 0 1-48 0Z\" fill=\"none\" stroke=\"#1b344b\" stroke-width=\"9\"/>\n<path id=\"belt\" d=\"M38 120a24 24 0 0 1 48 0v208a24 24 0 0 1-48 0Z\" fill=\"none\" stroke=\"#f5ac54\" stroke-width=\"4\" stroke-dasharray=\"6 12\"/>\n<g fill=\"url(#blue)\"><circle cx=\"62\" cy=\"120\" r=\"21\"/><circle cx=\"62\" cy=\"328\" r=\"21\"/><\/g>\n<path id=\"wheel1\" d=\"M62 120v-17\" stroke=\"#ffa44e\" stroke-width=\"5\"/><path id=\"wheel2\" d=\"M62 328v-17\" stroke=\"#ffa44e\" stroke-width=\"5\"/>\n<rect x=\"99\" y=\"102\" width=\"558\" height=\"36\" rx=\"5\" fill=\"url(#steel)\"/>\n<rect x=\"102\" y=\"91\" width=\"87\" height=\"58\" rx=\"5\" fill=\"url(#blue)\"/>\n<text x=\"145\" y=\"126\" style=\"fill:white;stroke:none;text-anchor:middle\">6 ∶ 1<\/text>\n<path id=\"track\" fill=\"none\" stroke=\"#344c63\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<path id=\"route\" fill=\"none\" stroke=\"#00847d\" stroke-width=\"4\" stroke-linejoin=\"round\"/>\n<rect x=\"103\" y=\"194\" width=\"494\" height=\"17\" rx=\"4\" fill=\"url(#steel)\"/>\n<rect id=\"left\" x=\"115.6\" y=\"177\" width=\"33\" height=\"51\" rx=\"5\" fill=\"url(#amber)\"/>\n<rect id=\"right\" x=\"531.4\" y=\"177\" width=\"33\" height=\"51\" rx=\"5\" fill=\"url(#amber)\"/>\n<rect x=\"208\" y=\"284\" width=\"264\" height=\"88\" fill=\"url(#steel)\"/>\n<rect id=\"layer\" x=\"217.9\" y=\"284\" height=\"88\" fill=\"url(#wrap)\" stroke=\"none\"/>\n<rect id=\"next\" y=\"277\" height=\"102\" fill=\"url(#wrap)\" stroke=\"none\"/>\n<g fill=\"url(#blue)\"><rect x=\"189\" y=\"263\" width=\"19\" height=\"130\" rx=\"4\"/><rect x=\"472\" y=\"263\" width=\"19\" height=\"130\" rx=\"4\"/><\/g>\n<\/g>\n<g text-anchor=\"middle\"><text x=\"340\" y=\"29\" id=\"width\">排线行程<\/text><text x=\"70\" y=\"63\">二级带<\/text><text x=\"660\" y=\"75\">单向旋转<\/text><text x=\"683\" y=\"155\">槽轴<\/text><text x=\"661\" y=\"207\">防转导杆<\/text><text x=\"629\" y=\"253\">保护挡圈<\/text><text x=\"622\" y=\"327\">卷盘取力<\/text><text x=\"622\" y=\"354\">1 ∶ 1<\/text><\/g>\n<path d=\"M218 60V43H462V60M588 242L554 225M510 325H555\" fill=\"none\" stroke=\"#66829d\" stroke-width=\"2\"/>\n<g id=\"block\" stroke=\"#142c44\" stroke-width=\"2\">\n<rect x=\"-35\" y=\"151\" width=\"70\" height=\"78\" rx=\"5\" fill=\"url(#blue)\"/>\n<rect x=\"-52.8\" y=\"82\" width=\"105.6\" height=\"85\" rx=\"7\" fill=\"#244b70\" fill-opacity=\".22\"/>\n<rect x=\"-52.8\" y=\"186\" width=\"105.6\" height=\"33\" rx=\"4\" fill=\"url(#blue)\"/>\n<circle cy=\"120\" r=\"16\" fill=\"#ffae59\" stroke=\"#a44408\"/>\n<path id=\"shoe\" d=\"M-4 100Q6 117 -4 140L3 140Q12 119 3 100Z\" fill=\"#a33900\" stroke=\"none\"/>\n<circle cy=\"236\" r=\"13\" fill=\"url(#steel)\"/><circle cy=\"236\" r=\"6\" fill=\"#ff7526\"/>\n<path id=\"arrow\" d=\"M-41 63H41M30 54L41 63L30 72\" stroke=\"#da5c12\" stroke-width=\"5\" fill=\"none\"/>\n<\/g>\n<path id=\"lay\" stroke=\"#f07119\" stroke-width=\"5\"/>\n<text id=\"label\" y=\"259\">导丝眼<\/text>\n<\/svg>\n<div class=\"controls\"><button id=\"play\">暂停<\/button><button id=\"step\">卷盘转一圈<\/button><button id=\"stopAt\">看换向<\/button><select id=\"speed\" aria-label=\"演示速度\"><option value=\".15\">慢放<\/option><option value=\"1\" selected>正常演示<\/option><option value=\"1.6\">快放<\/option><\/select><input id=\"seek\" type=\"range\" min=\"0\" max=\"90\" step=\".01\" value=\"0\" aria-label=\"往返进度\"><button id=\"reset\">重播<\/button><\/div><\/article>\n<footer><strong id=\"read\"><\/strong><span>绿色为当前槽道，橙色为月牙拨块<\/span><\/footer>\n<p><b>从卷盘取力。<\/b> 两个等齿数带轮同步旋转，经过同轴减速器，卷盘转六圈，槽轴转一圈。防转导杆限制滑座转动，导丝眼随滑座横移。<\/p>\n<p><b>在槽端换向。<\/b> 月牙拨块沿原槽越过交叉点，在端部转入另一条槽。滑座先减速到零，再反向移动。两侧挡圈仅作保护。<\/p>\n<p id=\"tip\">加速示意。端部减速，局部排线更密，实绕效果还需样机验证。<\/p><\/main>\n<script>\nconst ramp=4.75/10.5,helixAngle=13.051645\nfunction grooveAt(t){\n t=(t%15+15)%15\n const a=t%7.5,b=Math.min(a,7.5-a),k=Math.min(1,b/ramp)\n const z=b<ramp?-37+5.25*b*k:(b-3.75)*10.5\n return [(a<=3.75?1:-1)*(t<7.5?1:-1)*z,helixAngle+(t<7.5?-1:1)*Math.atan(k*Math.tan(helixAngle*Math.PI/180))*180/Math.PI]\n}\n\nconst el=id=>document.getElementById(id),attr=(id,k,v)=>el(id).setAttribute(k,v)\nlet d=16,playing=true,prev=performance.now(),end=null,zoom=false\nconst samples=Array.from({length:721},(_,i)=>340+3.3*grooveAt(i/48)[0])\nfunction paint(){\n const right=d<45,t=15-d/6,[pos,angle]=grooveAt(t),z=pos+37,x=340+3.3*pos,phase=d*360\n let paths=['',''],up=false\n for(let i=0;i<=720;i++){\n  let a=2*Math.PI*(t-i/48)\n  if(Math.cos(a)<0){up=false;continue}\n  paths[i<360?0:1]+=(up&&i!==360?'L':'M')+samples[i].toFixed(1)+' '+(120+17*Math.sin(a)).toFixed(1)\n  up=true\n }\n attr('track','d',paths[right?0:1]);attr('route','d',paths[right?1:0])\n attr('block','transform','translate('+x+' 0)')\n attr('arrow','transform','scale('+(right?1:-1)+' 1)')\n attr('shoe','transform','rotate('+(angle-helixAngle)+' 0 120)')\n for(let [id,y] of [['wheel1',120],['wheel2',328]])attr(id,'transform','rotate('+phase+' 62 '+y+')')\n attr('belt','stroke-dashoffset',-phase*Math.PI*24/180)\n attr('layer','width',right?z*3.3:244.2);attr('next','x',x);attr('next','width',right?0:Math.max(0,462.1-x))\n attr('lay','d','M'+x+' 236V'+(right?285:277));attr('label','x',x+14)\n el('state').textContent=(z<2.375?'左端换向':z>71.625?'右端换向':'滑座')+(right?'　向右 →':'　向左 ←')\n el('read').textContent='距左端 '+(z/74*100).toFixed(0)+'%　/　卷盘 '+d.toFixed(1)+' 圈'\n el('seek').value=d\n}\nfunction run(v){playing=v;end=null;zoom=false;el('play').textContent=v?'暂停':'播放'}\nel('play').onclick=()=>run(!playing)\nel('step').onclick=()=>{run(false);if(d>=90)d=0;end=d+1}\nel('stopAt').onclick=()=>{run(true);d=d<45?42:87;zoom=true}\nel('seek').oninput=e=>{run(false);d=+e.target.value;paint()}\nel('reset').onclick=()=>{run(true);d=0;paint()}\nfunction tick(t){let dt=Math.min(.06,(t-prev)/1000);prev=t\nif(end!==null){d=Math.min(end,d+dt*1.4);if(d>=end)end=null;if(d>=90){d-=90;if(end!==null)end-=90}paint()}\nelse if(playing){d=(d+dt*(zoom?1.2:4.5*Number(el('speed').value)))%90;if(zoom&&d%45>3&&d%45<38)zoom=false;paint()}\nrequestAnimationFrame(tick)}\npaint();requestAnimationFrame(tick)\n;(()=>{\nconst M=[\n['原料预处理','哪些废件能进料斗？','确认材料|单独分选|清洁干燥','先核对废件的材料记录，颜色只能帮助区分图中样品。|只留下确认材质一致的 PLA。未知材料和异物另行处理。|在机外完成清洁、干燥和剪短，再将合适尺寸的废件投入料斗。','机外准备 · 人工完成','材料以标记为准'],\n['双轴粉碎','两排刀盘怎样剪碎废件？','咬入废件|交错剪切|碎片落料','两根刀轴反向旋转，靠近中间的刀齿同时向下运动，把废件卷入。|两侧刀盘沿轴向交错，刀刃从彼此侧面通过。图中的重叠表示不同深度的投影。|剪碎的 PLA 从刀盘下方落入缩口斗，再沿斜槽进入提升筒。','双轴相向剪切','橙色为废件 · 蓝色为刀盘'],\n['螺旋提升','碎片怎样沿斜管上升？','底部进料|螺旋推进|顶部卸料','碎片从侧面进入叶片之间。筒壁限制碎片随轴一起转动。|螺旋叶片旋转时，叶片表面推着碎片沿轴向上行。实际输送量受填充率和滑移影响。|碎片到达上部出口，经侧向溜槽靠重力滑入挤出料筒。','斜置螺旋输送','侧视剖面 · 筒长压缩'],\n['熔融挤出','碎片怎样变成连续线材？','进料输送|压缩塑化|计量挤出','上部螺槽较深，容纳从侧面送入的固体碎片。|螺杆根径逐渐变大，螺槽变浅。加热套供热，剪切和混合作用促进塑化。|下部浅槽把熔体连续送向口模。出模后还需要冷却与牵引，丝径才逐渐稳定。','三段加热 · 热流场未求解','黄 → 橙红 · 塑化示意'],\n['轴向止推','挤出反力传到了哪里？','横销传扭|轴肩受力|座圈承载','传扭套通过横销带动螺杆旋转，蓝色标记显示两者同步。|螺杆向下推料，物料对螺杆产生向上的反力。轴肩把这股力传给轴圈。|轴向力经过轴圈、滚动体和座圈传到固定支承。亮起的箭头依次标出受力路径。','轴向支承 · 载荷示意','橙色箭头为力 · 非轴向位移'],\n['风冷测径','测径为何会有延迟？','热丝出模|双排风冷|通过测径框','观察白色标记。它跟随刚出模的同一段丝材向下移动。|两排对置风机从两侧送风，线材向空气散热。图中颜色只表示温度变化趋势。|标记到达测径框时，读数对应的是先前挤出的丝段。输送延迟等于路程除以线速。','风冷后测径 · 存在输送延迟','青色箭头为气流'],\n['双辊牵引','胶辊怎样带动线材？','齿轮同步|夹持丝材|稳定出线','等齿数齿轮使两胶辊等速反转，夹缝两侧的辊面同时向下运动。|胶套与线材接触产生预压，靠摩擦力向下牵引。图中放大了接触区。|理想无滑移时，线速等于胶辊圆周速度。打滑或压痕需要在样机上检查。','双辊牵引 · 实际夹持效果需验证','橙色为丝材 · 白点为辊面标记'],\n['浮轮张紧','摆臂如何暂存线材？','收卷偏慢|路径加长|释放余量','当牵引送出的线材多于卷盘收走的线材，两个固定轮间需要容纳多余线长。|浮动轮绕右侧支点向下摆动，绕行路径变长，暂存多送出的线材。|收卷速度赶上后，浮轮抬起，线材绕行路径缩短，把余量交给卷盘。','摆幅放大 · 未计算张力响应','橙色为丝路 · 右侧为固定支点'],\n['菱形槽排线'],\n['离合与收卷','卷盘为什么越卷越慢？','空卷起绕|离合滑差|满卷降速','保持牵引线速不变时，卷芯较小，卷盘每分钟需要转更多圈。|摩擦离合器允许输入端与卷盘之间存在转速差。对比两根指针，输入转速保持稳定，卷盘逐渐落后。|卷径越大，每圈收走的线越长。相同线速下，卷盘转速与卷径成反比。','恒线速收卷 · 卷径增大时减速','蓝针为输入 · 橙针为卷盘'],\n['成品检验','再生线材如何验收？','多点测径|定时称重|试打验证','取冷却后的丝段，在不同位置和方向测量，检查粗细波动和圆度。|对计时采集的线材称重，用净重除以采集时间，核对实际产量。|用再生丝试打样件，观察送丝是否顺畅、出料是否均匀，并记录表面缺陷。','机外验证 · 试打与称重','流程示意 · 无实测数据'],\n['背面滑动张紧','长槽怎样调节同步带？','松开定位|沿槽下移|锁定运行','停机调节示意。两颗螺栓的位置固定，调节板可沿长槽移动。|调节板带着肩轴和张紧轮下移，平背轮压向同步带背面，改变带路长度。|调好后紧固调节板。运行时带轮旋转，张紧轮轴心保持固定。前面的浮动导轮负责储放线。','带路已展开 · 滑动距离放大，未计算预紧力','橙色为带背接触区']]\nconst $=id=>document.getElementById(id),c=$('diagram').getContext('2d'),tau=2*Math.PI,navy='#203e5d',blue='#376895',ink='#142f49',teal='#078984',orange='#f57524',gold='#ffbf51',grey='#d6e3ec'\nc.scale(2,2);c.lineCap='round';c.lineJoin='round'\nfunction grad(y,h,a='#8099ae',b='#ecf4f8'){let g=c.createLinearGradient(0,y,0,y+h);g.addColorStop(0,a);g.addColorStop(.36,b);g.addColorStop(1,a);return g}\nfunction fill(f,s=ink,w=2){if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.stroke()}}\nfunction box(x,y,w,h,f,r=4,s=ink){c.beginPath();c.roundRect(x,y,w,h,r);fill(f,s)}\nfunction dot(x,y,r,f,s=ink,w=2){c.beginPath();c.arc(x,y,r,0,tau);fill(f,s,w)}\nfunction path(a,f,s=ink,w=2){c.beginPath();for(let i=0;i<a.length;i+=2)c.lineTo(a[i],a[i+1]);if(f)c.closePath();fill(f,s,w)}\nfunction line(x,y,X,Y,s=ink,w=2){path([x,y,X,Y],null,s,w)}\nfunction label(x,y,t,f=navy,size=21){c.fillStyle=f;c.font='bold '+size+'px Microsoft YaHei,sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(t,x,y)}\nfunction at(x,y,a,fn){c.save();c.translate(x,y);c.rotate(a);fn();c.restore()}\nfunction arrow(x,y,X,Y,s=teal,w=4){line(x,y,X,Y,s,w);at(X,Y,Math.atan2(Y-y,X-x),()=>path([-12,-7,1,0,-12,7],s,s))}\nfunction wheel(x,y,r,a,f=blue){dot(x,y,r,navy);dot(x,y,r*.84,f);at(x,y,a,()=>{for(let j=0;j<4;j++){dot(r*.58,0,r*.15,j?'#19304b':'white',null);c.rotate(tau/4)}});dot(x,y,r*.26,grey);dot(x,y,r*.12,ink)}\nfunction chip(x,y,r,a,f=orange){at(x,y,a,()=>path([-r,-r*.4,0,-r,r,-r*.4,r*.7,r,-r*.8,r*.6],f,'#994119',1.4))}\nconst mix=(a,b,t)=>a+(b-a)*t,lim=x=>Math.max(0,Math.min(1,x))\nfunction draw(i,t,k){\n c.clearRect(0,0,760,392)\n const a=t*tau,F='white',B=grad(100,155)\n let value=''\n if(i===0){\n  for(let j=0;j<3;j++){\n   let x=145+j*235,ok=j!==1,h=lim((t-.31)*4),y=113+h*(ok?145:70)\n   at(x,y,a*.2,()=>{if(j===0)wheel(0,0,47,a,orange);if(j===1)box(-40,-32,80,64,blue);if(j===2)path([-46,-40,-17,-40,-17,11,49,11,49,36,-46,36],gold)})\n   label(x,38,ok?'PLA':'材质未知');label(x,344,ok?'保留':'隔离',ok?teal:'#ae4717')\n   if(k===2&&ok)for(let m=0;m<3;m++)arrow(x-38+m*38,191, x-38+m*38,145-12*Math.sin(a*5),teal)\n  }\n  line(56,311,233,311,teal,7);line(524,311,701,311,teal,7);line(303,259,457,259,orange,7)\n }\n if(i===1){\n  path([202,23,265,127,265,284,319,360],null,navy,12);path([558,23,495,127,495,284,441,360],null,navy,12)\n  let y=34+Math.min(t*348,145)\n  if(t<.50)at(380,y,.28+a*.11,()=>{box(-35,-24,70,48,orange,9);dot(0,0,12,F)})\n  for(let j=0;j<22;j++){let u=(t-.39-j*.012)*3;if(u>=0&&u<1)chip(380+Math.sin(j*76)*((1-u)*26+37),198+187*u,5+j%7,j+a*2,j%2?gold:orange)}\n  for(let s of [-1,1])at(380+s*72,199,-s*a*2+(s>0?Math.PI/6:0),()=>{\n   let v=[];for(let n=0;n<6;n++)for(let [u,r] of [[0,57],[.59,57],[.82,84],[1,84]]){let b=(n+u)*tau/6;v.push(r*Math.cos(b),s*r*Math.sin(b))}\n   path(v,s<0?blue:'#86a8c6');wheel(0,0,42,0)\n  })\n  arrow(353,93,353,129);arrow(407,93,407,129);label(119,193,'主动刀盘');label(642,193,'从动刀盘');line(179,193,217,193);line(544,193,582,193)\n  label(518,345,'碎料出口');if(k===1)dot(380,193,32,null,orange,4)\n }\n if(i===2||i===3){\n  const lift=i===2\n  at(lift?335:378,lift?195:182,lift?.284:0,()=>{\n   if(!lift)c.scale(1,.91)\n   if(lift){path([-187,89,-54,143,-54,175,-190,121],grey);path([54,-168,196,-113,196,-80,54,-134],grey)}\n   else path([-178,-181,-54,-154,-54,-119,-178,-143],grey)\n   box(-58,-169,116,338,'#e7f0f6',2)\n   if(!lift){\n    for(let j=0;j<3;j++)for(let s of [-1,1]){let y=-155+j*107;box(s<0?-85:58,y,27,98,grad(y,98,'#b9521d','#ffbf74'));for(let n=0;n<6;n++)line(s*62,y+9+n*15,s*80,y+9+n*15,'#874218')}\n    path([-54,169,54,169,14,192,-14,192],B);line(0,182,0,238,orange,12);dot(0,191+35*(t*6%1),4,gold,null)\n   }\n   const radius=y=>lift?12:12+lim((y+60)/120)*18\n   const helix=front=>{\n    for(let j=-2;j<=10;j++){\n     let y=-168+(j+(lift?-1:1)*(t*8%1)+(front?0:.5))*42\n     let points=[]\n     for(let side of [0,1])for(let n=0;n<=24;n++){\n      let u=(side?24-n:n)/24\n      points.push((front?-1:1)*50*Math.cos(Math.PI*u),y+u*21+side*7)\n     }\n     path(points,front?grad(y,29):'#859bad',navy,1.5)\n    }\n   }\n   c.save();c.beginPath();c.rect(-54,-166,108,332);c.clip()\n   helix(false)\n   if(!lift){\n    let melt=c.createLinearGradient(0,-35,0,150);melt.addColorStop(0,'#ffecba33');melt.addColorStop(1,'#f56b28')\n    box(-53,-35,106,204,melt,0,null)\n   }\n   path([-12,-165,12,-165,12,-60,radius(165),60,radius(165),165,-radius(165),165,-radius(165),60,-12,-60],grad(-160,330))\n   for(let n=0;n<26;n++){\n    let u=(n*.38197+t)%1,x=(n%2?1:-1)*(radius(u*320-160)+9+n%3*2),y=(u-.5)*310*(lift?-1:1)\n    if(!lift&&u>.5)line(x,y,x,y+18,u>.7?'#ee5624':orange,14)\n    else chip(x,y,7,n+a,n%3?orange:gold)\n   }\n   helix(true);c.restore()\n  })\n  if(lift){\n   for(let n=0;n<6;n++){let u=(t*3+n/6)%1;chip(133+u*116,246+u*89,7,n+a);chip(439+u*102,69+u*76,7,n+a)}\n   label(147,190,'侧口进料');label(585,53,'重力卸料');arrow(385,338,445,133);label(550,235,'沿轴上行')\n  }else{\n   for(let j=0;j<3;j++){label(555,85+j*97,['进料段','压缩段','计量段'][j],k===j?'#c15211':navy);line(474,85+j*97,501,85+j*97)}\n   label(156,197,'加热套');arrow(212,197,283,197,orange);label(207,346,'熔体出口');arrow(266,346,358,361)\n   for(let j=0;j<5;j++){let u=(t*3+j/5)%1;chip(210+u*110,35+u*23,7,a+j)}\n  }\n }\n if(i===4){\n  box(356,19,48,350,grad(19,350));box(317,24,126,59,blue);box(328,45,104,17,grey)\n  dot(380+43*Math.sin(3*a),53,6,gold)\n  for(let s of [-1,1]){\n   let x=380+64*s\n   box(x-34,145,68,17,navy);box(x-32,203,64,16,blue)\n   box(x-33,219,66,30,grey);box(s<0?170:409,111,181,34,grad(111,34))\n   for(let n=0;n<2;n++)dot(x-14+n*28,182,14,grad(168,28))\n   if(k>0)arrow(x,312,x,258,orange,6)\n   if(k===2){arrow(x,197,x,151,orange);arrow(x,134,x+81*s,134,orange)}\n  }\n  label(205,49,'传扭套与横销');line(283,49,310,49);label(571,91,'固定支承');label(565,178,'滚动体');line(484,178,515,178)\n  label(201,235,'轴肩');line(235,235,275,235);label(526,302,'轴向反力','#b84e10')\n  for(let n=0;n<3;n++)path([339,318+n*20,421,329+n*20,421,338+n*20,339,327+n*20],blue)\n }\n if(i===5){\n  let g=c.createLinearGradient(0,30,0,350);g.addColorStop(0,orange);g.addColorStop(.75,teal)\n  line(380,22,380,390,g,13);path([335,4,425,4,397,36,363,36],navy)\n  for(let s of [-1,1])for(let y of [99,221]){\n   at(380+s*201,y,0,()=>{\n    box(-55,-55,110,110,grey,9)\n    dot(0,0,48,F)\n    at(0,0,s*a*5,()=>{for(let j=0;j<6;j++){c.rotate(tau/6);c.beginPath();c.ellipse(24,0,21,8,.31,0,tau);fill(blue)}})\n    dot(0,0,11,navy)\n   })\n   for(let j=-1;j<=1;j++){let x=380+s*(137-(t*6%1)*74);arrow(x,y+j*23,x-s*31,y+j*23,teal,3)}\n  }\n  for(let s of [-1,1])box(380+s*64-35,302,70,54,navy)\n  line(337,329,423,329,'#fa6221',3)\n  dot(380,38+t*291,9,F,ink,3);if(t>.96)box(308,297,144,64,'#30b69023',5,teal)\n  label(558,328,t>.96?'标记到达':'测径框');label(211,328,'检测截面')\n  value='标记行程 '+Math.round(t*100)+'%'\n }\n if(i===6){\n  line(380,10,380,382,orange,18)\n  for(let n=0;n<7;n++)dot(380,(n*60+t*640)%420,4,F,null)\n  for(let s of [-1,1]){\n   let x=380+112*s\n   dot(x,190,104,ink);wheel(x,190,84,-s*6.154*t)\n   arrow(x+s*46,66,x-s*27,66)\n   label(x,337,s<0?'主动胶辊':'从动胶辊')\n   if(k===1)arrow(x,190,x-s*82,190,gold,6)\n  }\n  arrow(628,119,628,175);label(638,202,'向下牵引')\n }\n if(i===7){\n  const r=56.8,L=147.68,h=-.19*Math.cos(a),x=508-L*Math.cos(h),y=271+L*Math.sin(h)\n  const A=246.72,D=473.92,Y=73.62\n  const l=Math.atan2(y-Y,x-A)-Math.acos(2*r/Math.hypot(y-Y,x-A))\n  const v=Math.atan2(y-Y,D-x)-Math.acos(2*r/Math.hypot(y-Y,D-x))\n  const length=Math.hypot(x-A-2*r*Math.cos(l),y-Y-2*r*Math.sin(l))+Math.hypot(D-x-2*r*Math.cos(v),y-Y-2*r*Math.sin(v))+2*r*(l+v)-2*(271-Y)\n  const gain=length/1.42\n  grab=[x,y,r];c.setLineDash([5,6]);line(266,271,572,271,'#8297ab');c.setLineDash([])\n  line(508,271,x,y,ink,35);line(508,271,x,y,'#c47633',30)\n  dot(508,271,18,grey);dot(508,271,8,ink)\n  for(let [X,B,w] of [[A,Y,2*a],[x,y,-2*a+length/(2*r)],[D,Y,2*a-length/r]])wheel(X,B,r,w)\n  c.beginPath();c.moveTo(A-r,323);c.arc(A,Y,r,Math.PI,tau+l)\n  c.arc(x,y,r,Math.PI+l,-v,true);c.arc(D,Y,r,Math.PI-v,tau);c.lineTo(D+r,323)\n  fill(null,orange,6);c.setLineDash([6,30]);c.lineDashOffset=-2*a*r;fill(null,'#ffefbd',3);c.setLineDash([]);c.lineDashOffset=0\n  arrow(151,301,151,224);arrow(567,180,567,248)\n  if(Math.abs(Math.sin(a))>.14)arrow(274,271-27*Math.sin(a),274,271+27*Math.sin(a),orange)\n  label(126,355,'牵引送入');label(632,355,'送往卷盘');label(357,160,'浮动导轮');line(357,178,x,y-r-4)\n  label(634,271,'固定支点');label(102,77,'固定导轮');line(155,77,181,77)\n  value='相对中位 '+(gain>=0?'+':'')+gain.toFixed(1)+' mm'\n }\n if(i===11){\n  const u=lim(3*t-1),v=u*u*(3-2*u),x=348,y=113+33*v,r=44\n  const A=145,B=241,R=53,D=586,H=204,S=90\n  const l=Math.atan2(y-B,x-A)-Math.acos((R+r)/Math.hypot(y-B,x-A))\n  const h=Math.atan2(y-H,D-x)-Math.acos((S+r)/Math.hypot(y-H,D-x))\n  const run=Math.max(0,3*t-2)*tau+cycles*tau\n  grab=[x,y,r];box(x-77,y-60,154,120,grad(y-60,120),9)\n  for(let s of [-1,1]){\n   box(x+s*60-7,y-30,14,60,ink,7)\n   dot(x+s*60,130,10,k===2?teal:gold);line(x+s*60-6,130,x+s*60+6,130,F,3)\n  }\n  wheel(A,B,R,run);wheel(D,H,S,run*R/S);wheel(x,y,r,-run*R/r)\n  c.beginPath();c.moveTo(A,B+R);c.arc(A,B,R,Math.PI/2,tau+l)\n  c.arc(x,y,r,Math.PI+l,-h,true);c.arc(D,H,S,Math.PI-h,Math.PI/2);c.closePath()\n  fill(null,navy,9);c.setLineDash([9,11]);c.lineDashOffset=-run*R;fill(null,'#a0c3d8',3);c.setLineDash([]);c.lineDashOffset=0\n  c.beginPath();c.arc(x,y,r,Math.PI+l,-h,true);fill(null,orange,7)\n  label(348,27,'滑动调节板');label(128,90,'固定螺栓');line(183,90,270,128);label(574,67,'长槽');line(544,67,419,y-26)\n  label(145,337,'主动轮');label(586,337,'从动轮')\n  label(x,255,k===2?'轴心已锁定':'张紧轮',k===2?teal:navy)\n  if(k===1)arrow(240,75,240,151,orange)\n  value=k===2?'锁定 · 随带转动':'停机 · 调节示意'\n }\n if(i===9){\n  let D=Math.sqrt(6400+26000*t),R=D*.7,w=80/(D+80)*2*t\n  for(let [x,r,A,clr] of [[186,92,3*a,blue],[531,R,2.745*tau*w,orange]]){\n   if(x===531){\n    dot(x,195,145,'#e6eef7',blue)\n    for(let j=R;j>55;j-=5)dot(x,195,j,orange,'#b95517',1.5)\n    line(x,195-R,739,195-R,orange,5)\n    arrow(720,171-R,632,171-R,teal)\n   }\n   wheel(x,195,x===186?r:55,A)\n   at(x,195,A,()=>{line(0,0,0,-r+8,clr===blue?'#86d5ff':F,7);dot(0,-r+8,7,clr)})\n  }\n  arrow(298,195,360,195);label(329,161,'离合器');label(186,325,'输入恒速');label(531,367,'卷径增大 · 转速降低')\n  value='相对空卷转速 '+Math.round(8000/D)+'%'\n }\n if(i===10){\n  if(k===0){\n   line(71,181,686,181,orange,19)\n   let x=162+t*1050\n   for(let s of [-1,1])box(x-46,181+s*39-25,92,50,navy)\n   arrow(x,59,x,111);arrow(x,304,x,249)\n   label(380,353,'沿线材选取多个测点')\n  }else if(k===1){\n   box(212,224,336,112,navy,16);box(190,201,380,24,grey);box(274,250,212,56,'#c2ecd9')\n   for(let n=0;n<12;n++){c.beginPath();c.ellipse(380,189-n*8-100*(1-lim(4*(t-.333))),110,12,0,0,tau);fill(null,orange,5)}\n   label(380,278,'净重 ÷ 时间');label(380,40,'称重核算产量')\n  }else{\n   let h=(t*3-2)*132,x=380+97*Math.sin(t*18*tau)\n   box(167,330,426,24,navy)\n   for(let n=0;n<h;n+=6)box(275,324-n,210,6,orange,2,'#b9541c')\n   box(x-48,216-h,96,68,blue);path([x-35,284-h,x+35,284-h,x+8,319-h,x-8,319-h],grey)\n   line(x,319-h,x,328-h,orange,6);line(x,30,x,215-h,orange,8);label(590,144,'逐层试打')\n  }\n }\n return value\n}\nlet grab=null,cycles=0,dragOffset=0\nconst panel=$('diagram')\nfunction loc(e){\n const r=panel.getBoundingClientRect()\n return [(e.clientX-r.left)*760/r.width,(e.clientY-r.top)*392/r.height]\n}\npanel.onpointerdown=e=>{\n if(!grab)return\n let [x,y]=loc(e)\n if(Math.hypot(x-grab[0],y-grab[1])>grab[2]+12)return\n panel.setPointerCapture(e.pointerId);dragOffset=y-grab[1];playNow(false)\n}\npanel.onpointermove=e=>{\n if(!grab)return\n let [x,y]=loc(e)\n if(!panel.hasPointerCapture(e.pointerId)){\n  panel.style.cursor=Math.hypot(x-grab[0],y-grab[1])<grab[2]+12?'grab':'default';return\n }\n panel.style.cursor='grabbing'\n y-=dragOffset\n if(idx===7){\n  let u=Math.acos(Math.max(-1,Math.min(1,-Math.asin(Math.max(-1,Math.min(1,(y-271)/147.68)))/.19)))/tau\n  t=y>=grab[1]?u:1-u\n }else{\n  let v=lim((y-113)/33)\n  t=(1.5-Math.sin(Math.asin(1-2*v)/3))/3\n  cycles=0\n }\n render()\n}\npanel.onlostpointercapture=()=>panel.style.cursor='grab'\nlet idx=1,t=0,playingNow=true,mark=-1,last=performance.now()\nconst cat=$('catalog')\nM.forEach(([name],i)=>cat.add(new Option(String(i+1).padStart(2,'0')+'　'+name,i)))\nfunction playNow(v){playingNow=v;$('pause').textContent=v?'暂停':'播放'}\nfunction render(){\n let k=Math.min(2,Math.floor(3*t))\n if(idx===7)k=t<.25?0:t<.5?1:2\n let data=M[idx],key=data[2].split('|')[k]\n if(k!==mark){\n  mark=k;$('phase').textContent=key;$('theory').textContent=data[3].split('|')[k]\n  ;[...$('chapters').children].forEach((b,n)=>{b.className=n===k?'hot':'';b.setAttribute('aria-pressed',n===k)})\n }\n $('position').value=t*1000\n $('reading').textContent=draw(idx,t,k)||('演示进度 '+Math.round(t*100)+'%')\n}\nfunction choose(i){\n idx=(i+M.length)%M.length;cat.value=idx;cycles=0;grab=null;panel.style.cursor='default';panel.style.touchAction=idx===7||idx===11?'none':'auto'\n $('slot').hidden=idx!==8;$('lesson').hidden=idx===8\n window.scrollTo(0,0);run(idx===8)\n if(idx===8)return\n let data=M[idx];mark=-1;t=0;playNow(true)\n $('section').textContent='R15　/　'+data[0];$('question').textContent=data[1];$('legend').textContent=idx===7?'上下拖动浮轮 · 观察橙色丝路':idx===11?'上下拖动张紧轮 · 恢复停机调节':data[5]\n $('diagram').setAttribute('aria-label',data[1]);$('param').textContent=data[4]+'。运动与比例均为示意。'\n $('chapters').replaceChildren()\n data[2].split('|').forEach((s,j)=>{let b=document.createElement('button');b.textContent=s;b.onclick=()=>{playNow(false);t=(idx===7?[.14,.45,.76]:[.17,.5,.86])[j];render()};$('chapters').append(b)})\n render()\n}\n$('backward').onclick=()=>choose(idx-1);$('forward').onclick=()=>choose(idx+1);cat.onchange=()=>choose(+cat.value)\n$('pause').onclick=()=>playNow(!playingNow)\n$('again').onclick=()=>{playNow(true);cycles=0;t=0;render()}\n$('single').onclick=()=>{playNow(false);t=t>=1?0:Math.min(1,t+.025);render()}\n$('position').oninput=e=>{playNow(false);t=e.target.value/1000;render()}\nfunction frame(now){let dt=Math.min(.08,(now-last)/1000);last=now\n if(idx!==8&&playingNow){t+=dt*Number($('rate').value)/10;if(t>=1){if(idx===11){cycles++;t-=1/3}else t-=1}render()}\n requestAnimationFrame(frame)}\nchoose(START_LESSON);requestAnimationFrame(frame)\n})()\n<\/script><\/html>\n"
+box.querySelector('iframe').srcdoc=lessonDoc.replace('START_LESSON',String(which))
+box.showModal()
 }
 </script></html>
